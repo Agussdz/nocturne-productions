@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "Jembatan Kali Wening",
+    "seed": 11087
+  },
+  {
+    "id": 1,
+    "name": "Kelok Bukit Padas",
+    "seed": 11458
+  },
+  {
+    "id": 2,
+    "name": "Gerbang Tol Sagara",
+    "seed": 11829
+  },
+  {
+    "id": 3,
+    "name": "Palang Rel Cempaka",
+    "seed": 12200
+  },
+  {
+    "id": 4,
+    "name": "Lintas Karang Biru",
+    "seed": 12571
+  },
+  {
+    "id": 5,
+    "name": "Pematang Sumberjati",
+    "seed": 12942
+  },
+  {
+    "id": 6,
+    "name": "Terowongan Batu Arang",
+    "seed": 13313
+  },
+  {
+    "id": 7,
+    "name": "Halte Hutan Pinus",
+    "seed": 13684
+  },
+  {
+    "id": 8,
+    "name": "Kolong Layang Kencana",
+    "seed": 14055
+  },
+  {
+    "id": 9,
+    "name": "Gapura Wringin Kembar",
+    "seed": 14426
+  },
+  {
+    "id": 10,
+    "name": "Perbaikan Lintas Barat",
+    "seed": 14797
+  },
+  {
+    "id": 11,
+    "name": "Antrean Dermaga Utara",
+    "seed": 15168
+  },
+  {
+    "id": 12,
+    "name": "Simpang Tiga Pasar Lama",
+    "seed": 15539
+  },
+  {
+    "id": 13,
+    "name": "Bulevar Palem Raya",
+    "seed": 15910
+  },
+  {
+    "id": 14,
+    "name": "Pompa Bensin KM 47",
+    "seed": 16281
+  },
+  {
+    "id": 15,
+    "name": "Gantung Lembah Hijau",
+    "seed": 16652
+  },
+  {
+    "id": 16,
+    "name": "Lintas Pasar Pagi",
+    "seed": 17023
+  },
+  {
+    "id": 17,
+    "name": "Jalur Timbang Muatan",
+    "seed": 17394
+  },
+  {
+    "id": 18,
+    "name": "Viaduk Bata Tua",
+    "seed": 17765
+  },
+  {
+    "id": 19,
+    "name": "Jalur Trem Kota Lama",
+    "seed": 18136
+  },
+  {
+    "id": 20,
+    "name": "Lintasan Abu Merapi",
+    "seed": 18507
+  },
+  {
+    "id": 21,
+    "name": "Punggung Kebun Teh",
+    "seed": 18878
+  },
+  {
+    "id": 22,
+    "name": "Tol Lingkar Timur",
+    "seed": 19249
+  },
+  {
+    "id": 23,
+    "name": "Titian Rawa Nipah",
+    "seed": 19620
+  },
+  {
+    "id": 24,
+    "name": "Pos Lama Alas Bisu",
+    "seed": 19991
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "wajah",
+      "studio": "forest",
+      "preset": 21,
+      "settings": {
+        "hour": 22,
+        "lamp": 60,
+        "wind": 45
+      },
+      "seconds": 4,
+      "label": "Uji lampu",
+      "samples": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "from": [
+        -3.48,
+        1.68,
+        4.9,
+        0,
+        0,
+        1.48
+      ],
+      "lights": [
+        {
+          "color": "#ffe0ab",
+          "range": 2.8,
+          "keys": [
+            {
+              "at": 0,
+              "position": [
+                -3.48,
+                0,
+                4.9
+              ],
+              "intensity": 0
+            },
+            {
+              "at": 0.79,
+              "position": [
+                -4.2,
+                1.82,
+                5.28
+              ],
+              "intensity": 1.65
+            },
+            {
+              "at": 1.58,
+              "position": [
+                -2.76,
+                1.82,
+                5.28
+              ],
+              "intensity": 1.65
+            },
+            {
+              "at": 2.37,
+              "position": [
+                -3.48,
+                1.07,
+                5.260000000000001
+              ],
+              "intensity": 0.86
+            },
+            {
+              "at": 3.16,
+              "position": [
+                -3.03,
+                2,
+                4.42
+              ],
+              "intensity": 2.5
+            },
+            {
+              "at": 3.95,
+              "position": [
+                -3.48,
+                1.65,
+                5.66
+              ],
+              "intensity": 1
+            }
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "S1",
+          "character": {
+            "age": 4,
+            "hair": 1,
+            "face": 7,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0,
+            "spark": 0
+          },
+          "outfit": 72,
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "followGround": true,
+          "heightMeters": 1.7,
+          "fill": 0.14,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4,
+              "layers": {
+                "blink": "off",
+                "voice": "off",
+                "gaze": "steady"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

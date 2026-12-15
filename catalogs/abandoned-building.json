@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "name": "Wisma Dara Hitam",
+    "seed": 22001
+  },
+  {
+    "id": 1,
+    "name": "Pabrik Gula Kalirejo",
+    "seed": 22134
+  },
+  {
+    "id": 2,
+    "name": "Bioskop Rembulan",
+    "seed": 22267
+  },
+  {
+    "id": 3,
+    "name": "Sanatorium Kabut Putih",
+    "seed": 22400
+  },
+  {
+    "id": 4,
+    "name": "SD Pucuk Merah",
+    "seed": 22533
+  },
+  {
+    "id": 5,
+    "name": "Stasiun Jatiwesi",
+    "seed": 22666
+  },
+  {
+    "id": 6,
+    "name": "Menara Air Blok C",
+    "seed": 22799
+  },
+  {
+    "id": 7,
+    "name": "Vila Pinus Retak",
+    "seed": 22932
+  },
+  {
+    "id": 8,
+    "name": "Paviliun Anak Melati",
+    "seed": 23065
+  },
+  {
+    "id": 9,
+    "name": "Rumah Susun Lantai Nol",
+    "seed": 23198
+  },
+  {
+    "id": 10,
+    "name": "Gudang Garam Pesisir",
+    "seed": 23331
+  },
+  {
+    "id": 11,
+    "name": "Radio Bukit Sunyi",
+    "seed": 23464
+  },
+  {
+    "id": 12,
+    "name": "Hotel Teluk Senyap",
+    "seed": 23597
+  },
+  {
+    "id": 13,
+    "name": "Balai Dansa Seroja",
+    "seed": 23730
+  },
+  {
+    "id": 14,
+    "name": "Bengkel Bus Rute 13",
+    "seed": 23863
+  },
+  {
+    "id": 15,
+    "name": "Pabrik Es Samudra",
+    "seed": 23996
+  },
+  {
+    "id": 16,
+    "name": "Asrama Penenun",
+    "seed": 24129
+  },
+  {
+    "id": 17,
+    "name": "Kantor Pos Lama",
+    "seed": 24262
+  },
+  {
+    "id": 18,
+    "name": "Observatorium Sela",
+    "seed": 24395
+  },
+  {
+    "id": 19,
+    "name": "Rumah Potong Karang",
+    "seed": 24528
+  },
+  {
+    "id": 20,
+    "name": "Taman Ria Senja",
+    "seed": 24661
+  },
+  {
+    "id": 21,
+    "name": "Laboratorium Anggrek",
+    "seed": 24794
+  },
+  {
+    "id": 22,
+    "name": "Penjara Karangjati",
+    "seed": 24927
+  },
+  {
+    "id": 23,
+    "name": "Kilang Minyak Bumi",
+    "seed": 25060
+  },
+  {
+    "id": 24,
+    "name": "Pasar Tengah Malam",
+    "seed": 25193
+  },
+  {
+    "id": 25,
+    "name": "Tambang Batu Arang",
+    "seed": 25326
+  },
+  {
+    "id": 26,
+    "name": "Perpustakaan Kota Mati",
+    "seed": 25459
+  },
+  {
+    "id": 27,
+    "name": "Penggilingan Padi",
+    "seed": 25592
+  },
+  {
+    "id": 28,
+    "name": "Studio Foto Ratih",
+    "seed": 25725
+  },
+  {
+    "id": 29,
+    "name": "Benteng Karang Hitam",
+    "seed": 25858
+  }
+]

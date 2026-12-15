@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "name": "Gang Kembang Sore",
+    "seed": 12003
+  },
+  {
+    "id": 1,
+    "name": "Lorong Jemuran",
+    "seed": 12530
+  },
+  {
+    "id": 2,
+    "name": "Tangga Bukit Nanas",
+    "seed": 13057
+  },
+  {
+    "id": 3,
+    "name": "Bantaran Kali Jernih",
+    "seed": 13584
+  },
+  {
+    "id": 4,
+    "name": "Pertigaan Pos Ronda",
+    "seed": 14111
+  },
+  {
+    "id": 5,
+    "name": "Gang Seribu Pot",
+    "seed": 14638
+  },
+  {
+    "id": 6,
+    "name": "Pelataran Sumur Tua",
+    "seed": 15165
+  },
+  {
+    "id": 7,
+    "name": "Selasar Rumah Susun",
+    "seed": 15692
+  },
+  {
+    "id": 8,
+    "name": "Titian Kampung Tambak",
+    "seed": 16219
+  },
+  {
+    "id": 9,
+    "name": "Lorong Lampion Merah",
+    "seed": 16746
+  },
+  {
+    "id": 10,
+    "name": "Gang Dapur Bu Sari",
+    "seed": 17273
+  },
+  {
+    "id": 11,
+    "name": "Belokan Tembok Lumut",
+    "seed": 17800
+  },
+  {
+    "id": 12,
+    "name": "Lapangan Bulu Tangkis",
+    "seed": 18327
+  },
+  {
+    "id": 13,
+    "name": "Lorong Bengkel Sepeda",
+    "seed": 18854
+  },
+  {
+    "id": 14,
+    "name": "Lorong Kolong Rel",
+    "seed": 19381
+  },
+  {
+    "id": 15,
+    "name": "Gang Batik Lasem",
+    "seed": 19908
+  },
+  {
+    "id": 16,
+    "name": "Dermaga Perahu Kecil",
+    "seed": 20435
+  },
+  {
+    "id": 17,
+    "name": "Gang Pesta Warga",
+    "seed": 20962
+  },
+  {
+    "id": 18,
+    "name": "Jalan Buntu Bak Air",
+    "seed": 21489
+  },
+  {
+    "id": 19,
+    "name": "Lorong Rumah Terkunci",
+    "seed": 22016
+  }
+]

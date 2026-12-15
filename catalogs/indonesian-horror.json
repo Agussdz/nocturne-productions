@@ -1,0 +1,802 @@
+[
+  {
+    "id": 0,
+    "name": "Hotel Sasmaya · Eksterior",
+    "seed": 23007
+  },
+  {
+    "id": 1,
+    "name": "Hotel Sasmaya · Lobi kunci kuningan",
+    "seed": 23007
+  },
+  {
+    "id": 2,
+    "name": "Hotel Sasmaya · Kamar 307",
+    "seed": 23007
+  },
+  {
+    "id": 3,
+    "name": "Hotel Sasmaya · Lorong servis",
+    "seed": 23007
+  },
+  {
+    "id": 4,
+    "name": "Hotel Purnama 1974 · Eksterior",
+    "seed": 23738
+  },
+  {
+    "id": 5,
+    "name": "Hotel Purnama 1974 · Salon piano",
+    "seed": 23738
+  },
+  {
+    "id": 6,
+    "name": "Hotel Purnama 1974 · Kamar pengantin",
+    "seed": 23738
+  },
+  {
+    "id": 7,
+    "name": "Hotel Purnama 1974 · Kamar mandi hijau",
+    "seed": 23738
+  },
+  {
+    "id": 8,
+    "name": "Losmen Tikungan Sembilan · Eksterior",
+    "seed": 24469
+  },
+  {
+    "id": 9,
+    "name": "Losmen Tikungan Sembilan · Meja penerima",
+    "seed": 24469
+  },
+  {
+    "id": 10,
+    "name": "Losmen Tikungan Sembilan · Bilik kelambu",
+    "seed": 24469
+  },
+  {
+    "id": 11,
+    "name": "Losmen Tikungan Sembilan · Dapur larut malam",
+    "seed": 24469
+  },
+  {
+    "id": 12,
+    "name": "Vila Hujan Merah · Eksterior",
+    "seed": 25200
+  },
+  {
+    "id": 13,
+    "name": "Vila Hujan Merah · Ruang perapian",
+    "seed": 25200
+  },
+  {
+    "id": 14,
+    "name": "Vila Hujan Merah · Kamar loteng",
+    "seed": 25200
+  },
+  {
+    "id": 15,
+    "name": "Vila Hujan Merah · Bilik bayi",
+    "seed": 25200
+  },
+  {
+    "id": 16,
+    "name": "Vila Danau Cermin · Eksterior",
+    "seed": 25931
+  },
+  {
+    "id": 17,
+    "name": "Vila Danau Cermin · Serambi kaca",
+    "seed": 25931
+  },
+  {
+    "id": 18,
+    "name": "Vila Danau Cermin · Ruang makan panjang",
+    "seed": 25931
+  },
+  {
+    "id": 19,
+    "name": "Vila Danau Cermin · Kamar rias",
+    "seed": 25931
+  },
+  {
+    "id": 20,
+    "name": "Pondok Teh Kaliputih · Eksterior",
+    "seed": 26662
+  },
+  {
+    "id": 21,
+    "name": "Pondok Teh Kaliputih · Ruang teh",
+    "seed": 26662
+  },
+  {
+    "id": 22,
+    "name": "Pondok Teh Kaliputih · Kamar kebun",
+    "seed": 26662
+  },
+  {
+    "id": 23,
+    "name": "Pondok Teh Kaliputih · Gudang karung",
+    "seed": 26662
+  },
+  {
+    "id": 24,
+    "name": "Rumah Priyayi Wetan · Eksterior",
+    "seed": 27393
+  },
+  {
+    "id": 25,
+    "name": "Rumah Priyayi Wetan · Pendapa dalam",
+    "seed": 27393
+  },
+  {
+    "id": 26,
+    "name": "Rumah Priyayi Wetan · Kamar kain merah",
+    "seed": 27393
+  },
+  {
+    "id": 27,
+    "name": "Rumah Priyayi Wetan · Pawon belakang",
+    "seed": 27393
+  },
+  {
+    "id": 28,
+    "name": "Rumah Nomor 46 · Eksterior",
+    "seed": 28124
+  },
+  {
+    "id": 29,
+    "name": "Rumah Nomor 46 · Ruang TV tabung",
+    "seed": 28124
+  },
+  {
+    "id": 30,
+    "name": "Rumah Nomor 46 · Kamar anak",
+    "seed": 28124
+  },
+  {
+    "id": 31,
+    "name": "Rumah Nomor 46 · Ruang cuci",
+    "seed": 28124
+  },
+  {
+    "id": 32,
+    "name": "Rumah Jahit Lastri · Eksterior",
+    "seed": 28855
+  },
+  {
+    "id": 33,
+    "name": "Rumah Jahit Lastri · Ruang pola",
+    "seed": 28855
+  },
+  {
+    "id": 34,
+    "name": "Rumah Jahit Lastri · Bilik tenun",
+    "seed": 28855
+  },
+  {
+    "id": 35,
+    "name": "Rumah Jahit Lastri · Kamar cermin",
+    "seed": 28855
+  },
+  {
+    "id": 36,
+    "name": "Rumah Panggung Nipah · Eksterior",
+    "seed": 29586
+  },
+  {
+    "id": 37,
+    "name": "Rumah Panggung Nipah · Balai papan",
+    "seed": 29586
+  },
+  {
+    "id": 38,
+    "name": "Rumah Panggung Nipah · Dapur ikan",
+    "seed": 29586
+  },
+  {
+    "id": 39,
+    "name": "Rumah Panggung Nipah · Bilik peladang",
+    "seed": 29586
+  },
+  {
+    "id": 40,
+    "name": "Kos Mawar Belakang · Eksterior",
+    "seed": 30317
+  },
+  {
+    "id": 41,
+    "name": "Kos Mawar Belakang · Kamar ujung",
+    "seed": 30317
+  },
+  {
+    "id": 42,
+    "name": "Kos Mawar Belakang · Bak mandi",
+    "seed": 30317
+  },
+  {
+    "id": 43,
+    "name": "Kos Mawar Belakang · Tangga kos",
+    "seed": 30317
+  },
+  {
+    "id": 44,
+    "name": "Asrama Pintu Biru · Eksterior",
+    "seed": 31048
+  },
+  {
+    "id": 45,
+    "name": "Asrama Pintu Biru · Kamar susun",
+    "seed": 31048
+  },
+  {
+    "id": 46,
+    "name": "Asrama Pintu Biru · Ruang belajar",
+    "seed": 31048
+  },
+  {
+    "id": 47,
+    "name": "Asrama Pintu Biru · Cucian basah",
+    "seed": 31048
+  },
+  {
+    "id": 48,
+    "name": "RS Karangwungu · Eksterior",
+    "seed": 31779
+  },
+  {
+    "id": 49,
+    "name": "RS Karangwungu · Bangsal isolasi",
+    "seed": 31779
+  },
+  {
+    "id": 50,
+    "name": "RS Karangwungu · Ruang operasi",
+    "seed": 31779
+  },
+  {
+    "id": 51,
+    "name": "RS Karangwungu · Arsip pasien",
+    "seed": 31779
+  },
+  {
+    "id": 52,
+    "name": "Klinik Bersalin Mutiara · Eksterior",
+    "seed": 32510
+  },
+  {
+    "id": 53,
+    "name": "Klinik Bersalin Mutiara · Ruang tunggu",
+    "seed": 32510
+  },
+  {
+    "id": 54,
+    "name": "Klinik Bersalin Mutiara · Ruang bayi",
+    "seed": 32510
+  },
+  {
+    "id": 55,
+    "name": "Klinik Bersalin Mutiara · Ruang periksa",
+    "seed": 32510
+  },
+  {
+    "id": 56,
+    "name": "Sanatorium Lereng Utara · Eksterior",
+    "seed": 33241
+  },
+  {
+    "id": 57,
+    "name": "Sanatorium Lereng Utara · Ruang rawat",
+    "seed": 33241
+  },
+  {
+    "id": 58,
+    "name": "Sanatorium Lereng Utara · Apotek tua",
+    "seed": 33241
+  },
+  {
+    "id": 59,
+    "name": "Sanatorium Lereng Utara · Tangga ke bangsal",
+    "seed": 33241
+  },
+  {
+    "id": 60,
+    "name": "SD Tunas Jati · Eksterior",
+    "seed": 33972
+  },
+  {
+    "id": 61,
+    "name": "SD Tunas Jati · Kelas enam",
+    "seed": 33972
+  },
+  {
+    "id": 62,
+    "name": "SD Tunas Jati · Ruang guru",
+    "seed": 33972
+  },
+  {
+    "id": 63,
+    "name": "SD Tunas Jati · Gudang alat",
+    "seed": 33972
+  },
+  {
+    "id": 64,
+    "name": "SMP Pagar Kuning · Eksterior",
+    "seed": 34703
+  },
+  {
+    "id": 65,
+    "name": "SMP Pagar Kuning · Laboratorium",
+    "seed": 34703
+  },
+  {
+    "id": 66,
+    "name": "SMP Pagar Kuning · Perpustakaan",
+    "seed": 34703
+  },
+  {
+    "id": 67,
+    "name": "SMP Pagar Kuning · Ruang musik",
+    "seed": 34703
+  },
+  {
+    "id": 68,
+    "name": "Kampus Jalan Lingkar · Eksterior",
+    "seed": 35434
+  },
+  {
+    "id": 69,
+    "name": "Kampus Jalan Lingkar · Ruang kuliah",
+    "seed": 35434
+  },
+  {
+    "id": 70,
+    "name": "Kampus Jalan Lingkar · Studio radio",
+    "seed": 35434
+  },
+  {
+    "id": 71,
+    "name": "Kampus Jalan Lingkar · Arsip skripsi",
+    "seed": 35434
+  },
+  {
+    "id": 72,
+    "name": "Warung Kopi Alas · Eksterior",
+    "seed": 36165
+  },
+  {
+    "id": 73,
+    "name": "Warung Kopi Alas · Meja kopi",
+    "seed": 36165
+  },
+  {
+    "id": 74,
+    "name": "Warung Kopi Alas · Dapur kayu",
+    "seed": 36165
+  },
+  {
+    "id": 75,
+    "name": "Warung Kopi Alas · Gudang belakang",
+    "seed": 36165
+  },
+  {
+    "id": 76,
+    "name": "RM Lintas Malam · Eksterior",
+    "seed": 36896
+  },
+  {
+    "id": 77,
+    "name": "RM Lintas Malam · Ruang makan",
+    "seed": 36896
+  },
+  {
+    "id": 78,
+    "name": "RM Lintas Malam · Etalase nasi",
+    "seed": 36896
+  },
+  {
+    "id": 79,
+    "name": "RM Lintas Malam · Dapur enamel",
+    "seed": 36896
+  },
+  {
+    "id": 80,
+    "name": "Kedai Jamu Sulasih · Eksterior",
+    "seed": 37627
+  },
+  {
+    "id": 81,
+    "name": "Kedai Jamu Sulasih · Meja racik",
+    "seed": 37627
+  },
+  {
+    "id": 82,
+    "name": "Kedai Jamu Sulasih · Lemari botol",
+    "seed": 37627
+  },
+  {
+    "id": 83,
+    "name": "Kedai Jamu Sulasih · Kamar penjaga",
+    "seed": 37627
+  },
+  {
+    "id": 84,
+    "name": "Desa Mati Kedungreja · Eksterior",
+    "seed": 38358
+  },
+  {
+    "id": 85,
+    "name": "Desa Mati Kedungreja · Ruang bekas banjir",
+    "seed": 38358
+  },
+  {
+    "id": 86,
+    "name": "Desa Mati Kedungreja · Pawon dingin",
+    "seed": 38358
+  },
+  {
+    "id": 87,
+    "name": "Desa Mati Kedungreja · Bilik peninggalan",
+    "seed": 38358
+  },
+  {
+    "id": 88,
+    "name": "Kampung Hilang Sabrang · Eksterior",
+    "seed": 39089
+  },
+  {
+    "id": 89,
+    "name": "Kampung Hilang Sabrang · Ruang hajatan",
+    "seed": 39089
+  },
+  {
+    "id": 90,
+    "name": "Kampung Hilang Sabrang · Kamar pengantin",
+    "seed": 39089
+  },
+  {
+    "id": 91,
+    "name": "Kampung Hilang Sabrang · Gudang alat tenun",
+    "seed": 39089
+  },
+  {
+    "id": 92,
+    "name": "Dusun Nelayan Terakhir · Eksterior",
+    "seed": 39820
+  },
+  {
+    "id": 93,
+    "name": "Dusun Nelayan Terakhir · Dapur jala",
+    "seed": 39820
+  },
+  {
+    "id": 94,
+    "name": "Dusun Nelayan Terakhir · Ruang peta",
+    "seed": 39820
+  },
+  {
+    "id": 95,
+    "name": "Dusun Nelayan Terakhir · Kamar kosong",
+    "seed": 39820
+  },
+  {
+    "id": 96,
+    "name": "Stasiun Kertalaras · Eksterior",
+    "seed": 40551
+  },
+  {
+    "id": 97,
+    "name": "Stasiun Kertalaras · Loket terakhir",
+    "seed": 40551
+  },
+  {
+    "id": 98,
+    "name": "Stasiun Kertalaras · Ruang tunggu",
+    "seed": 40551
+  },
+  {
+    "id": 99,
+    "name": "Stasiun Kertalaras · Ruang sinyal",
+    "seed": 40551
+  },
+  {
+    "id": 100,
+    "name": "Terminal Bus Km 66 · Eksterior",
+    "seed": 41282
+  },
+  {
+    "id": 101,
+    "name": "Terminal Bus Km 66 · Ruang tiket",
+    "seed": 41282
+  },
+  {
+    "id": 102,
+    "name": "Terminal Bus Km 66 · Kantin terminal",
+    "seed": 41282
+  },
+  {
+    "id": 103,
+    "name": "Terminal Bus Km 66 · Ruang kepala",
+    "seed": 41282
+  },
+  {
+    "id": 104,
+    "name": "Bioskop Ratna · Eksterior",
+    "seed": 42013
+  },
+  {
+    "id": 105,
+    "name": "Bioskop Ratna · Loket karcis",
+    "seed": 42013
+  },
+  {
+    "id": 106,
+    "name": "Bioskop Ratna · Auditorium",
+    "seed": 42013
+  },
+  {
+    "id": 107,
+    "name": "Bioskop Ratna · Bilik proyeksi",
+    "seed": 42013
+  },
+  {
+    "id": 108,
+    "name": "Sanggar Tari Sekar · Eksterior",
+    "seed": 42744
+  },
+  {
+    "id": 109,
+    "name": "Sanggar Tari Sekar · Ruang gamelan",
+    "seed": 42744
+  },
+  {
+    "id": 110,
+    "name": "Sanggar Tari Sekar · Kamar rias",
+    "seed": 42744
+  },
+  {
+    "id": 111,
+    "name": "Sanggar Tari Sekar · Gudang kostum",
+    "seed": 42744
+  },
+  {
+    "id": 112,
+    "name": "Studio Foto Abadi · Eksterior",
+    "seed": 43475
+  },
+  {
+    "id": 113,
+    "name": "Studio Foto Abadi · Studio potret",
+    "seed": 43475
+  },
+  {
+    "id": 114,
+    "name": "Studio Foto Abadi · Kamar gelap",
+    "seed": 43475
+  },
+  {
+    "id": 115,
+    "name": "Studio Foto Abadi · Arsip negatif",
+    "seed": 43475
+  },
+  {
+    "id": 116,
+    "name": "Pabrik Gula Karangsari · Eksterior",
+    "seed": 44206
+  },
+  {
+    "id": 117,
+    "name": "Pabrik Gula Karangsari · Ruang mesin",
+    "seed": 44206
+  },
+  {
+    "id": 118,
+    "name": "Pabrik Gula Karangsari · Kantor mandor",
+    "seed": 44206
+  },
+  {
+    "id": 119,
+    "name": "Pabrik Gula Karangsari · Gudang gula",
+    "seed": 44206
+  },
+  {
+    "id": 120,
+    "name": "TPU Beringin Kembar · Gerbang",
+    "seed": 44937
+  },
+  {
+    "id": 121,
+    "name": "TPU Beringin Kembar · Lorong nisan",
+    "seed": 44937
+  },
+  {
+    "id": 122,
+    "name": "TPU Beringin Kembar · Sumur makam",
+    "seed": 44937
+  },
+  {
+    "id": 123,
+    "name": "TPU Beringin Kembar · Pohon sesaji",
+    "seed": 44937
+  },
+  {
+    "id": 124,
+    "name": "Makam Bukit Kabut · Gerbang",
+    "seed": 45668
+  },
+  {
+    "id": 125,
+    "name": "Makam Bukit Kabut · Teras batu",
+    "seed": 45668
+  },
+  {
+    "id": 126,
+    "name": "Makam Bukit Kabut · Pagar terakhir",
+    "seed": 45668
+  },
+  {
+    "id": 127,
+    "name": "Makam Bukit Kabut · Petak terlupakan",
+    "seed": 45668
+  },
+  {
+    "id": 128,
+    "name": "Pemakaman Tua Pesisir · Gerbang",
+    "seed": 46399
+  },
+  {
+    "id": 129,
+    "name": "Pemakaman Tua Pesisir · Makam pasir",
+    "seed": 46399
+  },
+  {
+    "id": 130,
+    "name": "Pemakaman Tua Pesisir · Sisa tembok",
+    "seed": 46399
+  },
+  {
+    "id": 131,
+    "name": "Pemakaman Tua Pesisir · Gapura laut",
+    "seed": 46399
+  },
+  {
+    "id": 132,
+    "name": "Alas Watu Ireng · Gerbang",
+    "seed": 47130
+  },
+  {
+    "id": 133,
+    "name": "Alas Watu Ireng · Batu belah",
+    "seed": 47130
+  },
+  {
+    "id": 134,
+    "name": "Alas Watu Ireng · Lingkar akar",
+    "seed": 47130
+  },
+  {
+    "id": 135,
+    "name": "Alas Watu Ireng · Pos kosong",
+    "seed": 47130
+  },
+  {
+    "id": 136,
+    "name": "Hutan Bambu Singsot · Gerbang",
+    "seed": 47861
+  },
+  {
+    "id": 137,
+    "name": "Hutan Bambu Singsot · Lorong bambu",
+    "seed": 47861
+  },
+  {
+    "id": 138,
+    "name": "Hutan Bambu Singsot · Jembatan bambu",
+    "seed": 47861
+  },
+  {
+    "id": 139,
+    "name": "Hutan Bambu Singsot · Sumur kering",
+    "seed": 47861
+  },
+  {
+    "id": 140,
+    "name": "Jalur Pendakian Pitu · Gerbang",
+    "seed": 48592
+  },
+  {
+    "id": 141,
+    "name": "Jalur Pendakian Pitu · Tenda biru",
+    "seed": 48592
+  },
+  {
+    "id": 142,
+    "name": "Jalur Pendakian Pitu · Undakan batu",
+    "seed": 48592
+  },
+  {
+    "id": 143,
+    "name": "Jalur Pendakian Pitu · Pos darurat",
+    "seed": 48592
+  },
+  {
+    "id": 144,
+    "name": "Jalan Lintas Memutar · Gerbang",
+    "seed": 49323
+  },
+  {
+    "id": 145,
+    "name": "Jalan Lintas Memutar · Tikungan",
+    "seed": 49323
+  },
+  {
+    "id": 146,
+    "name": "Jalan Lintas Memutar · Halte tua",
+    "seed": 49323
+  },
+  {
+    "id": 147,
+    "name": "Jalan Lintas Memutar · Palang rusak",
+    "seed": 49323
+  },
+  {
+    "id": 148,
+    "name": "Jembatan Kali Abang · Gerbang",
+    "seed": 50054
+  },
+  {
+    "id": 149,
+    "name": "Jembatan Kali Abang · Geladak kayu",
+    "seed": 50054
+  },
+  {
+    "id": 150,
+    "name": "Jembatan Kali Abang · Bantaran",
+    "seed": 50054
+  },
+  {
+    "id": 151,
+    "name": "Jembatan Kali Abang · Menara kabel",
+    "seed": 50054
+  },
+  {
+    "id": 152,
+    "name": "Rawa Kembang Mati · Gerbang",
+    "seed": 50785
+  },
+  {
+    "id": 153,
+    "name": "Rawa Kembang Mati · Titian lapuk",
+    "seed": 50785
+  },
+  {
+    "id": 154,
+    "name": "Rawa Kembang Mati · Perahu kosong",
+    "seed": 50785
+  },
+  {
+    "id": 155,
+    "name": "Rawa Kembang Mati · Gubuk jaring",
+    "seed": 50785
+  },
+  {
+    "id": 156,
+    "name": "Telaga Lembayung · Gerbang",
+    "seed": 51516
+  },
+  {
+    "id": 157,
+    "name": "Telaga Lembayung · Dermaga",
+    "seed": 51516
+  },
+  {
+    "id": 158,
+    "name": "Telaga Lembayung · Perahu tambat",
+    "seed": 51516
+  },
+  {
+    "id": 159,
+    "name": "Telaga Lembayung · Batu tepian",
+    "seed": 51516
+  }
+]

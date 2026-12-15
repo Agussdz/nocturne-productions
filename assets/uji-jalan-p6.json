@@ -1,0 +1,141 @@
+{
+  "fps": 30,
+  "direction": {
+    "story": {
+      "beats": [
+        {
+          "id": "jalan",
+          "text": "Dina melangkah di lorong hotel.",
+          "seconds": 16
+        }
+      ]
+    },
+    "scenes": {
+      "jalan": {
+        "studio": "interior-anthology",
+        "preset": 31,
+        "settings": {
+          "mode": 0,
+          "time": 5,
+          "light": 88,
+          "seed": 31,
+          "fov": 58
+        },
+        "lookdev": {
+          "hemiScale": 0.48,
+          "studioLampScale": 0.46,
+          "sunScale": 0.9,
+          "keyLightPos": [
+            -1.45,
+            2.9,
+            2.2
+          ],
+          "keyTarget": [
+            0,
+            0,
+            -1.6
+          ],
+          "keyLightIntensity": 1.65
+        },
+        "interactiveProps": [
+          {
+            "key": "pintu_304",
+            "type": "door",
+            "roomNumber": "304",
+            "wallFrame": true,
+            "wallSideWidth": 1.85,
+            "wallHeight": 4.5,
+            "wallColor": 5654074,
+            "wainscotColor": 3482143,
+            "x": 0,
+            "y": 0,
+            "z": -2.45,
+            "yaw": 0,
+            "open": 0
+          }
+        ],
+        "actors": [
+          {
+            "studio": "human",
+            "castId": "DINA",
+            "character": {
+              "age": 2,
+              "hair": 8,
+              "face": 2,
+              "eyes": 1,
+              "body": 0,
+              "sex": 1,
+              "spark": 0
+            },
+            "outfit": 40,
+            "at": [
+              0,
+              0,
+              4
+            ],
+            "end": [
+              0,
+              0,
+              -0.65
+            ],
+            "heightMeters": 1.66,
+            "sceneStart": "back",
+            "fill": 0.39,
+            "queue": [
+              {
+                "motion": "walk",
+                "seconds": 16
+              }
+            ],
+            "acting": {
+              "seed": 11,
+              "emotion": "uneasy",
+              "cues": [
+                {
+                  "at": 0,
+                  "emotion": "uneasy"
+                },
+                {
+                  "at": 1.4,
+                  "emotion": "dread"
+                }
+              ]
+            },
+            "freeHands": true
+          }
+        ],
+        "horror": {
+          "vignette": 0.28
+        },
+        "autoCamera": {
+          "castId": "DINA"
+        },
+        "angles": {
+          "tracking": {
+            "autoCamera": {
+              "castId": "DINA",
+              "distance": 1.95,
+              "distDelta": 0
+            }
+          },
+          "medium": {
+            "autoCamera": {
+              "castId": "DINA",
+              "distance": 1.85
+            }
+          },
+          "lowAngle": {
+            "autoCamera": {
+              "castId": "DINA",
+              "distance": 1.14,
+              "yaw": 1.46,
+              "sceneStart": "side",
+              "elev": 0,
+              "distDelta": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

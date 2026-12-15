@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "name": "Telaga Kemuning",
+    "seed": 40176
+  },
+  {
+    "id": 1,
+    "name": "Danau Pulau Tunggal",
+    "seed": 41339
+  },
+  {
+    "id": 2,
+    "name": "Situ Teratai",
+    "seed": 42502
+  },
+  {
+    "id": 3,
+    "name": "Telaga Segara Kabut",
+    "seed": 43665
+  },
+  {
+    "id": 4,
+    "name": "Danau Kaldera",
+    "seed": 44828
+  },
+  {
+    "id": 5,
+    "name": "Waduk Senja",
+    "seed": 45991
+  },
+  {
+    "id": 6,
+    "name": "Kampung Atas Air",
+    "seed": 47154
+  },
+  {
+    "id": 7,
+    "name": "Telaga Punden",
+    "seed": 48317
+  },
+  {
+    "id": 8,
+    "name": "Rawa Gelagah",
+    "seed": 49480
+  },
+  {
+    "id": 9,
+    "name": "Rawa Gambut",
+    "seed": 50643
+  },
+  {
+    "id": 10,
+    "name": "Hutan Tergenang",
+    "seed": 51806
+  },
+  {
+    "id": 11,
+    "name": "Rawa Pohon Mati",
+    "seed": 52969
+  },
+  {
+    "id": 12,
+    "name": "Dermaga Sunyi",
+    "seed": 54132
+  },
+  {
+    "id": 13,
+    "name": "Danau Beringin Kembar",
+    "seed": 55295
+  },
+  {
+    "id": 14,
+    "name": "Rawa Kunang-Kunang",
+    "seed": 56458
+  }
+]

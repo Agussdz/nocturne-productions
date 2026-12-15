@@ -1,0 +1,7295 @@
+{
+  "narasi": {
+    "format": "nocturne-scene-33",
+    "contoh": {
+      "format": "nocturne-scene-33",
+      "sceneStart": "side",
+      "queue": [
+        {
+          "preset": "A021"
+        },
+        {
+          "motion": "idle",
+          "seconds": 4,
+          "view": "front",
+          "from": 90,
+          "to": 50,
+          "layers": {
+            "mood": "fear"
+          },
+          "events": [
+            {
+              "at": 1.4,
+              "key": "voice",
+              "value": "whisper"
+            }
+          ]
+        }
+      ]
+    },
+    "aturan": [
+      "Keluarkan hanya JSON valid. Satu adegan mengendalikan satu tokoh. Gunakan nocturne-scene-33 untuk memakai karakter yang sedang terbuka atau nocturne-3 beserta character dan queue untuk proyek lengkap.",
+      "Setiap entri queue berisi preset seperti A021 atau satu klip dengan motion berupa kode atau nomor. Preset diperluas saat impor. Untuk menyesuaikan isinya pakai klip terpisah. Maksimal 300 klip setelah perluasan.",
+      "seconds 0.2 sampai 120 detik. Gerak berulang mengikuti motionRate, gerak tunggal menyesuaikan durasi. layers.fade 0 sampai 1000 ms. from dan to untuk intensitas emosi 0 sampai 100. ease mengatur perubahan posisi dan intensitas.",
+      "sceneStart menentukan arah awal. view diwariskan jika kosong. x0 dan x1 dari -70 sampai 70, y0 dan y1 dari -15 sampai 15. Pusat 0, kanan dan atas positif, satuan persen dari setengah bingkai. Posisi awal mengikuti akhir sebelumnya jika kosong.",
+      "events berisi maksimal 64 objek per klip. at dalam detik lokal, key dari pemicu, value dari pilihan. pulse berlaku sesaat. Perubahan lain bertahan sampai diganti atau klip selesai. itemL dan itemR berupa angka. Pemicu benda menonaktifkan benda otomatis selama sisa klip."
+    ],
+    "arah": {
+      "inherit": "Ikuti sebelumnya",
+      "front": "Depan",
+      "side": "Samping kanan",
+      "sideLeft": "Samping kiri",
+      "back": "Belakang"
+    },
+    "kurva": {
+      "linear": "Konstan",
+      "smooth": "Halus",
+      "in": "Makin cepat",
+      "out": "Melambat"
+    },
+    "pemicu": {
+      "pulse": "Reaksi singkat",
+      "beam": "Cahaya senter",
+      "mood": "Emosi",
+      "voice": "Suara",
+      "effect": "Efek",
+      "head": "Kepala",
+      "gaze": "Tatapan",
+      "brow": "Alis",
+      "leftArm": "Lengan kiri",
+      "rightArm": "Lengan kanan",
+      "stance": "Postur",
+      "breath": "Napas",
+      "blink": "Kedipan",
+      "itemL": "Benda kiri",
+      "itemR": "Benda kanan"
+    },
+    "pilihan": {
+      "pulse": {
+        "blink": "Kedip",
+        "nod": "Angguk",
+        "look": "Menoleh",
+        "wave": "Lambai"
+      },
+      "beam": {
+        "on": "Menyala",
+        "off": "Padam"
+      },
+      "stance": {
+        "auto": "Ikuti gerak",
+        "straight": "Tegak",
+        "forward": "Condong maju",
+        "back": "Menjauh",
+        "caution": "Merendah",
+        "tired": "Lesu"
+      },
+      "head": {
+        "auto": "Ikuti gerak",
+        "look": "Menoleh",
+        "nod": "Mengangguk",
+        "shake": "Menggeleng",
+        "listen": "Menyimak",
+        "bow": "Menunduk",
+        "lift": "Mendongak",
+        "still": "Stabil"
+      },
+      "gaze": {
+        "auto": "Ikuti gerak",
+        "pointer": "Ikuti kursor",
+        "scan": "Memeriksa sekitar",
+        "left": "Kiri layar",
+        "right": "Kanan layar",
+        "down": "Ke bawah",
+        "up": "Ke atas",
+        "steady": "Lurus"
+      },
+      "brow": {
+        "auto": "Ikuti gerak",
+        "raise": "Terangkat",
+        "focus": "Mengernyit",
+        "uneven": "Sebelah naik",
+        "worry": "Khawatir"
+      },
+      "voice": {
+        "auto": "Ikuti gerak",
+        "talk": "Bicara",
+        "soft": "Pelan",
+        "firm": "Tegas",
+        "whisper": "Bisik",
+        "halting": "Terbata-bata",
+        "loud": "Lantang",
+        "off": "Diam"
+      },
+      "leftArm": {
+        "auto": "Ikuti gerak",
+        "rest": "Rileks",
+        "chest": "Di dada",
+        "guard": "Siaga",
+        "hold": "Bawa benda",
+        "point": "Menunjuk",
+        "wave": "Melambai",
+        "explain": "Menjelaskan",
+        "stop": "Menahan",
+        "hip": "Di pinggang"
+      },
+      "rightArm": {
+        "auto": "Ikuti gerak",
+        "rest": "Rileks",
+        "chest": "Di dada",
+        "guard": "Siaga",
+        "hold": "Bawa benda",
+        "point": "Menunjuk",
+        "wave": "Melambai",
+        "explain": "Menjelaskan",
+        "stop": "Menahan",
+        "hip": "Di pinggang"
+      },
+      "breath": {
+        "auto": "Ikuti aktivitas",
+        "quiet": "Tenang",
+        "fast": "Cepat",
+        "heavy": "Berat",
+        "off": "Mati"
+      },
+      "blink": {
+        "auto": "Alami",
+        "often": "Sering",
+        "rare": "Jarang",
+        "off": "Mati"
+      },
+      "mood": {
+        "none": "Netral",
+        "fear": "Takut",
+        "panic": "Panik",
+        "freeze": "Terpaku",
+        "anxious": "Cemas",
+        "suspicious": "Curiga",
+        "scream": "Menjerit",
+        "sad": "Sedih",
+        "holding": "Menahan tangis",
+        "cry": "Menangis",
+        "sob": "Terisak",
+        "grief": "Meratap",
+        "plea": "Memohon",
+        "anger": "Marah",
+        "debate": "Berdebat",
+        "oppose": "Membantah",
+        "shout": "Membentak",
+        "hurt": "Tersinggung",
+        "insist": "Meyakinkan",
+        "smile": "Tersenyum",
+        "joy": "Gembira",
+        "laugh": "Tertawa",
+        "relief": "Lega",
+        "shy": "Malu",
+        "comfort": "Menghibur",
+        "wonder": "Takjub",
+        "confused": "Bingung",
+        "doubt": "Ragu",
+        "secret": "Berbisik",
+        "ominous": "Seringai",
+        "trance": "Tatapan kosong"
+      },
+      "effect": {
+        "auto": "Sesuai emosi",
+        "off": "Tanpa efek",
+        "tears": "Air mata",
+        "sweat": "Keringat",
+        "both": "Keduanya"
+      },
+      "itemL": {
+        "0": "Senter pendek",
+        "1": "Senter panjang",
+        "2": "Lentera minyak",
+        "3": "Lampu badai",
+        "4": "Obor",
+        "5": "Buku kecil",
+        "6": "Buku tebal",
+        "7": "Gulungan kertas",
+        "8": "Peta lipat",
+        "9": "Surat",
+        "10": "Keranjang anyam",
+        "11": "Tas tangan",
+        "12": "Koper",
+        "13": "Tongkat jalan",
+        "14": "Tongkat pengembara",
+        "15": "Payung lipat",
+        "16": "Payung terbuka",
+        "17": "Cangkir",
+        "18": "Botol",
+        "19": "Ember",
+        "20": "Kunci",
+        "21": "Mainan",
+        "22": "Setangkai bunga",
+        "23": "Buket bunga",
+        "24": "Kamera",
+        "25": "Telepon",
+        "26": "Pengeras suara",
+        "27": "Kotak perkakas",
+        "28": "Kain lipat",
+        "29": "Kantong belanja",
+        "30": "Buku terbuka",
+        "31": "Pensil",
+        "32": "Sendok",
+        "33": "Mangkuk",
+        "34": "Sapu ijuk",
+        "35": "Kompas",
+        "36": "Naskah terbuka",
+        "37": "Kipas lipat",
+        "-2": "Ikuti busana",
+        "-1": "Kosong"
+      },
+      "itemR": {
+        "0": "Senter pendek",
+        "1": "Senter panjang",
+        "2": "Lentera minyak",
+        "3": "Lampu badai",
+        "4": "Obor",
+        "5": "Buku kecil",
+        "6": "Buku tebal",
+        "7": "Gulungan kertas",
+        "8": "Peta lipat",
+        "9": "Surat",
+        "10": "Keranjang anyam",
+        "11": "Tas tangan",
+        "12": "Koper",
+        "13": "Tongkat jalan",
+        "14": "Tongkat pengembara",
+        "15": "Payung lipat",
+        "16": "Payung terbuka",
+        "17": "Cangkir",
+        "18": "Botol",
+        "19": "Ember",
+        "20": "Kunci",
+        "21": "Mainan",
+        "22": "Setangkai bunga",
+        "23": "Buket bunga",
+        "24": "Kamera",
+        "25": "Telepon",
+        "26": "Pengeras suara",
+        "27": "Kotak perkakas",
+        "28": "Kain lipat",
+        "29": "Kantong belanja",
+        "30": "Buku terbuka",
+        "31": "Pensil",
+        "32": "Sendok",
+        "33": "Mangkuk",
+        "34": "Sapu ijuk",
+        "35": "Kompas",
+        "36": "Naskah terbuka",
+        "37": "Kipas lipat",
+        "-2": "Ikuti busana",
+        "-1": "Kosong"
+      }
+    },
+    "preset": [
+      {
+        "id": "A001",
+        "nama": "Membuka percakapan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "greet",
+            "smile",
+            2.1
+          ],
+          [
+            "talk",
+            "smile",
+            3
+          ],
+          [
+            "listen",
+            "none",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A002",
+        "nama": "Meminta penjelasan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "shrug",
+            "confused",
+            2.45
+          ],
+          [
+            "talk",
+            "doubt",
+            2
+          ],
+          [
+            "listen",
+            "anxious",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A003",
+        "nama": "Menjawab dengan ragu",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "ponder",
+            "doubt",
+            3.6
+          ],
+          [
+            "talk",
+            "anxious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A004",
+        "nama": "Menjelaskan arah",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "point",
+            "none",
+            2
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ],
+          [
+            "nod",
+            "smile",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A005",
+        "nama": "Menanyakan kabar",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "wave",
+            "joy",
+            2.45
+          ],
+          [
+            "talk",
+            "smile",
+            2
+          ],
+          [
+            "listen",
+            "comfort",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A006",
+        "nama": "Membocorkan rahasia",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "look",
+            "suspicious",
+            1.9
+          ],
+          [
+            "quiet",
+            "secret",
+            2.4
+          ],
+          [
+            "talk",
+            "secret",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A007",
+        "nama": "Menyampaikan kabar baik",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "beckon",
+            "smile",
+            2.4
+          ],
+          [
+            "talk",
+            "joy",
+            3
+          ],
+          [
+            "clap",
+            "joy",
+            2.8
+          ]
+        ]
+      },
+      {
+        "id": "A008",
+        "nama": "Menyampaikan kabar buruk",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "sigh",
+            "sad",
+            3.5
+          ],
+          [
+            "talk",
+            "holding",
+            4
+          ],
+          [
+            "listen",
+            "sad",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A009",
+        "nama": "Berpikir sebelum menjawab",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "listen",
+            "none",
+            2.6
+          ],
+          [
+            "ponder",
+            "confused",
+            3.6
+          ],
+          [
+            "nod",
+            "relief",
+            1.7
+          ],
+          [
+            "talk",
+            "none",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A010",
+        "nama": "Mengoreksi dengan sopan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "shake",
+            "smile",
+            1.6
+          ],
+          [
+            "talk",
+            "none",
+            3
+          ],
+          [
+            "nod",
+            "smile",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A011",
+        "nama": "Mengakhiri panggilan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "call",
+            "none",
+            3
+          ],
+          [
+            "call",
+            "smile",
+            2
+          ],
+          [
+            "text",
+            "relief",
+            3.3
+          ]
+        ]
+      },
+      {
+        "id": "A012",
+        "nama": "Menyimak sambil duduk",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "sit",
+            "none",
+            1.45
+          ],
+          [
+            "seated",
+            "none",
+            3
+          ],
+          [
+            "seated",
+            "smile",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A013",
+        "nama": "Berkomentar sambil berjalan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "walk",
+            "none",
+            2
+          ],
+          [
+            "walk",
+            "smile",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A014",
+        "nama": "Menawar harga",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "point",
+            "doubt",
+            2.3
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ],
+          [
+            "shrug",
+            "smile",
+            2.45
+          ]
+        ]
+      },
+      {
+        "id": "A015",
+        "nama": "Mengulang pertanyaan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "listenClose",
+            "confused",
+            3.2
+          ],
+          [
+            "shake",
+            "confused",
+            1.6
+          ],
+          [
+            "talk",
+            "doubt",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A016",
+        "nama": "Menenangkan lawan bicara",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "stop",
+            "comfort",
+            2.4
+          ],
+          [
+            "talk",
+            "comfort",
+            4
+          ],
+          [
+            "nod",
+            "comfort",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A017",
+        "nama": "Mengakui kesalahan",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "idle",
+            "shy",
+            2
+          ],
+          [
+            "talk",
+            "holding",
+            3
+          ],
+          [
+            "salute",
+            "sad",
+            3.15
+          ]
+        ]
+      },
+      {
+        "id": "A018",
+        "nama": "Menjelaskan isi buku",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "read",
+            "none",
+            4.8
+          ],
+          [
+            "talk",
+            "wonder",
+            3
+          ],
+          [
+            "point",
+            "smile",
+            2.3
+          ]
+        ]
+      },
+      {
+        "id": "A019",
+        "nama": "Bergurau lalu tertawa",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "talk",
+            "ominous",
+            2
+          ],
+          [
+            "talk",
+            "joy",
+            2
+          ],
+          [
+            "idle",
+            "laugh",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A020",
+        "nama": "Berpamitan singkat",
+        "kategori": "Percakapan dan dialog",
+        "klip": [
+          [
+            "thank",
+            "smile",
+            2.6
+          ],
+          [
+            "wave",
+            "smile",
+            2.45
+          ],
+          [
+            "turn",
+            "none",
+            1.1
+          ],
+          [
+            "walk",
+            "none",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A021",
+        "nama": "Langkah di belakang",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "walk",
+            "anxious",
+            2
+          ],
+          [
+            "still",
+            "freeze",
+            2.2
+          ],
+          [
+            "behind",
+            "fear",
+            3
+          ],
+          [
+            "run",
+            "panic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A022",
+        "nama": "Ketukan tengah malam",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "listenClose",
+            "suspicious",
+            3.2
+          ],
+          [
+            "look",
+            "anxious",
+            1.9
+          ],
+          [
+            "door",
+            "fear",
+            2.4
+          ],
+          [
+            "shock",
+            "panic",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "A023",
+        "nama": "Memeriksa lorong gelap",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "light",
+            "suspicious",
+            3
+          ],
+          [
+            "sneak",
+            "anxious",
+            3
+          ],
+          [
+            "light",
+            "fear",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A024",
+        "nama": "Bayangan di jendela",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "idle",
+            "none",
+            1
+          ],
+          [
+            "still",
+            "anxious",
+            1
+          ],
+          [
+            "retreat",
+            "fear",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A025",
+        "nama": "Menahan napas",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "sneak",
+            "fear",
+            2
+          ],
+          [
+            "still",
+            "freeze",
+            3
+          ],
+          [
+            "listenClose",
+            "anxious",
+            3.2
+          ]
+        ]
+      },
+      {
+        "id": "A026",
+        "nama": "Mengintip lalu mundur",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "sneak",
+            "suspicious",
+            3
+          ],
+          [
+            "look",
+            "fear",
+            1.9
+          ],
+          [
+            "retreat",
+            "panic",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A027",
+        "nama": "Berbisik meminta diam",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "quiet",
+            "fear",
+            2.4
+          ],
+          [
+            "talk",
+            "secret",
+            2
+          ],
+          [
+            "listenClose",
+            "anxious",
+            3.2
+          ]
+        ]
+      },
+      {
+        "id": "A028",
+        "nama": "Terbangun karena suara",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "seated",
+            "none",
+            2
+          ],
+          [
+            "seated",
+            "fear",
+            2
+          ],
+          [
+            "rise",
+            "anxious",
+            1.45
+          ],
+          [
+            "behind",
+            "suspicious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A029",
+        "nama": "Mendengar bisikan",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "idle",
+            "anxious",
+            2
+          ],
+          [
+            "listenClose",
+            "fear",
+            3.2
+          ],
+          [
+            "shake",
+            "panic",
+            1.6
+          ]
+        ]
+      },
+      {
+        "id": "A030",
+        "nama": "Senter mendadak padam",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "light",
+            "anxious",
+            3
+          ],
+          [
+            "still",
+            "freeze",
+            1
+          ],
+          [
+            "shock",
+            "fear",
+            2.4
+          ]
+        ]
+      },
+      {
+        "id": "A031",
+        "nama": "Lentera di ujung jalan",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "lamp",
+            "suspicious",
+            3
+          ],
+          [
+            "carry",
+            "anxious",
+            2
+          ],
+          [
+            "lamp",
+            "fear",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A032",
+        "nama": "Berhadapan dengan sosok",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "point",
+            "suspicious",
+            2.3
+          ],
+          [
+            "still",
+            "freeze",
+            2
+          ],
+          [
+            "idle",
+            "scream",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A033",
+        "nama": "Menghindari benda jatuh",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "look",
+            "anxious",
+            1
+          ],
+          [
+            "duck",
+            "panic",
+            2.6
+          ],
+          [
+            "shield",
+            "fear",
+            2.8
+          ]
+        ]
+      },
+      {
+        "id": "A034",
+        "nama": "Mencoba membuka pintu",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "knock",
+            "doubt",
+            2.65
+          ],
+          [
+            "listenClose",
+            "fear",
+            3.2
+          ],
+          [
+            "door",
+            "anxious",
+            2.4
+          ],
+          [
+            "retreat",
+            "panic",
+            3.2
+          ]
+        ]
+      },
+      {
+        "id": "A035",
+        "nama": "Dikejar di jalan sepi",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "run",
+            "fear",
+            2
+          ],
+          [
+            "behind",
+            "panic",
+            1
+          ],
+          [
+            "run",
+            "panic",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A036",
+        "nama": "Lelah setelah kabur",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "run",
+            "panic",
+            2
+          ],
+          [
+            "knees",
+            "fear",
+            3
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A037",
+        "nama": "Memperingatkan teman",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "stop",
+            "fear",
+            2.4
+          ],
+          [
+            "point",
+            "panic",
+            2
+          ],
+          [
+            "beckon",
+            "anxious",
+            2.4
+          ]
+        ]
+      },
+      {
+        "id": "A038",
+        "nama": "Mencari sumber tangis",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "listenClose",
+            "sad",
+            3.2
+          ],
+          [
+            "light",
+            "anxious",
+            3
+          ],
+          [
+            "behind",
+            "fear",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A039",
+        "nama": "Tatapan kosong berubah",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "idle",
+            "trance",
+            3
+          ],
+          [
+            "idle",
+            "ominous",
+            3
+          ],
+          [
+            "talk",
+            "ominous",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A040",
+        "nama": "Ketakutan sampai menangis",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "shock",
+            "fear",
+            1
+          ],
+          [
+            "idle",
+            "holding",
+            2
+          ],
+          [
+            "idle",
+            "sob",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A041",
+        "nama": "Melindungi diri",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "retreat",
+            "fear",
+            3.2
+          ],
+          [
+            "shield",
+            "panic",
+            3
+          ],
+          [
+            "still",
+            "anxious",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A042",
+        "nama": "Tidak berani menoleh",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "walk",
+            "suspicious",
+            2
+          ],
+          [
+            "still",
+            "fear",
+            3
+          ],
+          [
+            "behind",
+            "freeze",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A043",
+        "nama": "Menyangka keadaan aman",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "sigh",
+            "relief",
+            3.5
+          ],
+          [
+            "walk",
+            "none",
+            2
+          ],
+          [
+            "shock",
+            "panic",
+            1
+          ],
+          [
+            "run",
+            "fear",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A044",
+        "nama": "Teror lewat telepon",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "call",
+            "none",
+            2
+          ],
+          [
+            "call",
+            "anxious",
+            3
+          ],
+          [
+            "call",
+            "fear",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A045",
+        "nama": "Keluar dari persembunyian",
+        "kategori": "Ketakutan dan horor",
+        "klip": [
+          [
+            "duck",
+            "anxious",
+            2.6
+          ],
+          [
+            "look",
+            "suspicious",
+            1.9
+          ],
+          [
+            "sneak",
+            "anxious",
+            3
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A046",
+        "nama": "Mata mulai berkaca",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "listen",
+            "sad",
+            2.6
+          ],
+          [
+            "idle",
+            "holding",
+            3
+          ],
+          [
+            "idle",
+            "cry",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A047",
+        "nama": "Menangis tersedu",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "idle",
+            "cry",
+            2
+          ],
+          [
+            "idle",
+            "sob",
+            4
+          ],
+          [
+            "wipe",
+            "sad",
+            2.65
+          ]
+        ]
+      },
+      {
+        "id": "A048",
+        "nama": "Berusaha tegar",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "idle",
+            "holding",
+            3
+          ],
+          [
+            "sigh",
+            "sad",
+            3.5
+          ],
+          [
+            "nod",
+            "holding",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A049",
+        "nama": "Menyeka air mata",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "idle",
+            "cry",
+            3
+          ],
+          [
+            "wipe",
+            "cry",
+            2.65
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A050",
+        "nama": "Meratap kehilangan",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "still",
+            "freeze",
+            2.2
+          ],
+          [
+            "idle",
+            "grief",
+            4
+          ],
+          [
+            "bowLow",
+            "grief",
+            4.4
+          ]
+        ]
+      },
+      {
+        "id": "A051",
+        "nama": "Memohon kesempatan",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "talk",
+            "plea",
+            3
+          ],
+          [
+            "pray",
+            "plea",
+            4
+          ],
+          [
+            "bowLow",
+            "sad",
+            4.4
+          ]
+        ]
+      },
+      {
+        "id": "A052",
+        "nama": "Menyembunyikan tangis",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "look",
+            "holding",
+            1.9
+          ],
+          [
+            "turn",
+            "sad",
+            1.1
+          ],
+          [
+            "idle",
+            "sob",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A053",
+        "nama": "Kecewa diam-diam",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "listen",
+            "hurt",
+            2.6
+          ],
+          [
+            "shake",
+            "sad",
+            1.6
+          ],
+          [
+            "idle",
+            "sad",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A054",
+        "nama": "Bercerita sambil terisak",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "talk",
+            "cry",
+            4
+          ],
+          [
+            "wipe",
+            "sob",
+            2.65
+          ],
+          [
+            "talk",
+            "sad",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A055",
+        "nama": "Melepas kepergian",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "wave",
+            "holding",
+            2.45
+          ],
+          [
+            "still",
+            "sad",
+            2.2
+          ],
+          [
+            "idle",
+            "cry",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "A056",
+        "nama": "Terpukul setelah membaca",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "read",
+            "anxious",
+            4.8
+          ],
+          [
+            "still",
+            "sad",
+            2.2
+          ],
+          [
+            "sigh",
+            "holding",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A057",
+        "nama": "Tangis dalam doa",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "pray",
+            "holding",
+            3
+          ],
+          [
+            "pray",
+            "cry",
+            4
+          ],
+          [
+            "wipe",
+            "sad",
+            2.65
+          ]
+        ]
+      },
+      {
+        "id": "A058",
+        "nama": "Mengumpulkan keberanian",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "seated",
+            "sad",
+            3
+          ],
+          [
+            "seated",
+            "holding",
+            2
+          ],
+          [
+            "rise",
+            "insist",
+            1.45
+          ]
+        ]
+      },
+      {
+        "id": "A059",
+        "nama": "Menghibur diri",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "wipe",
+            "cry",
+            2.65
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ],
+          [
+            "idle",
+            "smile",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A060",
+        "nama": "Menerima kenyataan",
+        "kategori": "Kesedihan dan tangisan",
+        "klip": [
+          [
+            "shake",
+            "holding",
+            1.6
+          ],
+          [
+            "sigh",
+            "sad",
+            3.5
+          ],
+          [
+            "nod",
+            "relief",
+            1.7
+          ],
+          [
+            "walk",
+            "sad",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A061",
+        "nama": "Membantah tuduhan",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "shake",
+            "oppose",
+            1.6
+          ],
+          [
+            "talk",
+            "debate",
+            3
+          ],
+          [
+            "point",
+            "anger",
+            2.3
+          ]
+        ]
+      },
+      {
+        "id": "A062",
+        "nama": "Menolak dengan tegas",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "refuse",
+            "doubt",
+            2.2
+          ],
+          [
+            "stop",
+            "oppose",
+            2
+          ],
+          [
+            "cross",
+            "anger",
+            3.8
+          ]
+        ]
+      },
+      {
+        "id": "A063",
+        "nama": "Mendebat satu per satu",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "listen",
+            "suspicious",
+            2.6
+          ],
+          [
+            "talk",
+            "debate",
+            4
+          ],
+          [
+            "talk",
+            "insist",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A064",
+        "nama": "Menuntut jawaban",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "point",
+            "anger",
+            2
+          ],
+          [
+            "talk",
+            "shout",
+            2
+          ],
+          [
+            "listen",
+            "anger",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A065",
+        "nama": "Tersinggung lalu diam",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "listen",
+            "none",
+            2.6
+          ],
+          [
+            "still",
+            "hurt",
+            2.2
+          ],
+          [
+            "cross",
+            "hurt",
+            3.8
+          ]
+        ]
+      },
+      {
+        "id": "A066",
+        "nama": "Melerai pertengkaran",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "stop",
+            "shout",
+            2.4
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ],
+          [
+            "invite",
+            "comfort",
+            2.7
+          ]
+        ]
+      },
+      {
+        "id": "A067",
+        "nama": "Mengajukan keberatan",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "beckon",
+            "doubt",
+            2.4
+          ],
+          [
+            "talk",
+            "oppose",
+            4
+          ],
+          [
+            "shake",
+            "oppose",
+            1.6
+          ]
+        ]
+      },
+      {
+        "id": "A068",
+        "nama": "Menyindir lawan bicara",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "cross",
+            "ominous",
+            3.8
+          ],
+          [
+            "talk",
+            "ominous",
+            3
+          ],
+          [
+            "shrug",
+            "doubt",
+            2.45
+          ]
+        ]
+      },
+      {
+        "id": "A069",
+        "nama": "Menahan amarah",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "idle",
+            "anger",
+            3
+          ],
+          [
+            "sigh",
+            "anger",
+            3.5
+          ],
+          [
+            "talk",
+            "insist",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A070",
+        "nama": "Membela diri",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "retreat",
+            "hurt",
+            3.2
+          ],
+          [
+            "talk",
+            "oppose",
+            3
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A071",
+        "nama": "Mengusir dengan marah",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "stop",
+            "anger",
+            2.4
+          ],
+          [
+            "point",
+            "shout",
+            2
+          ],
+          [
+            "cross",
+            "anger",
+            3.8
+          ]
+        ]
+      },
+      {
+        "id": "A072",
+        "nama": "Memotong pembicaraan",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "listen",
+            "doubt",
+            2.6
+          ],
+          [
+            "stop",
+            "debate",
+            2.4
+          ],
+          [
+            "talk",
+            "oppose",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A073",
+        "nama": "Membuat kesepakatan",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "ponder",
+            "doubt",
+            3.6
+          ],
+          [
+            "nod",
+            "insist",
+            1.7
+          ],
+          [
+            "talk",
+            "relief",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A074",
+        "nama": "Menyerah berdebat",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "shrug",
+            "anger",
+            2.45
+          ],
+          [
+            "sigh",
+            "hurt",
+            3.5
+          ],
+          [
+            "turn",
+            "hurt",
+            1.1
+          ]
+        ]
+      },
+      {
+        "id": "A075",
+        "nama": "Meminta maaf setelah marah",
+        "kategori": "Konflik dan perdebatan",
+        "klip": [
+          [
+            "talk",
+            "anger",
+            2
+          ],
+          [
+            "sigh",
+            "sad",
+            3.5
+          ],
+          [
+            "salute",
+            "holding",
+            3.15
+          ],
+          [
+            "talk",
+            "shy",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A076",
+        "nama": "Bangun pagi",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "seated",
+            "none",
+            2
+          ],
+          [
+            "rise",
+            "none",
+            1.45
+          ],
+          [
+            "yawn",
+            "none",
+            3.4
+          ],
+          [
+            "stretch",
+            "relief",
+            3.6
+          ]
+        ]
+      },
+      {
+        "id": "A077",
+        "nama": "Istirahat siang",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "sit",
+            "none",
+            1.45
+          ],
+          [
+            "seated",
+            "relief",
+            3
+          ],
+          [
+            "seated",
+            "none",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A078",
+        "nama": "Makan terburu-buru",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "eat",
+            "anxious",
+            3
+          ],
+          [
+            "eat",
+            "none",
+            3
+          ],
+          [
+            "sip",
+            "relief",
+            3.4
+          ]
+        ]
+      },
+      {
+        "id": "A079",
+        "nama": "Menikmati teh",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "cup",
+            "none",
+            3.6
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ],
+          [
+            "cup",
+            "smile",
+            3.6
+          ]
+        ]
+      },
+      {
+        "id": "A080",
+        "nama": "Membaca dan mencatat",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "read",
+            "none",
+            4.8
+          ],
+          [
+            "write",
+            "none",
+            4
+          ],
+          [
+            "read",
+            "doubt",
+            4.8
+          ]
+        ]
+      },
+      {
+        "id": "A081",
+        "nama": "Pesan tak terduga",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "text",
+            "none",
+            3.3
+          ],
+          [
+            "shock",
+            "wonder",
+            1
+          ],
+          [
+            "text",
+            "joy",
+            3.3
+          ]
+        ]
+      },
+      {
+        "id": "A082",
+        "nama": "Menyapu sambil bersenandung",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "sweep",
+            "none",
+            3
+          ],
+          [
+            "sweep",
+            "smile",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "A083",
+        "nama": "Menunggu balasan",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "text",
+            "anxious",
+            3.3
+          ],
+          [
+            "idle",
+            "doubt",
+            2
+          ],
+          [
+            "text",
+            "relief",
+            3.3
+          ]
+        ]
+      },
+      {
+        "id": "A084",
+        "nama": "Pulang membawa belanja",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "haul",
+            "none",
+            4
+          ],
+          [
+            "haul",
+            "smile",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A085",
+        "nama": "Kelelahan bekerja",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "write",
+            "none",
+            4
+          ],
+          [
+            "yawn",
+            "none",
+            3.4
+          ],
+          [
+            "sigh",
+            "sad",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A086",
+        "nama": "Haus setelah olahraga",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "run",
+            "joy",
+            2
+          ],
+          [
+            "knees",
+            "none",
+            2
+          ],
+          [
+            "sip",
+            "relief",
+            3.4
+          ]
+        ]
+      },
+      {
+        "id": "A087",
+        "nama": "Memeriksa barang hilang",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "ponder",
+            "confused",
+            3.6
+          ],
+          [
+            "look",
+            "doubt",
+            1.9
+          ],
+          [
+            "walk",
+            "anxious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A088",
+        "nama": "Perut terasa sakit",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "walk",
+            "none",
+            2
+          ],
+          [
+            "ache",
+            "anxious",
+            3
+          ],
+          [
+            "knees",
+            "sad",
+            3.25
+          ]
+        ]
+      },
+      {
+        "id": "A089",
+        "nama": "Menunggu di depan pintu",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "knock",
+            "none",
+            2.65
+          ],
+          [
+            "idle",
+            "none",
+            2
+          ],
+          [
+            "knock",
+            "doubt",
+            2.65
+          ]
+        ]
+      },
+      {
+        "id": "A090",
+        "nama": "Menyapa tetangga",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "walk",
+            "none",
+            2
+          ],
+          [
+            "wave",
+            "smile",
+            2.45
+          ],
+          [
+            "talk",
+            "joy",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A091",
+        "nama": "Membaca pesan penting",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "text",
+            "none",
+            3.3
+          ],
+          [
+            "ponder",
+            "suspicious",
+            3.6
+          ],
+          [
+            "call",
+            "anxious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A092",
+        "nama": "Mencatat pesanan",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "listen",
+            "none",
+            2.6
+          ],
+          [
+            "write",
+            "none",
+            4
+          ],
+          [
+            "nod",
+            "smile",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A093",
+        "nama": "Menelepon keluarga",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "call",
+            "joy",
+            3
+          ],
+          [
+            "call",
+            "smile",
+            2
+          ],
+          [
+            "call",
+            "laugh",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A094",
+        "nama": "Mengusir gerah",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "fan",
+            "none",
+            3
+          ],
+          [
+            "fan",
+            "anxious",
+            3
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A095",
+        "nama": "Mengantuk saat membaca",
+        "kategori": "Keseharian",
+        "klip": [
+          [
+            "read",
+            "none",
+            4.8
+          ],
+          [
+            "yawn",
+            "none",
+            3.4
+          ],
+          [
+            "read",
+            "none",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A096",
+        "nama": "Tersesat di hutan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "map",
+            "confused",
+            4
+          ],
+          [
+            "look",
+            "anxious",
+            1.9
+          ],
+          [
+            "compass",
+            "doubt",
+            3.2
+          ]
+        ]
+      },
+      {
+        "id": "A097",
+        "nama": "Memulai pendakian",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "compass",
+            "none",
+            3.2
+          ],
+          [
+            "nod",
+            "insist",
+            1.7
+          ],
+          [
+            "hike",
+            "smile",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "A098",
+        "nama": "Menemukan jalur baru",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "map",
+            "doubt",
+            4
+          ],
+          [
+            "point",
+            "wonder",
+            2.3
+          ],
+          [
+            "hike",
+            "relief",
+            4
+          ]
+        ]
+      },
+      {
+        "id": "A099",
+        "nama": "Berteduh dari hujan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "rain",
+            "anxious",
+            4
+          ],
+          [
+            "rain",
+            "none",
+            2
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A100",
+        "nama": "Melihat puncak",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "hike",
+            "none",
+            4
+          ],
+          [
+            "idle",
+            "wonder",
+            2
+          ],
+          [
+            "photo",
+            "joy",
+            3.4
+          ]
+        ]
+      },
+      {
+        "id": "A101",
+        "nama": "Menembus kabut",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "hike",
+            "anxious",
+            3
+          ],
+          [
+            "compass",
+            "suspicious",
+            3.2
+          ],
+          [
+            "hike",
+            "anxious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A102",
+        "nama": "Memotret perjalanan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "walk",
+            "smile",
+            2
+          ],
+          [
+            "photo",
+            "none",
+            3.4
+          ],
+          [
+            "photo",
+            "joy",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A103",
+        "nama": "Memeriksa persimpangan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "look",
+            "doubt",
+            1.9
+          ],
+          [
+            "compass",
+            "none",
+            3.2
+          ],
+          [
+            "point",
+            "insist",
+            2.3
+          ]
+        ]
+      },
+      {
+        "id": "A104",
+        "nama": "Mengikuti jejak",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "sneak",
+            "suspicious",
+            2
+          ],
+          [
+            "take",
+            "doubt",
+            2.2
+          ],
+          [
+            "walk",
+            "anxious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A105",
+        "nama": "Beratnya bawaan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "haul",
+            "none",
+            3
+          ],
+          [
+            "haul",
+            "anxious",
+            4
+          ],
+          [
+            "knees",
+            "none",
+            3.25
+          ]
+        ]
+      },
+      {
+        "id": "A106",
+        "nama": "Menyeberang perlahan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "stop",
+            "anxious",
+            2.4
+          ],
+          [
+            "look",
+            "none",
+            1.9
+          ],
+          [
+            "walk",
+            "none",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A107",
+        "nama": "Kembali ke jalur",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "map",
+            "anxious",
+            4
+          ],
+          [
+            "turn",
+            "none",
+            1.1
+          ],
+          [
+            "hike",
+            "relief",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A108",
+        "nama": "Memasuki gua",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "lamp",
+            "doubt",
+            3
+          ],
+          [
+            "carry",
+            "fear",
+            3
+          ],
+          [
+            "lamp",
+            "wonder",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A109",
+        "nama": "Tiba di tujuan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "walk",
+            "none",
+            3
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ],
+          [
+            "wave",
+            "joy",
+            2.45
+          ]
+        ]
+      },
+      {
+        "id": "A110",
+        "nama": "Memanggil rombongan",
+        "kategori": "Perjalanan dan petualangan",
+        "klip": [
+          [
+            "look",
+            "doubt",
+            1.9
+          ],
+          [
+            "beckon",
+            "insist",
+            2.4
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A111",
+        "nama": "Menghadap raja",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "walk",
+            "none",
+            2
+          ],
+          [
+            "salute",
+            "none",
+            3.15
+          ],
+          [
+            "bowLow",
+            "none",
+            4.4
+          ]
+        ]
+      },
+      {
+        "id": "A112",
+        "nama": "Membaca titah",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "salute",
+            "none",
+            3.15
+          ],
+          [
+            "scroll",
+            "insist",
+            4
+          ],
+          [
+            "nod",
+            "insist",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A113",
+        "nama": "Menyerahkan persembahan",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "salute",
+            "shy",
+            3.15
+          ],
+          [
+            "offer",
+            "smile",
+            3.8
+          ],
+          [
+            "bowLow",
+            "none",
+            4.4
+          ]
+        ]
+      },
+      {
+        "id": "A114",
+        "nama": "Memohon restu",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "pray",
+            "plea",
+            4
+          ],
+          [
+            "talk",
+            "plea",
+            3
+          ],
+          [
+            "salute",
+            "relief",
+            3.15
+          ]
+        ]
+      },
+      {
+        "id": "A115",
+        "nama": "Merapal mantra",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "pray",
+            "trance",
+            3
+          ],
+          [
+            "summon",
+            "ominous",
+            4
+          ],
+          [
+            "still",
+            "trance",
+            2.2
+          ]
+        ]
+      },
+      {
+        "id": "A116",
+        "nama": "Membawa obor upacara",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "flame",
+            "none",
+            4
+          ],
+          [
+            "flame",
+            "wonder",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A117",
+        "nama": "Menerima wahyu",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "bowLow",
+            "trance",
+            4.4
+          ],
+          [
+            "idle",
+            "wonder",
+            3
+          ],
+          [
+            "summon",
+            "wonder",
+            3.9
+          ]
+        ]
+      },
+      {
+        "id": "A118",
+        "nama": "Menolak titah",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "scroll",
+            "doubt",
+            4.2
+          ],
+          [
+            "shake",
+            "oppose",
+            1.6
+          ],
+          [
+            "talk",
+            "oppose",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A119",
+        "nama": "Membaca ramalan buruk",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "scroll",
+            "suspicious",
+            4.2
+          ],
+          [
+            "still",
+            "fear",
+            2.2
+          ],
+          [
+            "talk",
+            "anxious",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A120",
+        "nama": "Melihat keajaiban",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "idle",
+            "none",
+            2
+          ],
+          [
+            "still",
+            "wonder",
+            2.2
+          ],
+          [
+            "clap",
+            "joy",
+            2.8
+          ]
+        ]
+      },
+      {
+        "id": "A121",
+        "nama": "Sumpah kesetiaan",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "greet",
+            "none",
+            2.1
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ],
+          [
+            "salute",
+            "insist",
+            3.15
+          ]
+        ]
+      },
+      {
+        "id": "A122",
+        "nama": "Melepas kutukan",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "idle",
+            "trance",
+            2
+          ],
+          [
+            "summon",
+            "fear",
+            3.9
+          ],
+          [
+            "sigh",
+            "relief",
+            3.5
+          ]
+        ]
+      },
+      {
+        "id": "A123",
+        "nama": "Menjaga gerbang istana",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "idle",
+            "none",
+            3
+          ],
+          [
+            "stop",
+            "insist",
+            2.4
+          ],
+          [
+            "point",
+            "suspicious",
+            2.3
+          ]
+        ]
+      },
+      {
+        "id": "A124",
+        "nama": "Menyambut utusan",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "fan",
+            "smile",
+            3.4
+          ],
+          [
+            "invite",
+            "smile",
+            2.7
+          ],
+          [
+            "nod",
+            "none",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A125",
+        "nama": "Perpisahan di gerbang",
+        "kategori": "Dongeng dan legenda",
+        "klip": [
+          [
+            "offer",
+            "holding",
+            3.8
+          ],
+          [
+            "salute",
+            "sad",
+            3.15
+          ],
+          [
+            "wave",
+            "holding",
+            2.45
+          ]
+        ]
+      },
+      {
+        "id": "A126",
+        "nama": "Terkejut lalu lega",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "shock",
+            "fear",
+            1
+          ],
+          [
+            "sigh",
+            "relief",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A127",
+        "nama": "Tidak percaya",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "still",
+            "confused",
+            1
+          ],
+          [
+            "shake",
+            "doubt",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A128",
+        "nama": "Mendadak ingat",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "ponder",
+            "none",
+            2
+          ],
+          [
+            "point",
+            "wonder",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "A129",
+        "nama": "Menahan tawa",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "idle",
+            "smile",
+            2
+          ],
+          [
+            "idle",
+            "laugh",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A130",
+        "nama": "Malu dipuji",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "still",
+            "shy",
+            1
+          ],
+          [
+            "thank",
+            "shy",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A131",
+        "nama": "Salah dengar",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "listenClose",
+            "doubt",
+            2
+          ],
+          [
+            "shrug",
+            "confused",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A132",
+        "nama": "Setuju spontan",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "nod",
+            "joy",
+            1
+          ],
+          [
+            "clap",
+            "joy",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A133",
+        "nama": "Menolak refleks",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "stop",
+            "fear",
+            1
+          ],
+          [
+            "shake",
+            "oppose",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "A134",
+        "nama": "Kaget dari samping",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "look",
+            "suspicious",
+            1
+          ],
+          [
+            "shock",
+            "fear",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "A135",
+        "nama": "Mendadak membeku",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "walk",
+            "none",
+            1
+          ],
+          [
+            "still",
+            "freeze",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A136",
+        "nama": "Menunduk menghindar",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "duck",
+            "fear",
+            1
+          ],
+          [
+            "look",
+            "anxious",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A137",
+        "nama": "Takjub sejenak",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "still",
+            "wonder",
+            1
+          ],
+          [
+            "idle",
+            "wonder",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A138",
+        "nama": "Kehilangan kata-kata",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "talk",
+            "none",
+            1
+          ],
+          [
+            "still",
+            "confused",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A139",
+        "nama": "Ragu melangkah",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "walk",
+            "doubt",
+            1
+          ],
+          [
+            "retreat",
+            "anxious",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A140",
+        "nama": "Kesal seketika",
+        "kategori": "Reaksi spontan",
+        "klip": [
+          [
+            "shake",
+            "anger",
+            1
+          ],
+          [
+            "cross",
+            "hurt",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A141",
+        "nama": "Mempersilakan masuk",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "door",
+            "smile",
+            2.4
+          ],
+          [
+            "invite",
+            "smile",
+            2.7
+          ]
+        ]
+      },
+      {
+        "id": "A142",
+        "nama": "Memanggil dari jauh",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "wave",
+            "joy",
+            2.45
+          ],
+          [
+            "beckon",
+            "smile",
+            2.4
+          ],
+          [
+            "talk",
+            "joy",
+            2
+          ]
+        ]
+      },
+      {
+        "id": "A143",
+        "nama": "Menerima bantuan",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "nod",
+            "relief",
+            1.7
+          ],
+          [
+            "thank",
+            "joy",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A144",
+        "nama": "Mengembalikan buku",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "take",
+            "none",
+            2
+          ],
+          [
+            "give",
+            "smile",
+            2
+          ],
+          [
+            "greet",
+            "smile",
+            2.1
+          ]
+        ]
+      },
+      {
+        "id": "A145",
+        "nama": "Membagikan bunga",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "offer",
+            "smile",
+            3.8
+          ],
+          [
+            "give",
+            "smile",
+            2
+          ],
+          [
+            "wave",
+            "joy",
+            2.45
+          ]
+        ]
+      },
+      {
+        "id": "A146",
+        "nama": "Menolak pemberian",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "refuse",
+            "shy",
+            2.2
+          ],
+          [
+            "thank",
+            "smile",
+            2.6
+          ]
+        ]
+      },
+      {
+        "id": "A147",
+        "nama": "Menyampaikan belasungkawa",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "greet",
+            "sad",
+            2.1
+          ],
+          [
+            "talk",
+            "comfort",
+            3
+          ],
+          [
+            "salute",
+            "sad",
+            3.15
+          ]
+        ]
+      },
+      {
+        "id": "A148",
+        "nama": "Memberi semangat",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "clap",
+            "joy",
+            2.8
+          ],
+          [
+            "talk",
+            "insist",
+            3
+          ],
+          [
+            "nod",
+            "joy",
+            1.7
+          ]
+        ]
+      },
+      {
+        "id": "A149",
+        "nama": "Mengajak berjalan",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "invite",
+            "smile",
+            2.7
+          ],
+          [
+            "beckon",
+            "joy",
+            2.4
+          ],
+          [
+            "walk",
+            "smile",
+            3
+          ]
+        ]
+      },
+      {
+        "id": "A150",
+        "nama": "Menghormati tamu",
+        "kategori": "Interaksi sosial",
+        "klip": [
+          [
+            "salute",
+            "smile",
+            3.15
+          ],
+          [
+            "greet",
+            "smile",
+            2.1
+          ],
+          [
+            "invite",
+            "none",
+            2.7
+          ]
+        ]
+      }
+    ]
+  },
+  "judul": "Nocturne · Katalog untuk AI penulis adegan",
+  "petunjuk": [
+    "Baca naskah dan rakit setiap tokoh dari ciri yang relevan. Keluarkan satu berkas JSON valid untuk tiap tokoh. Berkas ini berisi daftar pilihan saja.",
+    "Gunakan format nocturne-3. Isi character memakai nama kunci di katalog, nilai angka untuk pilihan dan string untuk pattern serta condition. Pilih outfit di tingkat teratas untuk merakit satu set. Nilai pakaian di character menggantikan bagian set yang sama. Gunakan stache dan beard secara terpisah.",
+    "Untuk tokoh baru gunakan id kosong. Untuk tokoh berulang pertahankan id, wajah dan tubuh dari ekspor pengguna. Bedakan tokoh baru pada siluet, rambut dan proporsi wajah, tanpa mengandalkan warna saja.",
+    "Pilih karakteristik usia, kerutan, uban, rambut dan kumis secara mandiri. Jangan membuat tokoh bernama sebagai jalan pintas.",
+    "Nilai full selain -1 menggantikan top dan bottom. Pilih -1 untuk melepas benda opsional. Sesuaikan busana, motif dan perlengkapan dengan masa serta tempat dalam cerita.",
+    "Gunakan warna heksadesimal enam digit, misalnya #653d32. Slider bernilai 0 hingga 100, titik tengah 50. Setiap kerutan bernilai 0 hingga 4.",
+    "Aktivitas mulai nomor 21. layers.hand menentukan tangan utama. layers.activityPose untuk gerak bebas. layers.itemL dan itemR memakai nomor properti kiri dan kanan. Nilai -2 mengikuti busana dan -1 mengosongkan tangan. autoProps true menyediakan benda yang sesuai selama klip. Gunakan false agar benda pilihan tidak diganti. Jika protect true, gerak tangan yang sudah memegang benda lain dapat dibatasi.",
+    "Emosi tersedia di layers.mood. Gunakan intensity, acting, tremor dalam persen dan moodRate untuk tempo. Pilih effect auto, off, tears, sweat atau both. Biarkan voice dan lengan auto untuk mengikuti emosi. Atur voice off agar tokoh hanya mendengar. Jangan membuat data audio sendiri.",
+    "Pilih viewMode dari front, side, back. selected adalah nomor gerak. Isi layers dengan kode lapisan dan nilai tempo dalam persen. fade dalam milidetik, cycles untuk gerakan berulang. queue memuat hingga 300 objek berisi motion dan layers. time dalam detik. Hilangkan ticks jika mengubah waktu. Gunakan Impor JSON di Nocturne untuk membuka hasil."
+  ],
+  "struktur": {
+    "format": "nocturne-3",
+    "character": {
+      "id": ""
+    },
+    "viewMode": "front",
+    "selected": 0,
+    "layers": {
+      "stance": "auto",
+      "head": "auto",
+      "gaze": "auto",
+      "brow": "auto",
+      "voice": "auto",
+      "leftArm": "auto",
+      "rightArm": "auto",
+      "breath": "auto",
+      "blink": "auto",
+      "intensity": 100,
+      "acting": 100,
+      "moodRate": 100,
+      "tremor": 100,
+      "strength": 100,
+      "motionRate": 100,
+      "headRate": 100,
+      "voiceRate": 100,
+      "leftRate": 100,
+      "rightRate": 100,
+      "gazeRate": 100,
+      "breathRate": 100,
+      "blinkRate": 100,
+      "fade": 320,
+      "cycles": 1,
+      "micro": true,
+      "protect": true,
+      "mood": "none",
+      "effect": "auto",
+      "activityPose": "auto",
+      "hand": "auto",
+      "itemL": -2,
+      "itemR": -2,
+      "autoProps": true
+    },
+    "queue": [
+      {
+        "motion": 1,
+        "layers": {
+          "mood": "fear",
+          "cycles": 6
+        }
+      },
+      {
+        "motion": 0,
+        "layers": {
+          "mood": "debate",
+          "cycles": 2
+        }
+      }
+    ],
+    "time": 0
+  },
+  "katalog": {
+    "sex": {
+      "0": "Laki-laki",
+      "1": "Perempuan"
+    },
+    "age": {
+      "0": "Balita",
+      "1": "Anak",
+      "2": "Praremaja",
+      "3": "Remaja",
+      "4": "Dewasa muda",
+      "5": "Dewasa madya",
+      "6": "Lansia awal",
+      "7": "Lansia lanjut"
+    },
+    "body": {
+      "0": "Ramping",
+      "1": "Sedang",
+      "2": "Bahu lebar",
+      "3": "Pinggul lebar",
+      "4": "Berisi",
+      "5": "Perut penuh",
+      "6": "Tubuh panjang",
+      "7": "Tubuh pendek",
+      "8": "Atletis",
+      "9": "Bertulang halus"
+    },
+    "posture": {
+      "0": "Netral",
+      "1": "Tegak",
+      "2": "Condong ke depan",
+      "3": "Bahu turun",
+      "4": "Tubuh rileks",
+      "5": "Panggul bergeser",
+      "6": "Membungkuk ringan",
+      "7": "Membungkuk kuat"
+    },
+    "face": {
+      "0": "Oval",
+      "1": "Bulat",
+      "2": "Kotak",
+      "3": "Persegi panjang",
+      "4": "Lonjong",
+      "5": "Hati",
+      "6": "Berlian",
+      "7": "Pir",
+      "8": "Rahang lebar",
+      "9": "Pipi penuh",
+      "10": "Dahi tinggi",
+      "11": "Dahi lebar",
+      "12": "Dahi sempit",
+      "13": "Dagu pendek",
+      "14": "Dagu panjang",
+      "15": "Dagu runcing",
+      "16": "Dagu rata",
+      "17": "Rahang miring",
+      "18": "Pipi cekung",
+      "19": "Pipi menonjol",
+      "20": "Wajah mungil",
+      "21": "Wajah lebar",
+      "22": "Wajah tirus",
+      "23": "Rahang membulat",
+      "24": "Trapesium",
+      "25": "Segitiga lebar",
+      "26": "Dagu kecil",
+      "27": "Hati panjang",
+      "28": "Oval lebar",
+      "29": "Bujur halus",
+      "30": "Heksagon",
+      "31": "Bulat pendek"
+    },
+    "eyes": {
+      "0": "Bulat horor",
+      "1": "Almond",
+      "2": "Sayu",
+      "3": "Sipit sinis",
+      "4": "Hitam penuh",
+      "5": "Tua",
+      "6": "Teduh besar",
+      "7": "Kosong pucat",
+      "8": "Asimetris",
+      "9": "Hipnotis",
+      "10": "Monolid",
+      "11": "Lirik tajam",
+      "12": "Berkaca-kaca",
+      "13": "Tertutup",
+      "14": "Lelah",
+      "15": "Bulat kecil",
+      "16": "Almond panjang",
+      "17": "Terbelalak",
+      "18": "Kelopak rendah",
+      "19": "Bulat lebar",
+      "20": "Ujung naik",
+      "21": "Lirik turun",
+      "22": "Dekat",
+      "23": "Jauh",
+      "24": "Bulat jernih",
+      "25": "Oval tinggi",
+      "26": "Kotak lembut",
+      "27": "Bulat mengantuk",
+      "28": "Almond terbuka",
+      "29": "Mata rusa",
+      "30": "Lebar naik",
+      "31": "Kecil lancip",
+      "32": "Terbuka teduh",
+      "33": "Kelopak tegas",
+      "34": "Daun terbalik",
+      "35": "Persegi pendek",
+      "36": "Belah ketupat",
+      "37": "Bulat miring",
+      "38": "Oval mungil",
+      "39": "Bulat berkilau"
+    },
+    "brow": {
+      "0": "Tipis lurus",
+      "1": "Tebal lurus",
+      "2": "Lengkung lembut",
+      "3": "Lengkung tinggi",
+      "4": "Lebat",
+      "5": "Pendek",
+      "6": "Ujung turun",
+      "7": "Asimetris",
+      "8": "Panjang tipis",
+      "9": "Panjang tebal",
+      "10": "Datar rapat",
+      "11": "Datar renggang",
+      "12": "Bersudut",
+      "13": "Runcing",
+      "14": "Putus sebelah",
+      "15": "Hampir rata",
+      "16": "Tegas naik",
+      "17": "Tegas turun",
+      "18": "Puncak dalam",
+      "19": "Sikat lebar",
+      "20": "Busur tinggi",
+      "21": "Lengkung tajam",
+      "22": "Ganda lembut",
+      "23": "Ganda rata"
+    },
+    "nose": {
+      "0": "Garis klasik",
+      "1": "Pendek lebar",
+      "2": "Panjang sempit",
+      "3": "Lurus",
+      "4": "Pangkal rendah",
+      "5": "Pangkal tinggi",
+      "6": "Ujung bulat",
+      "7": "Ujung terangkat",
+      "8": "Ujung turun",
+      "9": "Batang melengkung",
+      "10": "Hidung lebar",
+      "11": "Hidung halus",
+      "12": "Batang tegas",
+      "13": "Ujung tumpul",
+      "14": "Ujung kecil",
+      "15": "Cuping jelas",
+      "16": "Hidung agak bengkok",
+      "17": "Hidung panjang lebar",
+      "18": "Hidung pendek sempit",
+      "19": "Ujung lunak",
+      "20": "Kancing",
+      "21": "Panjang bulat",
+      "22": "Lurus ramping",
+      "23": "Cuping lebar"
+    },
+    "mouth": {
+      "0": "Cemberut",
+      "1": "Garis datar",
+      "2": "Sedih",
+      "3": "Senyum tipis",
+      "4": "Seringai gigi",
+      "5": "Terbuka cemas",
+      "6": "Gemetar",
+      "7": "Senyum hangat",
+      "8": "Menggeram",
+      "9": "Terkejut",
+      "10": "Bibir penuh",
+      "11": "Miring sinis",
+      "12": "Senyum kecil",
+      "13": "Sedih lebar",
+      "14": "Terbuka kecil",
+      "15": "Rapat panjang",
+      "16": "Penuh lebar",
+      "17": "Senyum miring",
+      "18": "Senyum malu",
+      "19": "Bibir merajuk",
+      "20": "Rapat kecil",
+      "21": "Miring tipis",
+      "22": "Bibir mungil",
+      "23": "Gigi lebar",
+      "24": "Gugup",
+      "25": "Terbuka lebar",
+      "26": "Senyum sebelah",
+      "27": "Cemberut panjang"
+    },
+    "ears": {
+      "0": "Tersembunyi",
+      "1": "Lengkung halus",
+      "2": "Kecil",
+      "3": "Memanjang",
+      "4": "Tegak",
+      "5": "Runcing"
+    },
+    "beard": {
+      "0": "Tanpa janggut",
+      "1": "Bayangan",
+      "2": "Dagu pendek",
+      "3": "Cambang sempit",
+      "4": "French",
+      "5": "Kotak kecil",
+      "6": "Dagu lebar",
+      "7": "Bawah bibir",
+      "8": "Cambang pendek",
+      "9": "Cambang panjang",
+      "10": "Janggut dagu",
+      "11": "Runcing",
+      "12": "Janggut pendek",
+      "13": "Kotak",
+      "14": "Penuh",
+      "15": "Panjang",
+      "16": "Beruban",
+      "17": "Dagu klasik",
+      "18": "Panjang halus",
+      "19": "Garis rahang",
+      "20": "Garis tipis",
+      "21": "Tebal pendek",
+      "22": "Bercabang",
+      "23": "Panjang ramping",
+      "24": "Kepang"
+    },
+    "stache": {
+      "0": "Tanpa kumis",
+      "1": "Pensil",
+      "2": "Garis lurus",
+      "3": "Klasik",
+      "4": "Lebat",
+      "5": "Tapal kuda",
+      "6": "Ujung lentik",
+      "7": "Tipis pendek",
+      "8": "Sapu",
+      "9": "Belah tengah",
+      "10": "Kumis kecil",
+      "11": "Melengkung tinggi",
+      "12": "Melengkung turun",
+      "13": "Kumis lebar",
+      "14": "Runcing panjang",
+      "15": "Sikat rapat",
+      "16": "Lentik tipis",
+      "17": "Gantung",
+      "18": "Garis turun",
+      "19": "Potongan miring",
+      "20": "Belah tebal"
+    },
+    "fringe": {
+      "0": "Sesuai potongan",
+      "1": "Dahi terbuka",
+      "2": "Rata",
+      "3": "Belah tengah",
+      "4": "Samping kiri",
+      "5": "Samping kanan",
+      "6": "Comma",
+      "7": "Berduri",
+      "8": "Tirai",
+      "9": "Ikal",
+      "10": "Zigzag",
+      "11": "Poni tipis"
+    },
+    "hood": {
+      "0": "Ikuti busana",
+      "1": "Turun",
+      "2": "Naik sebagian",
+      "3": "Tutup penuh"
+    },
+    "aging": {
+      "0": "Manual",
+      "1": "Dahi halus",
+      "2": "Sudut mata",
+      "3": "Garis senyum",
+      "4": "Kerutan ringan",
+      "5": "Dahi dalam",
+      "6": "Pipi cekung",
+      "7": "Garis leher",
+      "8": "Mata dan pipi",
+      "9": "Tengah baya",
+      "10": "Lansia halus",
+      "11": "Lansia tegas",
+      "12": "Lansia lanjut"
+    },
+    "glasses": {
+      "0": "Kacamata bulat",
+      "1": "Kacamata kotak",
+      "2": "Kacamata oval",
+      "3": "Kacamata sudut naik",
+      "4": "Kacamata hitam",
+      "5": "Kacamata pelindung",
+      "-1": "Lepas"
+    },
+    "earpiece": {
+      "0": "Anting titik",
+      "1": "Anting lingkar",
+      "2": "Anting gantung",
+      "-1": "Lepas"
+    },
+    "neckwear": {
+      "0": "Kalung pendek",
+      "1": "Kalung liontin",
+      "2": "Kalung manik",
+      "3": "Syal pendek",
+      "4": "Syal panjang",
+      "5": "Selendang leher",
+      "-1": "Lepas"
+    },
+    "wrist": {
+      "0": "Jam tangan",
+      "1": "Gelang kain",
+      "2": "Gelang logam",
+      "-1": "Lepas"
+    },
+    "bag": {
+      "0": "Tas selempang",
+      "1": "Tas kotak selempang",
+      "2": "Ransel kecil",
+      "3": "Ransel penjelajah",
+      "-1": "Lepas"
+    },
+    "pin": {
+      "0": "Lencana",
+      "-1": "Lepas"
+    },
+    "mask": {
+      "0": "Masker kain",
+      "-1": "Lepas"
+    },
+    "belt": {
+      "0": "Sabuk kulit",
+      "1": "Sabuk taktis",
+      "2": "Obi kain",
+      "3": "Tali tambang",
+      "4": "Tas pinggang",
+      "5": "Sabuk perkakas",
+      "-1": "Lepas"
+    },
+    "insignia": {
+      "0": "Stetoskop",
+      "1": "Kartu identitas",
+      "2": "Palang medis",
+      "3": "Pita reflektif",
+      "4": "Kompas",
+      "5": "Tanda sekolah",
+      "6": "Emblem daun",
+      "7": "Tali panjat",
+      "8": "Sampur emas",
+      "9": "Saku alat",
+      "10": "Lampu kepala",
+      "11": "Lencana bintang",
+      "-1": "Lepas"
+    },
+    "hair": {
+      "0": "Botak",
+      "1": "Cepak",
+      "2": "Menipis",
+      "3": "Cepak belah kiri",
+      "4": "Cepak belah kanan",
+      "5": "Belah tengah rapi",
+      "6": "Belah tengah jatuh",
+      "7": "Belah samping kiri",
+      "8": "Belah samping kanan",
+      "9": "Sisir ke belakang",
+      "10": "Jambul pendek",
+      "11": "Jambul tinggi",
+      "12": "Pendek acak",
+      "13": "Pendek berduri",
+      "14": "Pendek berponi rata",
+      "15": "Poni samping pendek",
+      "16": "Potong mangkuk",
+      "17": "Ikal pendek",
+      "18": "Keriting rapat",
+      "19": "Keriting tebal bulat",
+      "20": "Bob rata",
+      "21": "Bob gothic",
+      "22": "Bob asimetris",
+      "23": "Bob bergelombang",
+      "24": "Bob belah tengah",
+      "25": "Bob French",
+      "26": "Bob poni panjang",
+      "27": "Sebahu lurus",
+      "28": "Sebahu ikal",
+      "29": "Sebahu keriting",
+      "30": "Panjang lurus",
+      "31": "Panjang berponi rata",
+      "32": "Panjang bergelombang",
+      "33": "Panjang keriting",
+      "34": "Panjang asimetris",
+      "35": "Kuncir satu rendah",
+      "36": "Kuncir satu tinggi",
+      "37": "Kuncir satu bergelombang",
+      "38": "Kuncir dua pendek",
+      "39": "Kuncir dua panjang",
+      "40": "Kuncir dua ikal",
+      "41": "Kepang samping kiri",
+      "42": "Kepang samping kanan",
+      "43": "Kepang dua",
+      "44": "Kepang belakang",
+      "45": "Sanggul rendah",
+      "46": "Sanggul tinggi",
+      "47": "Sanggul samping",
+      "48": "Konde memanjang",
+      "49": "Cepol dua",
+      "50": "Botak tengah",
+      "51": "Garis M",
+      "52": "Uban pelipis",
+      "53": "Menipis samping",
+      "54": "Buzz cut",
+      "55": "High fade",
+      "56": "Low fade",
+      "57": "French crop",
+      "58": "Flat top",
+      "59": "Crew cut",
+      "60": "Caesar",
+      "61": "Temple fade",
+      "62": "Undercut samping",
+      "63": "Undercut belah",
+      "64": "Slick back",
+      "65": "Pompadour",
+      "66": "Quiff",
+      "67": "Undercut ikal",
+      "68": "Disconnected",
+      "69": "Jambul vintage",
+      "70": "Comma hair",
+      "71": "Comma kiri",
+      "72": "Comma ikal",
+      "73": "Comma tipis",
+      "74": "Curtain pendek",
+      "75": "Curtain medium",
+      "76": "Curtain jatuh",
+      "77": "Curtain ikal",
+      "78": "Duri tegak",
+      "79": "Duri liar",
+      "80": "Duri menyamping",
+      "81": "Duri pendek",
+      "82": "Duri ganda",
+      "83": "Runcing acak",
+      "84": "Mohawk",
+      "85": "Mohawk pendek",
+      "86": "Mohawk duri",
+      "87": "Faux hawk",
+      "88": "Mohawk panjang",
+      "89": "Mohawk ikal",
+      "90": "Mullet klasik",
+      "91": "Mullet pendek",
+      "92": "Mullet panjang",
+      "93": "Mullet keriting",
+      "94": "Wolf cut",
+      "95": "Wolf cut panjang",
+      "96": "Shaggy",
+      "97": "Shaggy pendek",
+      "98": "Afro bulat",
+      "99": "Afro besar",
+      "100": "Afro pendek",
+      "101": "Ikal jatuh",
+      "102": "Keriting belah",
+      "103": "Spiral bahu",
+      "104": "Keriting panjang",
+      "105": "Gelombang retro",
+      "106": "Layer bertingkat",
+      "107": "Panjang belah tepi",
+      "108": "Panjang pinggang",
+      "109": "Panjang bergelombang halus",
+      "110": "Kepang tunggal panjang",
+      "111": "Kepang mahkota",
+      "112": "Kepang kembar panjang",
+      "113": "Kepang ikat tinggi",
+      "114": "Ekor kuda panjang",
+      "115": "Ekor kuda ikal",
+      "116": "Ikat setengah",
+      "117": "Cepol tinggi",
+      "118": "Sanggul kepang",
+      "119": "Sanggul kipas"
+    },
+    "top": {
+      "0": "Kaus pendek",
+      "1": "Kaus panjang",
+      "2": "Kaus tanpa lengan",
+      "3": "Kaus kerah V",
+      "4": "Polo",
+      "5": "Kemeja pendek",
+      "6": "Kemeja panjang",
+      "7": "Kemeja kerah tegak",
+      "8": "Kemeja linen",
+      "9": "Kemeja flanel",
+      "10": "Blus pita",
+      "11": "Blus lengan balon",
+      "12": "Blus leher bulat",
+      "13": "Blus silang",
+      "14": "Kebaya kutubaru",
+      "15": "Kebaya encim",
+      "16": "Kebaya panjang",
+      "17": "Baju koko",
+      "18": "Baju kurung atas",
+      "19": "Tunik lengan panjang",
+      "20": "Tunik lipat",
+      "21": "Sweater rajut",
+      "22": "Blus panel klasik",
+      "23": "Sweatshirt",
+      "24": "Hoodie",
+      "25": "Atasan seragam SD",
+      "26": "Atasan seragam SMP",
+      "27": "Atasan seragam SMA",
+      "28": "Seragam pramuka",
+      "29": "Kemeja kerja lapangan",
+      "30": "Atasan medis",
+      "31": "Atasan koki",
+      "32": "Kemeja satpam",
+      "33": "Atasan nelayan",
+      "34": "Atasan tabib",
+      "35": "Atasan istana",
+      "36": "Kaus garis pelaut",
+      "37": "Kaus termal",
+      "38": "Jersey raglan",
+      "39": "Kaus lapangan panjang",
+      "40": "Scrub V pendek",
+      "41": "Scrub V panjang",
+      "42": "Baju operasi",
+      "43": "Kemeja paramedis",
+      "44": "Kemeja resor",
+      "45": "Kemeja gunung",
+      "46": "Kemeja ranger",
+      "47": "Kemeja safari",
+      "48": "Seragam hotel",
+      "49": "Seragam kurir",
+      "50": "Kemeja barista",
+      "51": "Baju bengkel",
+      "52": "Tunik pasien",
+      "53": "Blus perawat",
+      "54": "Kaus berkancing",
+      "55": "Kaus olahraga",
+      "56": "Kaus berlapis",
+      "57": "Kaus bermain",
+      "58": "Sweater kepang",
+      "59": "Pullover seperempat zip",
+      "60": "Tunik rumah",
+      "61": "Kaus saku",
+      "62": "Kemeja dasi",
+      "63": "Rompi sekolah",
+      "64": "Kemeja batik",
+      "65": "Beskap",
+      "66": "Surjan",
+      "67": "Baju kurung",
+      "68": "Koko bordir",
+      "69": "Tunik bersabuk",
+      "70": "Tunik asimetris",
+      "71": "Blus renda",
+      "72": "Blus kerah pelaut",
+      "73": "Kebaya pendek",
+      "74": "Baju tani",
+      "75": "Baju pesisir",
+      "76": "Baju pandai besi",
+      "77": "Tunik tabib",
+      "78": "Tunik bangsawan",
+      "79": "Baju pengelana",
+      "80": "Kaus oversized",
+      "81": "Flanel terbuka dan kaus",
+      "82": "Blus peplum",
+      "83": "Kemeja lengan gulung",
+      "84": "Kaus raglan kontras"
+    },
+    "bottom": {
+      "0": "Celana lurus",
+      "1": "Celana chino",
+      "2": "Jeans lurus",
+      "3": "Jeans longgar",
+      "4": "Celana jogger",
+      "5": "Celana kargo",
+      "6": "Celana kulot",
+      "7": "Celana formal",
+      "8": "Celana pendek sekolah",
+      "9": "Celana pendek kargo",
+      "10": "Celana pendek olahraga",
+      "11": "Celana selutut",
+      "12": "Celana tiga perempat",
+      "13": "Legging",
+      "14": "Celana kerja lebar",
+      "15": "Rok pensil",
+      "16": "Rok klasik",
+      "17": "Rok A-line panjang",
+      "18": "Rok sekolah lipit",
+      "19": "Rok lipit panjang",
+      "20": "Rok lingkar lebar",
+      "21": "Rok bertingkat",
+      "22": "Rok berbelahan depan",
+      "23": "Rok lilit",
+      "24": "Sarung sempit",
+      "25": "Sarung longgar",
+      "26": "Sarung pendek",
+      "27": "Kain batik lilit",
+      "28": "Kain tenun panjang",
+      "29": "Kain tari berlapis",
+      "30": "Celana trekking",
+      "31": "Celana rescue",
+      "32": "Celana medis",
+      "33": "Celana kain longgar",
+      "34": "Jeans pensil",
+      "35": "Jogger pendek",
+      "36": "Celana training",
+      "37": "Celana pekerja",
+      "38": "Celana safari",
+      "39": "Celana pendek santai",
+      "40": "Celana tidur",
+      "41": "Celana hujan",
+      "42": "Celana berkuda",
+      "43": "Celana pangsi",
+      "44": "Celana lipit",
+      "45": "Rok seragam",
+      "46": "Rok apron",
+      "47": "Rok beludru",
+      "48": "Rok kerja",
+      "49": "Rok perjalanan",
+      "50": "Rok payung",
+      "51": "Rok pesta",
+      "52": "Kain songket",
+      "53": "Kain lurik",
+      "54": "Kain panjang",
+      "55": "Sarung pesisir",
+      "56": "Sarung lipit",
+      "57": "Kain petani",
+      "58": "Kain istana",
+      "59": "Kain pengelana"
+    },
+    "full": {
+      "0": "Gaun sehari-hari",
+      "1": "Gaun pendek berpinggang",
+      "2": "Gaun malam lurus",
+      "3": "Gaun pesta lebar",
+      "4": "Gaun istana bertingkat",
+      "5": "Gaun dongeng berlipit",
+      "6": "Gaun tabib hutan",
+      "7": "Gaun pengembara",
+      "8": "Gamis lurus",
+      "9": "Gamis lebar",
+      "10": "Gamis berkancing",
+      "11": "Jubah tabib",
+      "12": "Jubah malam",
+      "13": "Jubah seremonial",
+      "14": "Terusan baju kurung",
+      "15": "Terusan tari",
+      "16": "Daster",
+      "17": "Pakaian tidur terusan",
+      "18": "Pakaian mandi terusan",
+      "19": "Overall denim",
+      "20": "Overall pendek",
+      "21": "Pakaian montir",
+      "22": "Coverall teknisi",
+      "23": "Coverall penjaga",
+      "24": "Terusan hujan berkerudung",
+      "25": "Seragam perawat terusan",
+      "26": "Pakaian koki terusan",
+      "27": "Pakaian penjelajah",
+      "28": "Busana petani terusan",
+      "29": "Terusan perajin",
+      "30": "Baju rawat inap",
+      "31": "Gaun operasi",
+      "32": "Seragam SAR",
+      "33": "Terusan teknisi",
+      "34": "Terusan pelayan",
+      "35": "Gaun sekolah",
+      "36": "Jubah hujan",
+      "37": "Mantel penjelajah",
+      "38": "Gaun bunga",
+      "39": "Gaun tidur panjang",
+      "40": "Gaun rakyat",
+      "41": "Busana perayaan",
+      "42": "Gaun kerajaan",
+      "43": "Jubah penguasa",
+      "44": "Jubah pertapa",
+      "45": "Jubah penyembuh",
+      "46": "Gaun peri",
+      "47": "Gaun upacara",
+      "48": "Jubah musafir",
+      "49": "Busana berkabung",
+      "-1": "Atasan & bawahan"
+    },
+    "outer": {
+      "0": "Kardigan pendek",
+      "1": "Kardigan panjang",
+      "2": "Jaket denim",
+      "3": "Jaket bomber",
+      "4": "Jaket varsity",
+      "5": "Jaket kulit",
+      "6": "Jaket pekerja",
+      "7": "Jaket lapangan",
+      "8": "Jaket angin",
+      "9": "Jaket hujan",
+      "10": "Ponco hujan",
+      "11": "Mantel pendek",
+      "12": "Mantel panjang",
+      "13": "Mantel wol",
+      "14": "Blazer santai",
+      "15": "Blazer formal",
+      "16": "Jas dua kancing",
+      "17": "Rompi kerja",
+      "18": "Rompi penjelajah",
+      "19": "Rompi rajut",
+      "20": "Rompi istana",
+      "21": "Rompi perajin",
+      "22": "Celemek dada",
+      "23": "Celemek pinggang",
+      "24": "Jas lab",
+      "25": "Jubah pendek",
+      "26": "Jubah berkerudung",
+      "27": "Selendang bahu",
+      "28": "Kain bahu upacara",
+      "29": "Jas koki lapis",
+      "30": "Jaket gunung",
+      "31": "Rompi pendaki",
+      "32": "Rompi medis",
+      "33": "Jas dokter pendek",
+      "34": "Jas dokter panjang",
+      "35": "Jaket badai",
+      "36": "Jaket hujan panjang",
+      "37": "Rompi pemantul",
+      "38": "Rompi penyelamat",
+      "39": "Jaket patroli",
+      "40": "Jaket salju",
+      "41": "Jaket olahraga",
+      "42": "Jaket pelaut",
+      "43": "Parka hutan",
+      "44": "Mantel detektif",
+      "45": "Mantel panjang klasik",
+      "46": "Jubah pengelana",
+      "47": "Jubah bahu",
+      "48": "Jubah upacara",
+      "49": "Selendang tenun",
+      "50": "Rompi tradisional",
+      "51": "Celemek kerja",
+      "52": "Celemek kedai",
+      "53": "Hoodie resleting",
+      "54": "Bolero pendek",
+      "55": "Kardigan rajut panjang",
+      "56": "Rompi sekolah",
+      "57": "Jaket kampus",
+      "58": "Jaket reflektif",
+      "59": "Rompi mancing",
+      "-1": "Tanpa luaran"
+    },
+    "shoe": {
+      "0": "Sandal jepit",
+      "1": "Sandal tali tunggal",
+      "2": "Sandal dua tali",
+      "3": "Sandal anyam",
+      "4": "Sandal selop",
+      "5": "Selop tertutup",
+      "6": "Sepatu sekolah",
+      "7": "Sepatu tali klasik",
+      "8": "Sneakers rendah",
+      "9": "Sneakers tinggi",
+      "10": "Sepatu olahraga",
+      "11": "Sepatu formal",
+      "12": "Sepatu datar",
+      "13": "Sepatu hak rendah",
+      "14": "Sepatu kerja",
+      "15": "Sepatu bot pendek",
+      "16": "Sepatu bot tinggi",
+      "17": "Sepatu bot hujan",
+      "18": "Sepatu kain",
+      "19": "Sepatu nelayan",
+      "20": "Bot gunung",
+      "21": "Bot lapangan",
+      "22": "Sepatu ruang operasi",
+      "23": "Bot penyelamat",
+      "24": "Sepatu patroli",
+      "25": "Bot kulit",
+      "26": "Bot salju",
+      "27": "Sepatu pendaki rendah",
+      "28": "Sepatu perawat",
+      "29": "Selop pasien",
+      "30": "Sepatu lari",
+      "31": "Sandal rumah",
+      "32": "Bot penjelajah",
+      "33": "Bot berkuda",
+      "34": "Selop bordir",
+      "35": "Sandal kayu",
+      "36": "Sandal lilit",
+      "37": "Sepatu kanvas",
+      "38": "Sneaker dua warna",
+      "39": "Sepatu seragam",
+      "-1": "Tanpa alas kaki"
+    },
+    "hat": {
+      "0": "Peci rendah",
+      "1": "Peci tinggi",
+      "2": "Peci bordir",
+      "3": "Kopiah rajut",
+      "4": "Kopiah lipat",
+      "5": "Blangkon depan",
+      "6": "Ikat kepala",
+      "7": "Ikat kepala simpul",
+      "8": "Bandana",
+      "9": "Hijab segi empat",
+      "10": "Hijab pashmina",
+      "11": "Hijab instan",
+      "12": "Hijab panjang",
+      "13": "Tudung kain",
+      "14": "Tudung mantel",
+      "15": "Kerudung renda",
+      "16": "Topi bisbol",
+      "17": "Topi lapangan",
+      "18": "Topi rimba",
+      "19": "Topi bulat",
+      "20": "Topi lebar",
+      "21": "Topi anyaman",
+      "22": "Caping",
+      "23": "Topi sekolah",
+      "24": "Topi petugas",
+      "25": "Topi koki",
+      "26": "Kupluk",
+      "27": "Helm motor tertutup",
+      "28": "Helm motor terbuka",
+      "29": "Helm kerja",
+      "30": "Penutup ruang operasi",
+      "31": "Topi perawat",
+      "32": "Topi ranger",
+      "33": "Topi pelaut",
+      "34": "Topi safari",
+      "35": "Helm penyelamat",
+      "36": "Topi pendaki",
+      "37": "Kupluk pompom",
+      "38": "Topi kurir",
+      "39": "Baret",
+      "40": "Topi masinis",
+      "41": "Ikat lurik",
+      "42": "Mahkota emas",
+      "43": "Tiara",
+      "44": "Ikat bunga",
+      "45": "Topi penyihir",
+      "46": "Sorban",
+      "47": "Topi jerami lebar",
+      "48": "Topi petugas",
+      "49": "Topi musim dingin",
+      "50": "Bergo pet",
+      "51": "Khimar dua lapis",
+      "52": "Hijab olahraga",
+      "53": "Hijab sekolah",
+      "-1": "Tanpa penutup"
+    },
+    "prop": {
+      "0": "Senter pendek",
+      "1": "Senter panjang",
+      "2": "Lentera minyak",
+      "3": "Lampu badai",
+      "4": "Obor",
+      "5": "Buku kecil",
+      "6": "Buku tebal",
+      "7": "Gulungan kertas",
+      "8": "Peta lipat",
+      "9": "Surat",
+      "10": "Keranjang anyam",
+      "11": "Tas tangan",
+      "12": "Koper",
+      "13": "Tongkat jalan",
+      "14": "Tongkat pengembara",
+      "15": "Payung lipat",
+      "16": "Payung terbuka",
+      "17": "Cangkir",
+      "18": "Botol",
+      "19": "Ember",
+      "20": "Kunci",
+      "21": "Mainan",
+      "22": "Setangkai bunga",
+      "23": "Buket bunga",
+      "24": "Kamera",
+      "25": "Telepon",
+      "26": "Pengeras suara",
+      "27": "Kotak perkakas",
+      "28": "Kain lipat",
+      "29": "Kantong belanja",
+      "30": "Buku terbuka",
+      "31": "Pensil",
+      "32": "Sendok",
+      "33": "Mangkuk",
+      "34": "Sapu ijuk",
+      "35": "Kompas",
+      "36": "Naskah terbuka",
+      "37": "Kipas lipat",
+      "-1": "Tangan kosong"
+    },
+    "pattern": [
+      "Polos",
+      "Garis",
+      "Kotak",
+      "Tenun",
+      "Batik",
+      "Bunga",
+      "Titik",
+      "Bordir",
+      "Chevron",
+      "Garis ganda",
+      "Lurik",
+      "Argyle",
+      "Berlian",
+      "Salur tipis",
+      "Ombak",
+      "Kisi",
+      "Kawung stilisasi",
+      "Pucuk",
+      "Hujan",
+      "Bintang",
+      "Sisik",
+      "Rajut",
+      "Daun",
+      "Garis tepi",
+      "Sulur",
+      "Anyam",
+      "Gelombang kecil",
+      "Tartan",
+      "Pita",
+      "Kotak kecil"
+    ],
+    "condition": [
+      "Biasa",
+      "Lusuh",
+      "Basah",
+      "Berdebu",
+      "Berlumpur",
+      "Pudar",
+      "Terpercik",
+      "Bercak rumput",
+      "Tepi gelap",
+      "Kusam",
+      "Bernoda tinta",
+      "Lembap"
+    ],
+    "left": {
+      "0": "Senter pendek",
+      "1": "Senter panjang",
+      "2": "Lentera minyak",
+      "3": "Lampu badai",
+      "4": "Obor",
+      "5": "Buku kecil",
+      "6": "Buku tebal",
+      "7": "Gulungan kertas",
+      "8": "Peta lipat",
+      "9": "Surat",
+      "10": "Keranjang anyam",
+      "11": "Tas tangan",
+      "12": "Koper",
+      "13": "Tongkat jalan",
+      "14": "Tongkat pengembara",
+      "15": "Payung lipat",
+      "16": "Payung terbuka",
+      "17": "Cangkir",
+      "18": "Botol",
+      "19": "Ember",
+      "20": "Kunci",
+      "21": "Mainan",
+      "22": "Setangkai bunga",
+      "23": "Buket bunga",
+      "24": "Kamera",
+      "25": "Telepon",
+      "26": "Pengeras suara",
+      "27": "Kotak perkakas",
+      "28": "Kain lipat",
+      "29": "Kantong belanja",
+      "30": "Buku terbuka",
+      "31": "Pensil",
+      "32": "Sendok",
+      "33": "Mangkuk",
+      "34": "Sapu ijuk",
+      "35": "Kompas",
+      "36": "Naskah terbuka",
+      "37": "Kipas lipat",
+      "-1": "Lepas"
+    }
+  },
+  "setPakaian": [
+    {
+      "outfit": 0,
+      "kategori": "Sehari-hari",
+      "nama": "Santai kaus"
+    },
+    {
+      "outfit": 1,
+      "kategori": "Sehari-hari",
+      "nama": "Santai jeans"
+    },
+    {
+      "outfit": 2,
+      "kategori": "Sehari-hari",
+      "nama": "Kaus berlapis"
+    },
+    {
+      "outfit": 3,
+      "kategori": "Sehari-hari",
+      "nama": "Pergi ke pasar"
+    },
+    {
+      "outfit": 4,
+      "kategori": "Sehari-hari",
+      "nama": "Berkunjung"
+    },
+    {
+      "outfit": 5,
+      "kategori": "Sehari-hari",
+      "nama": "Akhir pekan"
+    },
+    {
+      "outfit": 6,
+      "kategori": "Sehari-hari",
+      "nama": "Kaus dan kulot"
+    },
+    {
+      "outfit": 7,
+      "kategori": "Sehari-hari",
+      "nama": "Hoodie santai"
+    },
+    {
+      "outfit": 8,
+      "kategori": "Sehari-hari",
+      "nama": "Denim kota"
+    },
+    {
+      "outfit": 9,
+      "kategori": "Sehari-hari",
+      "nama": "Kasual berkerudung"
+    },
+    {
+      "outfit": 10,
+      "kategori": "Sehari-hari",
+      "nama": "Gaun siang"
+    },
+    {
+      "outfit": 11,
+      "kategori": "Sehari-hari",
+      "nama": "Tunik pasar"
+    },
+    {
+      "outfit": 12,
+      "kategori": "Sehari-hari",
+      "nama": "Jalan sore"
+    },
+    {
+      "outfit": 13,
+      "kategori": "Sehari-hari",
+      "nama": "Kafe"
+    },
+    {
+      "outfit": 14,
+      "kategori": "Sehari-hari",
+      "nama": "Polo kasual"
+    },
+    {
+      "outfit": 15,
+      "kategori": "Sehari-hari",
+      "nama": "Gaya vintage"
+    },
+    {
+      "outfit": 16,
+      "kategori": "Sehari-hari",
+      "nama": "Gaun bunga"
+    },
+    {
+      "outfit": 17,
+      "kategori": "Sehari-hari",
+      "nama": "Kardigan rajut"
+    },
+    {
+      "outfit": 18,
+      "kategori": "Sehari-hari",
+      "nama": "Baju koko santai"
+    },
+    {
+      "outfit": 19,
+      "kategori": "Sehari-hari",
+      "nama": "Tamasya"
+    },
+    {
+      "outfit": 20,
+      "kategori": "Rumah dan tidur",
+      "nama": "Kaus rumah"
+    },
+    {
+      "outfit": 21,
+      "kategori": "Rumah dan tidur",
+      "nama": "Piyama garis"
+    },
+    {
+      "outfit": 22,
+      "kategori": "Rumah dan tidur",
+      "nama": "Daster bunga"
+    },
+    {
+      "outfit": 23,
+      "kategori": "Rumah dan tidur",
+      "nama": "Gaun tidur"
+    },
+    {
+      "outfit": 24,
+      "kategori": "Rumah dan tidur",
+      "nama": "Sarung rumah"
+    },
+    {
+      "outfit": 25,
+      "kategori": "Rumah dan tidur",
+      "nama": "Kaus tidur"
+    },
+    {
+      "outfit": 26,
+      "kategori": "Rumah dan tidur",
+      "nama": "Jubah rumah"
+    },
+    {
+      "outfit": 27,
+      "kategori": "Rumah dan tidur",
+      "nama": "Piyama kotak"
+    },
+    {
+      "outfit": 28,
+      "kategori": "Rumah dan tidur",
+      "nama": "Gaun malam panjang"
+    },
+    {
+      "outfit": 29,
+      "kategori": "Rumah dan tidur",
+      "nama": "Bermain di rumah"
+    },
+    {
+      "outfit": 30,
+      "kategori": "Sekolah dan kampus",
+      "nama": "SD celana"
+    },
+    {
+      "outfit": 31,
+      "kategori": "Sekolah dan kampus",
+      "nama": "SD rok"
+    },
+    {
+      "outfit": 32,
+      "kategori": "Sekolah dan kampus",
+      "nama": "SMP celana"
+    },
+    {
+      "outfit": 33,
+      "kategori": "Sekolah dan kampus",
+      "nama": "SMP rok"
+    },
+    {
+      "outfit": 34,
+      "kategori": "Sekolah dan kampus",
+      "nama": "SMA celana"
+    },
+    {
+      "outfit": 35,
+      "kategori": "Sekolah dan kampus",
+      "nama": "SMA rok panjang"
+    },
+    {
+      "outfit": 36,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Pramuka lapangan"
+    },
+    {
+      "outfit": 37,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Pramuka rok"
+    },
+    {
+      "outfit": 38,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Guru kelas"
+    },
+    {
+      "outfit": 39,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Guru olahraga"
+    },
+    {
+      "outfit": 40,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Pustakawan"
+    },
+    {
+      "outfit": 41,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Mahasiswa praktikum"
+    },
+    {
+      "outfit": 42,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Jaket kampus"
+    },
+    {
+      "outfit": 43,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Seragam terusan"
+    },
+    {
+      "outfit": 44,
+      "kategori": "Sekolah dan kampus",
+      "nama": "Rompi akademi"
+    },
+    {
+      "outfit": 45,
+      "kategori": "Rumah sakit",
+      "nama": "Dokter jaga"
+    },
+    {
+      "outfit": 46,
+      "kategori": "Rumah sakit",
+      "nama": "Dokter klinik"
+    },
+    {
+      "outfit": 47,
+      "kategori": "Rumah sakit",
+      "nama": "Dokter bedah"
+    },
+    {
+      "outfit": 48,
+      "kategori": "Rumah sakit",
+      "nama": "Perawat bangsal"
+    },
+    {
+      "outfit": 49,
+      "kategori": "Rumah sakit",
+      "nama": "Perawat terusan"
+    },
+    {
+      "outfit": 50,
+      "kategori": "Rumah sakit",
+      "nama": "Perawat ruang operasi"
+    },
+    {
+      "outfit": 51,
+      "kategori": "Rumah sakit",
+      "nama": "Petugas laboratorium"
+    },
+    {
+      "outfit": 52,
+      "kategori": "Rumah sakit",
+      "nama": "Paramedis ambulans"
+    },
+    {
+      "outfit": 53,
+      "kategori": "Rumah sakit",
+      "nama": "Petugas IGD"
+    },
+    {
+      "outfit": 54,
+      "kategori": "Rumah sakit",
+      "nama": "Pasien rawat inap"
+    },
+    {
+      "outfit": 55,
+      "kategori": "Rumah sakit",
+      "nama": "Pasien anak"
+    },
+    {
+      "outfit": 56,
+      "kategori": "Rumah sakit",
+      "nama": "Apoteker"
+    },
+    {
+      "outfit": 57,
+      "kategori": "Rumah sakit",
+      "nama": "Petugas kebersihan"
+    },
+    {
+      "outfit": 58,
+      "kategori": "Rumah sakit",
+      "nama": "Petugas administrasi"
+    },
+    {
+      "outfit": 59,
+      "kategori": "Rumah sakit",
+      "nama": "Bidan"
+    },
+    {
+      "outfit": 60,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Kantor formal"
+    },
+    {
+      "outfit": 61,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Kantor kasual"
+    },
+    {
+      "outfit": 62,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Resepsionis"
+    },
+    {
+      "outfit": 63,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Eksekutif"
+    },
+    {
+      "outfit": 64,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Sekretariat"
+    },
+    {
+      "outfit": 65,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Jurnalis"
+    },
+    {
+      "outfit": 66,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Fotografer"
+    },
+    {
+      "outfit": 67,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Arsitek"
+    },
+    {
+      "outfit": 68,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Pekerja kreatif"
+    },
+    {
+      "outfit": 69,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Pemandu acara"
+    },
+    {
+      "outfit": 70,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Staf lapangan"
+    },
+    {
+      "outfit": 71,
+      "kategori": "Kantor dan bisnis",
+      "nama": "Pengacara"
+    },
+    {
+      "outfit": 72,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Satpam gedung"
+    },
+    {
+      "outfit": 73,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Satpam malam"
+    },
+    {
+      "outfit": 74,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Petugas patroli"
+    },
+    {
+      "outfit": 75,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Polisi lalu lintas"
+    },
+    {
+      "outfit": 76,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Penjaga stasiun"
+    },
+    {
+      "outfit": 77,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Penjaga pelabuhan"
+    },
+    {
+      "outfit": 78,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Petugas parkir"
+    },
+    {
+      "outfit": 79,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Penjaga kompleks"
+    },
+    {
+      "outfit": 80,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Patroli hutan"
+    },
+    {
+      "outfit": 81,
+      "kategori": "Patroli dan keamanan",
+      "nama": "Penyelidik"
+    },
+    {
+      "outfit": 82,
+      "kategori": "Penyelamatan",
+      "nama": "Pemadam kota"
+    },
+    {
+      "outfit": 83,
+      "kategori": "Penyelamatan",
+      "nama": "Relawan bencana"
+    },
+    {
+      "outfit": 84,
+      "kategori": "Penyelamatan",
+      "nama": "SAR gunung"
+    },
+    {
+      "outfit": 85,
+      "kategori": "Penyelamatan",
+      "nama": "SAR air"
+    },
+    {
+      "outfit": 86,
+      "kategori": "Penyelamatan",
+      "nama": "Evakuasi malam"
+    },
+    {
+      "outfit": 87,
+      "kategori": "Penyelamatan",
+      "nama": "Koordinator posko"
+    },
+    {
+      "outfit": 88,
+      "kategori": "Penyelamatan",
+      "nama": "Medis lapangan"
+    },
+    {
+      "outfit": 89,
+      "kategori": "Penyelamatan",
+      "nama": "Penyelamat banjir"
+    },
+    {
+      "outfit": 90,
+      "kategori": "Penyelamatan",
+      "nama": "Tim logistik"
+    },
+    {
+      "outfit": 91,
+      "kategori": "Penyelamatan",
+      "nama": "Pengawas pantai"
+    },
+    {
+      "outfit": 92,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pendaki harian"
+    },
+    {
+      "outfit": 93,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pendaki hujan"
+    },
+    {
+      "outfit": 94,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pendaki malam"
+    },
+    {
+      "outfit": 95,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pendaki puncak"
+    },
+    {
+      "outfit": 96,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pemandu gunung"
+    },
+    {
+      "outfit": 97,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Penjaga hutan"
+    },
+    {
+      "outfit": 98,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Peneliti satwa"
+    },
+    {
+      "outfit": 99,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Fotografer alam"
+    },
+    {
+      "outfit": 100,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Kemping"
+    },
+    {
+      "outfit": 101,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pemanjat tebing"
+    },
+    {
+      "outfit": 102,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Penjelajah gua"
+    },
+    {
+      "outfit": 103,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Pengamat burung"
+    },
+    {
+      "outfit": 104,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Peneliti tumbuhan"
+    },
+    {
+      "outfit": 105,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Petualang berjubah"
+    },
+    {
+      "outfit": 106,
+      "kategori": "Pendaki dan hutan",
+      "nama": "Penjelajah tropis"
+    },
+    {
+      "outfit": 107,
+      "kategori": "Desa dan pertanian",
+      "nama": "Petani sawah"
+    },
+    {
+      "outfit": 108,
+      "kategori": "Desa dan pertanian",
+      "nama": "Petani ladang"
+    },
+    {
+      "outfit": 109,
+      "kategori": "Desa dan pertanian",
+      "nama": "Pemetik teh"
+    },
+    {
+      "outfit": 110,
+      "kategori": "Desa dan pertanian",
+      "nama": "Pekebun"
+    },
+    {
+      "outfit": 111,
+      "kategori": "Desa dan pertanian",
+      "nama": "Peternak"
+    },
+    {
+      "outfit": 112,
+      "kategori": "Desa dan pertanian",
+      "nama": "Penggembala"
+    },
+    {
+      "outfit": 113,
+      "kategori": "Desa dan pertanian",
+      "nama": "Petani buah"
+    },
+    {
+      "outfit": 114,
+      "kategori": "Desa dan pertanian",
+      "nama": "Petani bunga"
+    },
+    {
+      "outfit": 115,
+      "kategori": "Desa dan pertanian",
+      "nama": "Petani pesisir"
+    },
+    {
+      "outfit": 116,
+      "kategori": "Desa dan pertanian",
+      "nama": "Penanam bibit"
+    },
+    {
+      "outfit": 117,
+      "kategori": "Desa dan pertanian",
+      "nama": "Penyadap kebun"
+    },
+    {
+      "outfit": 118,
+      "kategori": "Desa dan pertanian",
+      "nama": "Pekerja perkebunan"
+    },
+    {
+      "outfit": 119,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Nelayan"
+    },
+    {
+      "outfit": 120,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Nelayan malam"
+    },
+    {
+      "outfit": 121,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Anak kapal"
+    },
+    {
+      "outfit": 122,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Nakhoda"
+    },
+    {
+      "outfit": 123,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Awak dek"
+    },
+    {
+      "outfit": 124,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Warga pantai"
+    },
+    {
+      "outfit": 125,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Pemancing"
+    },
+    {
+      "outfit": 126,
+      "kategori": "Pesisir dan pelayaran",
+      "nama": "Penjaga mercusuar"
+    },
+    {
+      "outfit": 127,
+      "kategori": "Teknik dan industri",
+      "nama": "Montir"
+    },
+    {
+      "outfit": 128,
+      "kategori": "Teknik dan industri",
+      "nama": "Teknisi listrik"
+    },
+    {
+      "outfit": 129,
+      "kategori": "Teknik dan industri",
+      "nama": "Pekerja proyek"
+    },
+    {
+      "outfit": 130,
+      "kategori": "Teknik dan industri",
+      "nama": "Mandor"
+    },
+    {
+      "outfit": 131,
+      "kategori": "Teknik dan industri",
+      "nama": "Tukang kayu"
+    },
+    {
+      "outfit": 132,
+      "kategori": "Teknik dan industri",
+      "nama": "Teknisi pabrik"
+    },
+    {
+      "outfit": 133,
+      "kategori": "Teknik dan industri",
+      "nama": "Perajin"
+    },
+    {
+      "outfit": 134,
+      "kategori": "Teknik dan industri",
+      "nama": "Pandai besi"
+    },
+    {
+      "outfit": 135,
+      "kategori": "Teknik dan industri",
+      "nama": "Teknisi bengkel"
+    },
+    {
+      "outfit": 136,
+      "kategori": "Teknik dan industri",
+      "nama": "Pekerja gudang"
+    },
+    {
+      "outfit": 137,
+      "kategori": "Teknik dan industri",
+      "nama": "Inspektur"
+    },
+    {
+      "outfit": 138,
+      "kategori": "Teknik dan industri",
+      "nama": "Teknisi rel"
+    },
+    {
+      "outfit": 139,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Koki"
+    },
+    {
+      "outfit": 140,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Asisten dapur"
+    },
+    {
+      "outfit": 141,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Barista"
+    },
+    {
+      "outfit": 142,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Pelayan restoran"
+    },
+    {
+      "outfit": 143,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Penjual sayur"
+    },
+    {
+      "outfit": 144,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Penjaga toko"
+    },
+    {
+      "outfit": 145,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Kurir"
+    },
+    {
+      "outfit": 146,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Bakul pasar"
+    },
+    {
+      "outfit": 147,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Pedagang keliling"
+    },
+    {
+      "outfit": 148,
+      "kategori": "Kuliner dan niaga",
+      "nama": "Pembuat roti"
+    },
+    {
+      "outfit": 149,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Koko putih"
+    },
+    {
+      "outfit": 150,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Koko bordir"
+    },
+    {
+      "outfit": 151,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Baju pengajian"
+    },
+    {
+      "outfit": 152,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Gamis panjang"
+    },
+    {
+      "outfit": 153,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Gamis perayaan"
+    },
+    {
+      "outfit": 154,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Busana santri"
+    },
+    {
+      "outfit": 155,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Busana santriwati"
+    },
+    {
+      "outfit": 156,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Busana salat"
+    },
+    {
+      "outfit": 157,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Pakaian hari raya"
+    },
+    {
+      "outfit": 158,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Jubah sederhana"
+    },
+    {
+      "outfit": 159,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Busana kebaktian"
+    },
+    {
+      "outfit": 160,
+      "kategori": "Ibadah dan perayaan",
+      "nama": "Busana upacara"
+    },
+    {
+      "outfit": 161,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kebaya kutubaru"
+    },
+    {
+      "outfit": 162,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kebaya encim"
+    },
+    {
+      "outfit": 163,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kebaya panjang"
+    },
+    {
+      "outfit": 164,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kebaya pendek"
+    },
+    {
+      "outfit": 165,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Beskap klasik"
+    },
+    {
+      "outfit": 166,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Surjan lurik"
+    },
+    {
+      "outfit": 167,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kain tenun"
+    },
+    {
+      "outfit": 168,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Baju kurung songket"
+    },
+    {
+      "outfit": 169,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Pangsi hitam"
+    },
+    {
+      "outfit": 170,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Batik formal"
+    },
+    {
+      "outfit": 171,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Batik santai"
+    },
+    {
+      "outfit": 172,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Tari selendang"
+    },
+    {
+      "outfit": 173,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Busana pesta tenun"
+    },
+    {
+      "outfit": 174,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kain pesisir"
+    },
+    {
+      "outfit": 175,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Kain lilit"
+    },
+    {
+      "outfit": 176,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Sarung lipit"
+    },
+    {
+      "outfit": 177,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Busana lurik"
+    },
+    {
+      "outfit": 178,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Busana perajin"
+    },
+    {
+      "outfit": 179,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Busana upacara kain"
+    },
+    {
+      "outfit": 180,
+      "kategori": "Tradisional Nusantara",
+      "nama": "Busana pengantin stilisasi"
+    },
+    {
+      "outfit": 181,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Raja"
+    },
+    {
+      "outfit": 182,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Ratu"
+    },
+    {
+      "outfit": 183,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Pangeran"
+    },
+    {
+      "outfit": 184,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Putri"
+    },
+    {
+      "outfit": 185,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Bangsawan"
+    },
+    {
+      "outfit": 186,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Penasihat istana"
+    },
+    {
+      "outfit": 187,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Utusan istana"
+    },
+    {
+      "outfit": 188,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Pengawal gerbang"
+    },
+    {
+      "outfit": 189,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Juru tulis"
+    },
+    {
+      "outfit": 190,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Pelayan istana"
+    },
+    {
+      "outfit": 191,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Pertapa"
+    },
+    {
+      "outfit": 192,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Tabib kerajaan"
+    },
+    {
+      "outfit": 193,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Tabib desa"
+    },
+    {
+      "outfit": 194,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Tetua kampung"
+    },
+    {
+      "outfit": 195,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Pengelana"
+    },
+    {
+      "outfit": 196,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Pedagang kerajaan"
+    },
+    {
+      "outfit": 197,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Penari istana"
+    },
+    {
+      "outfit": 198,
+      "kategori": "Kerajaan dan legenda",
+      "nama": "Penjaga pusaka"
+    },
+    {
+      "outfit": 199,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Penyihir hutan"
+    },
+    {
+      "outfit": 200,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Peri bunga"
+    },
+    {
+      "outfit": 201,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Peri malam"
+    },
+    {
+      "outfit": 202,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Pengembara kecil"
+    },
+    {
+      "outfit": 203,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Pembawa pesan"
+    },
+    {
+      "outfit": 204,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Pemilik penginapan"
+    },
+    {
+      "outfit": 205,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Ahli ramuan"
+    },
+    {
+      "outfit": 206,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Penjaga waktu"
+    },
+    {
+      "outfit": 207,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Pembaca bintang"
+    },
+    {
+      "outfit": 208,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Musafir berjubah"
+    },
+    {
+      "outfit": 209,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Ahli peta"
+    },
+    {
+      "outfit": 210,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Penjaga taman"
+    },
+    {
+      "outfit": 211,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Penjaga menara"
+    },
+    {
+      "outfit": 212,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Perajin mainan"
+    },
+    {
+      "outfit": 213,
+      "kategori": "Dongeng dan fantasi",
+      "nama": "Putri pengembara"
+    },
+    {
+      "outfit": 214,
+      "kategori": "Horor dan misteri",
+      "nama": "Warga ronda"
+    },
+    {
+      "outfit": 215,
+      "kategori": "Horor dan misteri",
+      "nama": "Penjaga malam"
+    },
+    {
+      "outfit": 216,
+      "kategori": "Horor dan misteri",
+      "nama": "Penelusur gedung"
+    },
+    {
+      "outfit": 217,
+      "kategori": "Horor dan misteri",
+      "nama": "Penghuni rumah tua"
+    },
+    {
+      "outfit": 218,
+      "kategori": "Horor dan misteri",
+      "nama": "Tamu penginapan"
+    },
+    {
+      "outfit": 219,
+      "kategori": "Horor dan misteri",
+      "nama": "Penjaga makam"
+    },
+    {
+      "outfit": 220,
+      "kategori": "Horor dan misteri",
+      "nama": "Busana berkabung"
+    },
+    {
+      "outfit": 221,
+      "kategori": "Horor dan misteri",
+      "nama": "Pemburu misteri"
+    },
+    {
+      "outfit": 222,
+      "kategori": "Horor dan misteri",
+      "nama": "Saksi kehujanan"
+    },
+    {
+      "outfit": 223,
+      "kategori": "Horor dan misteri",
+      "nama": "Penyusur lorong"
+    },
+    {
+      "outfit": 224,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Hujan berpayung"
+    },
+    {
+      "outfit": 225,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Jas hujan"
+    },
+    {
+      "outfit": 226,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Ponco"
+    },
+    {
+      "outfit": 227,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Cuaca dingin"
+    },
+    {
+      "outfit": 228,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Salju"
+    },
+    {
+      "outfit": 229,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Parka"
+    },
+    {
+      "outfit": 230,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Perjalanan kereta"
+    },
+    {
+      "outfit": 231,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Perjalanan motor"
+    },
+    {
+      "outfit": 232,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Liburan tropis"
+    },
+    {
+      "outfit": 233,
+      "kategori": "Cuaca dan perjalanan",
+      "nama": "Wisata kota"
+    },
+    {
+      "outfit": 234,
+      "kategori": "Olahraga",
+      "nama": "Lari"
+    },
+    {
+      "outfit": 235,
+      "kategori": "Olahraga",
+      "nama": "Latihan tim"
+    },
+    {
+      "outfit": 236,
+      "kategori": "Olahraga",
+      "nama": "Pemanasan"
+    },
+    {
+      "outfit": 237,
+      "kategori": "Olahraga",
+      "nama": "Senam"
+    },
+    {
+      "outfit": 238,
+      "kategori": "Olahraga",
+      "nama": "Jalan cepat"
+    },
+    {
+      "outfit": 239,
+      "kategori": "Olahraga",
+      "nama": "Olahraga sekolah"
+    },
+    {
+      "outfit": 240,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Nongkrong di teras"
+    },
+    {
+      "outfit": 241,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Flanel anak kos"
+    },
+    {
+      "outfit": 242,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Pashmina dan peplum"
+    },
+    {
+      "outfit": 243,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Pulang dari pasar"
+    },
+    {
+      "outfit": 244,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Lari sore"
+    },
+    {
+      "outfit": 245,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Tudung dan hijab"
+    },
+    {
+      "outfit": 246,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Hoodie pullover"
+    },
+    {
+      "outfit": 247,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Jaket kampus"
+    },
+    {
+      "outfit": 248,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Berangkat sekolah"
+    },
+    {
+      "outfit": 249,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Khimar dan gamis"
+    },
+    {
+      "outfit": 250,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Jaga pos ronda"
+    },
+    {
+      "outfit": 251,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Kebaya dan jarik"
+    },
+    {
+      "outfit": 252,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Daster di rumah"
+    },
+    {
+      "outfit": 253,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Mendaki saat hujan"
+    },
+    {
+      "outfit": 254,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Jalan pagi"
+    },
+    {
+      "outfit": 255,
+      "kategori": "Pilihan studio · 3.4",
+      "nama": "Berangkat kerja"
+    }
+  ],
+  "slider": [
+    "width",
+    "height",
+    "legLength",
+    "headSize",
+    "faceLength",
+    "faceWidth",
+    "cheek",
+    "jaw",
+    "eyeSize",
+    "eyeSpacing",
+    "noseSize",
+    "mouthWidth",
+    "hairline",
+    "hairVolume",
+    "hairPart",
+    "gray",
+    "eyeWidth",
+    "eyeHeight",
+    "eyeAngle",
+    "eyeOpen",
+    "eyeLine",
+    "irisSize",
+    "pupilSize",
+    "spark",
+    "browHeight",
+    "browWeight",
+    "mouthTilt",
+    "mouthY",
+    "mouthX",
+    "lipHeight",
+    "noseX",
+    "noseY",
+    "hairLength",
+    "hairPeak",
+    "hairCurl",
+    "earY",
+    "earScale",
+    "outline",
+    "grain",
+    "lookX",
+    "lookY"
+  ],
+  "wrinkles": [
+    "Dahi",
+    "Sudut mata",
+    "Pipi",
+    "Garis senyum",
+    "Leher"
+  ],
+  "warna": {
+    "skin": [
+      "#fae2c8",
+      "#f7decd",
+      "#f1ddd5",
+      "#f2cda8",
+      "#edc5ac",
+      "#dfbcb3",
+      "#deb08a",
+      "#d9ab92",
+      "#c8a49b",
+      "#cd9469",
+      "#c58e76",
+      "#b28b83",
+      "#b77b50",
+      "#b3755f",
+      "#987364",
+      "#9c623b",
+      "#935b48",
+      "#805a51",
+      "#784428",
+      "#75483d",
+      "#684e47",
+      "#583021",
+      "#582e2d",
+      "#493b38"
+    ],
+    "hairColor": [
+      "#211a17",
+      "#171619",
+      "#2a2022",
+      "#34251f",
+      "#3e2820",
+      "#4d3125",
+      "#5d3827",
+      "#70452c",
+      "#875337",
+      "#9c623b",
+      "#ad7950",
+      "#be945f",
+      "#c5a370",
+      "#d2ad76",
+      "#e0bf8f",
+      "#743b31",
+      "#8c4633",
+      "#a54831",
+      "#583644",
+      "#412d50",
+      "#343848",
+      "#333d39",
+      "#4c4947",
+      "#645c55",
+      "#746e69",
+      "#89837a",
+      "#9c9991",
+      "#aba9a6",
+      "#bcb8ab",
+      "#cfcbc5",
+      "#dedbd3",
+      "#e9e4d9"
+    ],
+    "iris": [
+      "#221a16",
+      "#372722",
+      "#4b3027",
+      "#603f2c",
+      "#774a2d",
+      "#8f623e",
+      "#9c7546",
+      "#745f3d",
+      "#62604b",
+      "#535b40",
+      "#3f594b",
+      "#3c565b",
+      "#536a78",
+      "#627287",
+      "#676268",
+      "#81777c"
+    ],
+    "primary": [
+      "#704438",
+      "#8a4a3b",
+      "#a55c42",
+      "#bc7052",
+      "#a83e3c",
+      "#6c2a30",
+      "#593139",
+      "#412a30",
+      "#43364b",
+      "#614f68",
+      "#776687",
+      "#756168",
+      "#464653",
+      "#36465a",
+      "#4d6075",
+      "#647d8b",
+      "#344742",
+      "#435b51",
+      "#607760",
+      "#859077",
+      "#746a45",
+      "#9a8249",
+      "#ab8e59",
+      "#caa266",
+      "#ac744f",
+      "#895e44",
+      "#754938",
+      "#53443b",
+      "#6c5b4d",
+      "#867569",
+      "#a29180",
+      "#c0ae92",
+      "#25282b",
+      "#383737",
+      "#54575b",
+      "#797b7e",
+      "#919692",
+      "#aab1a9",
+      "#bfbcb4",
+      "#d8d5cb",
+      "#ded3b8",
+      "#e9ddc3",
+      "#f0e3d3",
+      "#ede9e1",
+      "#2e3433",
+      "#273c46",
+      "#77463f",
+      "#514438"
+    ],
+    "secondary": "palet primary",
+    "accent": "palet primary",
+    "outerColor": "palet primary",
+    "hatColor": "palet primary",
+    "shoeColor": "palet primary"
+  },
+  "artiKunci": {
+    "sex": "Basis",
+    "age": "Usia",
+    "body": "Bentuk tubuh",
+    "posture": "Postur",
+    "width": "Lebar tubuh",
+    "height": "Tinggi",
+    "legLength": "Panjang kaki",
+    "headSize": "Ukuran kepala",
+    "face": "Bentuk wajah",
+    "faceLength": "Panjang wajah",
+    "faceWidth": "Lebar wajah",
+    "cheek": "Pipi",
+    "jaw": "Rahang",
+    "eyes": "Bentuk mata",
+    "eyeSize": "Ukuran mata",
+    "eyeSpacing": "Jarak mata",
+    "brow": "Bentuk alis",
+    "nose": "Bentuk hidung",
+    "noseSize": "Ukuran hidung",
+    "mouth": "Bentuk mulut",
+    "mouthWidth": "Lebar mulut",
+    "ears": "Telinga",
+    "hair": "Model rambut",
+    "hairline": "Garis rambut",
+    "hairVolume": "Volume rambut",
+    "hairPart": "Posisi belah",
+    "beard": "Janggut dan cambang",
+    "gray": "Uban",
+    "hairColor": "Rambut",
+    "skin": "Kulit",
+    "iris": "Iris mata",
+    "primary": "Atasan dan terusan",
+    "secondary": "Bawahan",
+    "accent": "Aksen",
+    "outerColor": "Luaran",
+    "hatColor": "Penutup kepala",
+    "shoeColor": "Alas kaki",
+    "pattern": "Motif kain",
+    "condition": "Kondisi kain",
+    "top": "Atasan",
+    "bottom": "Bawahan",
+    "full": "Busana utuh",
+    "outer": "Luaran",
+    "shoe": "Alas kaki",
+    "hat": "Penutup kepala",
+    "prop": "Tangan kanan",
+    "eyeWidth": "Lebar mata",
+    "eyeHeight": "Posisi mata",
+    "eyeAngle": "Kemiringan mata",
+    "eyeOpen": "Bukaan kelopak",
+    "eyeLine": "Ketebalan garis mata",
+    "irisSize": "Ukuran iris",
+    "pupilSize": "Ukuran pupil",
+    "spark": "Kilau mata",
+    "browHeight": "Tinggi alis",
+    "browWeight": "Ketebalan alis",
+    "mouthTilt": "Kemiringan bibir",
+    "mouthY": "Tinggi mulut",
+    "mouthX": "Geser mulut",
+    "lipHeight": "Tinggi bibir",
+    "noseX": "Geser hidung",
+    "noseY": "Tinggi hidung",
+    "hairLength": "Panjang rambut",
+    "hairPeak": "Tinggi puncak",
+    "hairCurl": "Gelombang",
+    "earY": "Tinggi telinga",
+    "earScale": "Ukuran telinga",
+    "outline": "Ketebalan kontur",
+    "grain": "Arsiran kulit",
+    "lookX": "Tatapan mendatar",
+    "lookY": "Tatapan vertikal",
+    "fringe": "Poni",
+    "stache": "Kumis",
+    "aging": "Pola usia",
+    "hood": "Tudung",
+    "earpiece": "Anting",
+    "neckwear": "Leher",
+    "wrist": "Pergelangan",
+    "pin": "Lencana",
+    "mask": "Masker",
+    "bag": "Tas",
+    "belt": "Pinggang",
+    "insignia": "Perlengkapan profesi",
+    "glasses": "Kacamata",
+    "left": "Tangan kiri"
+  },
+  "gerakan": [
+    {
+      "nomor": 0,
+      "kode": "idle",
+      "nama": "Diam",
+      "detik": 3,
+      "berulang": true
+    },
+    {
+      "nomor": 1,
+      "kode": "walk",
+      "nama": "Berjalan",
+      "detik": 0.8,
+      "berulang": true
+    },
+    {
+      "nomor": 2,
+      "kode": "run",
+      "nama": "Berlari",
+      "detik": 0.46511627906976744,
+      "berulang": true
+    },
+    {
+      "nomor": 3,
+      "kode": "talk",
+      "nama": "Berbicara",
+      "detik": 2.6,
+      "berulang": true
+    },
+    {
+      "nomor": 4,
+      "kode": "shock",
+      "nama": "Kaget",
+      "detik": 2.4,
+      "berulang": false
+    },
+    {
+      "nomor": 5,
+      "kode": "alert",
+      "nama": "Waspada",
+      "detik": 2.962962962962963,
+      "berulang": true
+    },
+    {
+      "nomor": 6,
+      "kode": "turn",
+      "nama": "Berbalik badan",
+      "detik": 1.1,
+      "berulang": false
+    },
+    {
+      "nomor": 7,
+      "kode": "look",
+      "nama": "Menoleh",
+      "detik": 1.9,
+      "berulang": false
+    },
+    {
+      "nomor": 8,
+      "kode": "sneak",
+      "nama": "Mengendap",
+      "detik": 1.6,
+      "berulang": true
+    },
+    {
+      "nomor": 9,
+      "kode": "listen",
+      "nama": "Mendengarkan",
+      "detik": 2.6,
+      "berulang": true
+    },
+    {
+      "nomor": 10,
+      "kode": "nod",
+      "nama": "Mengangguk",
+      "detik": 1.7,
+      "berulang": false
+    },
+    {
+      "nomor": 11,
+      "kode": "shake",
+      "nama": "Menggeleng",
+      "detik": 1.6,
+      "berulang": false
+    },
+    {
+      "nomor": 12,
+      "kode": "point",
+      "nama": "Menunjuk",
+      "detik": 2.3,
+      "berulang": false
+    },
+    {
+      "nomor": 13,
+      "kode": "wave",
+      "nama": "Melambaikan tangan",
+      "detik": 2.45,
+      "berulang": false
+    },
+    {
+      "nomor": 14,
+      "kode": "sit",
+      "nama": "Duduk",
+      "detik": 1.45,
+      "berulang": false
+    },
+    {
+      "nomor": 15,
+      "kode": "rise",
+      "nama": "Bangkit dari duduk",
+      "detik": 1.45,
+      "berulang": false
+    },
+    {
+      "nomor": 16,
+      "kode": "take",
+      "nama": "Membungkuk mengambil benda",
+      "detik": 2.2,
+      "berulang": false
+    },
+    {
+      "nomor": 17,
+      "kode": "give",
+      "nama": "Menyerahkan benda",
+      "detik": 2.3,
+      "berulang": false
+    },
+    {
+      "nomor": 18,
+      "kode": "door",
+      "nama": "Membuka pintu",
+      "detik": 2.4,
+      "berulang": false
+    },
+    {
+      "nomor": 19,
+      "kode": "carry",
+      "nama": "Berjalan membawa benda",
+      "detik": 0.95,
+      "berulang": true
+    },
+    {
+      "nomor": 20,
+      "kode": "seated",
+      "nama": "Tetap duduk",
+      "detik": 3,
+      "berulang": true
+    },
+    {
+      "nomor": 21,
+      "kode": "greet",
+      "nama": "Salam di dada",
+      "detik": 2.1,
+      "berulang": false
+    },
+    {
+      "nomor": 22,
+      "kode": "beckon",
+      "nama": "Memanggil mendekat",
+      "detik": 2.4,
+      "berulang": true
+    },
+    {
+      "nomor": 23,
+      "kode": "refuse",
+      "nama": "Menolak halus",
+      "detik": 2.2,
+      "berulang": false
+    },
+    {
+      "nomor": 24,
+      "kode": "stop",
+      "nama": "Minta berhenti",
+      "detik": 2.4,
+      "berulang": false
+    },
+    {
+      "nomor": 25,
+      "kode": "invite",
+      "nama": "Mempersilakan",
+      "detik": 2.7,
+      "berulang": false
+    },
+    {
+      "nomor": 26,
+      "kode": "shrug",
+      "nama": "Angkat bahu",
+      "detik": 2.45,
+      "berulang": false
+    },
+    {
+      "nomor": 27,
+      "kode": "clap",
+      "nama": "Bertepuk tangan",
+      "detik": 2.8,
+      "berulang": true
+    },
+    {
+      "nomor": 28,
+      "kode": "thank",
+      "nama": "Mengucap terima kasih",
+      "detik": 2.6,
+      "berulang": false
+    },
+    {
+      "nomor": 29,
+      "kode": "ponder",
+      "nama": "Berpikir",
+      "detik": 3.6,
+      "berulang": true
+    },
+    {
+      "nomor": 30,
+      "kode": "cross",
+      "nama": "Bersedekap",
+      "detik": 3.8,
+      "berulang": true
+    },
+    {
+      "nomor": 31,
+      "kode": "wipe",
+      "nama": "Mengusap air mata",
+      "detik": 2.65,
+      "berulang": false
+    },
+    {
+      "nomor": 32,
+      "kode": "yawn",
+      "nama": "Menguap",
+      "detik": 3.4,
+      "berulang": false
+    },
+    {
+      "nomor": 33,
+      "kode": "ache",
+      "nama": "Memegangi perut",
+      "detik": 3.3,
+      "berulang": true
+    },
+    {
+      "nomor": 34,
+      "kode": "stretch",
+      "nama": "Meregangkan badan",
+      "detik": 3.6,
+      "berulang": false
+    },
+    {
+      "nomor": 35,
+      "kode": "sigh",
+      "nama": "Menghela napas",
+      "detik": 3.5,
+      "berulang": false
+    },
+    {
+      "nomor": 36,
+      "kode": "knees",
+      "nama": "Bertumpu di lutut",
+      "detik": 3.25,
+      "berulang": true
+    },
+    {
+      "nomor": 37,
+      "kode": "read",
+      "nama": "Membaca buku",
+      "detik": 4.8,
+      "berulang": true
+    },
+    {
+      "nomor": 38,
+      "kode": "write",
+      "nama": "Menulis catatan",
+      "detik": 4,
+      "berulang": true
+    },
+    {
+      "nomor": 39,
+      "kode": "cup",
+      "nama": "Minum dari cangkir",
+      "detik": 3.6,
+      "berulang": true
+    },
+    {
+      "nomor": 40,
+      "kode": "sip",
+      "nama": "Minum dari botol",
+      "detik": 3.4,
+      "berulang": true
+    },
+    {
+      "nomor": 41,
+      "kode": "eat",
+      "nama": "Makan dengan sendok",
+      "detik": 3.5,
+      "berulang": true
+    },
+    {
+      "nomor": 42,
+      "kode": "call",
+      "nama": "Menelepon",
+      "detik": 4.5,
+      "berulang": true
+    },
+    {
+      "nomor": 43,
+      "kode": "text",
+      "nama": "Mengetik di ponsel",
+      "detik": 3.3,
+      "berulang": true
+    },
+    {
+      "nomor": 44,
+      "kode": "sweep",
+      "nama": "Menyapu",
+      "detik": 3.4,
+      "berulang": true
+    },
+    {
+      "nomor": 45,
+      "kode": "map",
+      "nama": "Memeriksa peta",
+      "detik": 4,
+      "berulang": true
+    },
+    {
+      "nomor": 46,
+      "kode": "photo",
+      "nama": "Memotret",
+      "detik": 3.4,
+      "berulang": true
+    },
+    {
+      "nomor": 47,
+      "kode": "lamp",
+      "nama": "Mengangkat lentera",
+      "detik": 3.9,
+      "berulang": true
+    },
+    {
+      "nomor": 48,
+      "kode": "light",
+      "nama": "Menyapu dengan senter",
+      "detik": 3.5,
+      "berulang": true
+    },
+    {
+      "nomor": 49,
+      "kode": "hike",
+      "nama": "Mendaki bertongkat",
+      "detik": 3.2,
+      "berulang": true
+    },
+    {
+      "nomor": 50,
+      "kode": "rain",
+      "nama": "Berjalan berpayung",
+      "detik": 4,
+      "berulang": true
+    },
+    {
+      "nomor": 51,
+      "kode": "haul",
+      "nama": "Menenteng beban",
+      "detik": 4,
+      "berulang": true
+    },
+    {
+      "nomor": 52,
+      "kode": "compass",
+      "nama": "Memeriksa kompas",
+      "detik": 3.2,
+      "berulang": true
+    },
+    {
+      "nomor": 53,
+      "kode": "still",
+      "nama": "Membeku seketika",
+      "detik": 2.2,
+      "berulang": false
+    },
+    {
+      "nomor": 54,
+      "kode": "behind",
+      "nama": "Menengok waspada",
+      "detik": 3,
+      "berulang": false
+    },
+    {
+      "nomor": 55,
+      "kode": "quiet",
+      "nama": "Isyarat diam",
+      "detik": 2.4,
+      "berulang": true
+    },
+    {
+      "nomor": 56,
+      "kode": "listenClose",
+      "nama": "Memasang telinga",
+      "detik": 3.2,
+      "berulang": true
+    },
+    {
+      "nomor": 57,
+      "kode": "shield",
+      "nama": "Melindungi kepala",
+      "detik": 2.8,
+      "berulang": false
+    },
+    {
+      "nomor": 58,
+      "kode": "retreat",
+      "nama": "Mundur ketakutan",
+      "detik": 3.2,
+      "berulang": true
+    },
+    {
+      "nomor": 59,
+      "kode": "duck",
+      "nama": "Merunduk menghindar",
+      "detik": 2.6,
+      "berulang": false
+    },
+    {
+      "nomor": 60,
+      "kode": "knock",
+      "nama": "Mengetuk pintu",
+      "detik": 2.65,
+      "berulang": true
+    },
+    {
+      "nomor": 61,
+      "kode": "salute",
+      "nama": "Hormat membungkuk",
+      "detik": 3.15,
+      "berulang": false
+    },
+    {
+      "nomor": 62,
+      "kode": "pray",
+      "nama": "Merangkapkan tangan",
+      "detik": 4,
+      "berulang": true
+    },
+    {
+      "nomor": 63,
+      "kode": "scroll",
+      "nama": "Membaca gulungan",
+      "detik": 4.2,
+      "berulang": true
+    },
+    {
+      "nomor": 64,
+      "kode": "offer",
+      "nama": "Mempersembahkan bunga",
+      "detik": 3.8,
+      "berulang": true
+    },
+    {
+      "nomor": 65,
+      "kode": "flame",
+      "nama": "Berjalan membawa obor",
+      "detik": 4,
+      "berulang": true
+    },
+    {
+      "nomor": 66,
+      "kode": "fan",
+      "nama": "Mengipas diri",
+      "detik": 3.4,
+      "berulang": true
+    },
+    {
+      "nomor": 67,
+      "kode": "summon",
+      "nama": "Mengangkat kedua tangan",
+      "detik": 3.9,
+      "berulang": false
+    },
+    {
+      "nomor": 68,
+      "kode": "bowLow",
+      "nama": "Bersimpuh",
+      "detik": 4.4,
+      "berulang": true
+    }
+  ],
+  "aktivitas": [
+    {
+      "nomor": 21,
+      "nama": "Salam di dada",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 22,
+      "nama": "Memanggil mendekat",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 23,
+      "nama": "Menolak halus",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 24,
+      "nama": "Minta berhenti",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 25,
+      "nama": "Mempersilakan",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 26,
+      "nama": "Angkat bahu",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 27,
+      "nama": "Bertepuk tangan",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 28,
+      "nama": "Mengucap terima kasih",
+      "kelompok": "Percakapan",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 29,
+      "nama": "Berpikir",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 30,
+      "nama": "Bersedekap",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 31,
+      "nama": "Mengusap air mata",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 32,
+      "nama": "Menguap",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 33,
+      "nama": "Memegangi perut",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 34,
+      "nama": "Meregangkan badan",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": false,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 35,
+      "nama": "Menghela napas",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 36,
+      "nama": "Bertumpu di lutut",
+      "kelompok": "Bahasa tubuh",
+      "posisiBebas": false,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 37,
+      "nama": "Membaca buku",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        30
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 38,
+      "nama": "Menulis catatan",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        31
+      ],
+      "bendaKedua": [
+        5
+      ]
+    },
+    {
+      "nomor": 39,
+      "nama": "Minum dari cangkir",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        17
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 40,
+      "nama": "Minum dari botol",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        18
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 41,
+      "nama": "Makan dengan sendok",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        32
+      ],
+      "bendaKedua": [
+        33
+      ]
+    },
+    {
+      "nomor": 42,
+      "nama": "Menelepon",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        25
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 43,
+      "nama": "Mengetik di ponsel",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        25
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 44,
+      "nama": "Menyapu",
+      "kelompok": "Kegiatan harian",
+      "posisiBebas": false,
+      "duaTangan": true,
+      "bendaUtama": [
+        34
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 45,
+      "nama": "Memeriksa peta",
+      "kelompok": "Perjalanan",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        8
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 46,
+      "nama": "Memotret",
+      "kelompok": "Perjalanan",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        24
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 47,
+      "nama": "Mengangkat lentera",
+      "kelompok": "Perjalanan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        2,
+        3
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 48,
+      "nama": "Menyapu dengan senter",
+      "kelompok": "Perjalanan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        0,
+        1
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 49,
+      "nama": "Mendaki bertongkat",
+      "kelompok": "Perjalanan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [
+        14,
+        13
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 50,
+      "nama": "Berjalan berpayung",
+      "kelompok": "Perjalanan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [
+        16
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 51,
+      "nama": "Menenteng beban",
+      "kelompok": "Perjalanan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [
+        12,
+        10,
+        11,
+        19,
+        27,
+        29
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 52,
+      "nama": "Memeriksa kompas",
+      "kelompok": "Perjalanan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        35
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 53,
+      "nama": "Membeku seketika",
+      "kelompok": "Ketegangan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 54,
+      "nama": "Menengok waspada",
+      "kelompok": "Ketegangan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 55,
+      "nama": "Isyarat diam",
+      "kelompok": "Ketegangan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 56,
+      "nama": "Memasang telinga",
+      "kelompok": "Ketegangan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 57,
+      "nama": "Melindungi kepala",
+      "kelompok": "Ketegangan",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 58,
+      "nama": "Mundur ketakutan",
+      "kelompok": "Ketegangan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 59,
+      "nama": "Merunduk menghindar",
+      "kelompok": "Ketegangan",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 60,
+      "nama": "Mengetuk pintu",
+      "kelompok": "Ketegangan",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 61,
+      "nama": "Hormat membungkuk",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 62,
+      "nama": "Merangkapkan tangan",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 63,
+      "nama": "Membaca gulungan",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        36
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 64,
+      "nama": "Mempersembahkan bunga",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": true,
+      "duaTangan": true,
+      "bendaUtama": [
+        23,
+        22
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 65,
+      "nama": "Berjalan membawa obor",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": false,
+      "duaTangan": false,
+      "bendaUtama": [
+        4
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 66,
+      "nama": "Mengipas diri",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": true,
+      "duaTangan": false,
+      "bendaUtama": [
+        37
+      ],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 67,
+      "nama": "Mengangkat kedua tangan",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": false,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    },
+    {
+      "nomor": 68,
+      "nama": "Bersimpuh",
+      "kelompok": "Dongeng dan legenda",
+      "posisiBebas": false,
+      "duaTangan": true,
+      "bendaUtama": [],
+      "bendaKedua": []
+    }
+  ],
+  "lapisan": {
+    "stance": {
+      "auto": "Ikuti gerak",
+      "straight": "Tegak",
+      "forward": "Condong maju",
+      "back": "Menjauh",
+      "caution": "Merendah",
+      "tired": "Lesu"
+    },
+    "head": {
+      "auto": "Ikuti gerak",
+      "look": "Menoleh",
+      "nod": "Mengangguk",
+      "shake": "Menggeleng",
+      "listen": "Menyimak",
+      "bow": "Menunduk",
+      "lift": "Mendongak",
+      "still": "Stabil"
+    },
+    "gaze": {
+      "auto": "Ikuti gerak",
+      "pointer": "Ikuti kursor",
+      "scan": "Memeriksa sekitar",
+      "left": "Kiri layar",
+      "right": "Kanan layar",
+      "down": "Ke bawah",
+      "up": "Ke atas",
+      "steady": "Lurus"
+    },
+    "brow": {
+      "auto": "Ikuti gerak",
+      "raise": "Terangkat",
+      "focus": "Mengernyit",
+      "uneven": "Sebelah naik",
+      "worry": "Khawatir"
+    },
+    "voice": {
+      "auto": "Ikuti gerak",
+      "talk": "Bicara",
+      "soft": "Pelan",
+      "firm": "Tegas",
+      "whisper": "Bisik",
+      "halting": "Terbata-bata",
+      "loud": "Lantang",
+      "off": "Diam"
+    },
+    "leftArm": {
+      "auto": "Ikuti gerak",
+      "rest": "Rileks",
+      "chest": "Di dada",
+      "guard": "Siaga",
+      "hold": "Bawa benda",
+      "point": "Menunjuk",
+      "wave": "Melambai",
+      "explain": "Menjelaskan",
+      "stop": "Menahan",
+      "hip": "Di pinggang"
+    },
+    "rightArm": {
+      "auto": "Ikuti gerak",
+      "rest": "Rileks",
+      "chest": "Di dada",
+      "guard": "Siaga",
+      "hold": "Bawa benda",
+      "point": "Menunjuk",
+      "wave": "Melambai",
+      "explain": "Menjelaskan",
+      "stop": "Menahan",
+      "hip": "Di pinggang"
+    },
+    "breath": {
+      "auto": "Ikuti aktivitas",
+      "quiet": "Tenang",
+      "fast": "Cepat",
+      "heavy": "Berat",
+      "off": "Mati"
+    },
+    "blink": {
+      "auto": "Alami",
+      "often": "Sering",
+      "rare": "Jarang",
+      "off": "Mati"
+    },
+    "mood": {
+      "none": "Netral",
+      "fear": "Takut",
+      "panic": "Panik",
+      "freeze": "Terpaku",
+      "anxious": "Cemas",
+      "suspicious": "Curiga",
+      "scream": "Menjerit",
+      "sad": "Sedih",
+      "holding": "Menahan tangis",
+      "cry": "Menangis",
+      "sob": "Terisak",
+      "grief": "Meratap",
+      "plea": "Memohon",
+      "anger": "Marah",
+      "debate": "Berdebat",
+      "oppose": "Membantah",
+      "shout": "Membentak",
+      "hurt": "Tersinggung",
+      "insist": "Meyakinkan",
+      "smile": "Tersenyum",
+      "joy": "Gembira",
+      "laugh": "Tertawa",
+      "relief": "Lega",
+      "shy": "Malu",
+      "comfort": "Menghibur",
+      "wonder": "Takjub",
+      "confused": "Bingung",
+      "doubt": "Ragu",
+      "secret": "Berbisik",
+      "ominous": "Seringai",
+      "trance": "Tatapan kosong"
+    },
+    "effect": {
+      "auto": "Sesuai emosi",
+      "off": "Tanpa efek",
+      "tears": "Air mata",
+      "sweat": "Keringat",
+      "both": "Keduanya"
+    },
+    "hand": {
+      "auto": "Otomatis",
+      "right": "Kanan",
+      "left": "Kiri"
+    },
+    "activityPose": {
+      "auto": "Sesuai aktivitas",
+      "sit": "Duduk",
+      "walk": "Sambil berjalan"
+    }
+  },
+  "batas": {
+    "intensity": [
+      0,
+      100
+    ],
+    "acting": [
+      0,
+      100
+    ],
+    "moodRate": [
+      30,
+      200
+    ],
+    "tremor": [
+      0,
+      100
+    ],
+    "strength": [
+      0,
+      100
+    ],
+    "motionRate": [
+      40,
+      180
+    ],
+    "headRate": [
+      30,
+      200
+    ],
+    "voiceRate": [
+      30,
+      200
+    ],
+    "leftRate": [
+      30,
+      200
+    ],
+    "rightRate": [
+      30,
+      200
+    ],
+    "gazeRate": [
+      30,
+      200
+    ],
+    "breathRate": [
+      30,
+      200
+    ],
+    "blinkRate": [
+      30,
+      200
+    ],
+    "fade": [
+      0,
+      1000
+    ],
+    "cycles": [
+      1,
+      24
+    ]
+  }
+}

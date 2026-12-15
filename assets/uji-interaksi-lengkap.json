@@ -1,0 +1,256 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "sakelar_lampu",
+      "studio": "interior-anthology",
+      "preset": 31,
+      "label": "Sakelar dinding & lampu lorong",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"mode": 0, "time": 5, "light": 80, "seed": 31, "fov": 58},
+      "lookdev": {"hemiScale": 0.45, "studioLampScale": 0.42, "sunScale": 0.85, "keyLightPos": [-1.45, 2.8, 2.2], "keyTarget": [1.55, 0.0, 0.75], "keyLightIntensity": 1.25},
+      "from": [1.42, 1.24, 0.95, -0.35, 0.08, 2.75],
+      "interactiveProps": [
+        {"key": "sakelar_dinding", "type": "switch", "x": 2.25, "y": 1.32, "z": 0.75, "yaw": -1.5708, "lampPosition": [0.35, 2.95, 1.15], "lampIntensity": 1.95}
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "SATPAM",
+          "character": {"age": 4, "hair": 1, "face": 7, "eyes": 0, "body": 1, "sex": 0, "spark": 0},
+          "outfit": 72,
+          "at": [1.72, 0.0, 0.88],
+          "heightMeters": 1.74,
+          "fill": 0.07,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "nyalakan_sakelar",
+          "actor": "SATPAM",
+          "action": "toggleSwitch",
+          "hand": "right",
+          "start": 0.2,
+          "duration": 2.2,
+          "holdAfter": true,
+          "target": {"prop": "sakelar_dinding"},
+          "insert": {"kind": "switch", "start": 1.0, "end": 2.9, "caption": "SAKELAR LAMPU LORONG", "skin": "#d6b08e", "sleeve": "#273746"}
+        }
+      ]
+    },
+    {
+      "id": "duduk_kursi",
+      "studio": "interior-anthology",
+      "preset": 22,
+      "label": "Duduk di kursi jati",
+      "seconds": 3,
+      "samples": [0.8],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 22, "fov": 56},
+      "lookdev": {"hemiScale": 0.50, "studioLampScale": 0.45, "sunScale": 0.95, "keyLightPos": [-2.2, 3.05, 2.45], "keyTarget": [0.35, 0.0, 0.65], "keyLightIntensity": 1.65},
+      "from": [0.42, 0.98, 0.65, 0.14, 0.14, 2.65],
+      "items": [
+        {"id": "FUR-009", "key": "kursi_tamu", "x": 0.28, "z": 0.56, "y": 0.0, "yaw": 1.48}
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [0.35, 0.0, 0.88],
+          "sceneStart": "side",
+          "heightMeters": 1.66,
+          "fill": 0.08,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "duduk_di_kursi",
+          "actor": "DINA",
+          "action": "sit",
+          "start": 0.2,
+          "duration": 2.0,
+          "holdAfter": true
+        }
+      ]
+    },
+    {
+      "id": "ambil_letak",
+      "studio": "interior-anthology",
+      "preset": 22,
+      "label": "Ambil benda dari meja",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 22, "fov": 56},
+      "lookdev": {"hemiScale": 0.50, "studioLampScale": 0.46, "sunScale": 0.95, "keyLightPos": [-2.1, 3.0, 2.35], "keyTarget": [0.55, 0.0, 0.35], "keyLightIntensity": 1.65},
+      "from": [0.55, 1.12, 0.35, 0.16, 0.14, 2.55],
+      "items": [
+        {"id": "FUR-001", "key": "meja_ambil", "x": 0.78, "z": 0.35, "y": 0.0, "yaw": 0.1}
+      ],
+      "interactiveProps": [
+        {"key": "kotak_kunci", "type": "pickup", "x": 0.62, "y": 0.78, "z": 0.42, "width": 0.18, "height": 0.14, "depth": 0.14, "color": 11036740}
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [0.22, 0.0, 0.36],
+          "heightMeters": 1.66,
+          "fill": 0.08,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "ambil_kotak",
+          "actor": "DINA",
+          "action": "pickup",
+          "hand": "right",
+          "start": 0.2,
+          "duration": 2.3,
+          "holdAfter": true,
+          "target": {"prop": "kotak_kunci"}
+        }
+      ]
+    },
+    {
+      "id": "menulis_catatan",
+      "studio": "interior-anthology",
+      "preset": 30,
+      "label": "Menulis di meja (Resepsi)",
+      "seconds": 3,
+      "samples": [0.7],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 30, "fov": 56},
+      "lookdev": {"hemiScale": 0.50, "studioLampScale": 0.46, "sunScale": 0.95, "keyLightPos": [-2.15, 3.0, 2.35], "keyTarget": [0.55, 0.0, 0.35], "keyLightIntensity": 1.65},
+      "from": [0.52, 1.12, 0.35, 0.18, 0.14, 2.45],
+      "items": [
+        {"id": "FUR-003", "key": "meja_tulis", "x": 0.76, "z": 0.35, "y": 0.0, "yaw": 0.1}
+      ],
+      "interactiveProps": [
+        {"key": "buku_catatan", "type": "pickup", "x": 0.64, "y": 0.78, "z": 0.38, "width": 0.24, "height": 0.03, "depth": 0.18, "color": 15522510}
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [0.22, 0.0, 0.34],
+          "heightMeters": 1.66,
+          "fill": 0.08,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "tulis_buku",
+          "actor": "DINA",
+          "action": "write",
+          "hand": "right",
+          "start": 0.1,
+          "duration": 2.6,
+          "holdAfter": true,
+          "target": {"prop": "buku_catatan"}
+        }
+      ]
+    },
+    {
+      "id": "telepon_masuk",
+      "studio": "forest",
+      "preset": 21,
+      "label": "Panggilan misterius (Call)",
+      "seconds": 3,
+      "samples": [0.65],
+      "settings": {"hour": 22.8, "lamp": 38, "wind": 40, "fog": 45},
+      "from": [-3.36, 1.48, 4.9, 0.08, 0.04, 1.92],
+      "screens": [
+        {
+          "key": "hp_call",
+          "device": "smartphone",
+          "mode": "call",
+          "caller": "KAMAR 304",
+          "callState": "incoming",
+          "battery": 11,
+          "signal": 1,
+          "clockStart": 11580,
+          "x": -3.14,
+          "y": 1.32,
+          "z": 5.02,
+          "yaw": -0.22,
+          "scale": 1.48,
+          "emitIntensity": 1.2
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [-3.48, 0, 4.9],
+          "followGround": true,
+          "heightMeters": 1.66,
+          "fill": 0.14,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "pegang_call",
+          "actor": "DINA",
+          "action": "holdPhone",
+          "hand": "right",
+          "start": 0,
+          "duration": 2.8,
+          "holdAfter": true,
+          "target": {"screen": "hp_call"}
+        }
+      ]
+    },
+    {
+      "id": "video_dan_mati",
+      "studio": "interior-anthology",
+      "preset": 30,
+      "label": "Video aktif & layar mati",
+      "seconds": 3,
+      "samples": [0.65],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 30, "fov": 56},
+      "lookdev": {"hemiScale": 0.52, "studioLampScale": 0.48, "sunScale": 1.0, "keyLightPos": [-2.1, 3.0, 2.55], "keyTarget": [0.45, 0.0, 0.46], "keyLightIntensity": 1.85},
+      "from": [0.45, 1.08, 0.50, -0.14, 0.14, 2.48],
+      "items": [
+        {"id": "FUR-007", "key": "meja_video", "x": 0.45, "z": 0.46, "y": 0.0, "yaw": -0.15, "scale": 1.05}
+      ],
+      "screens": [
+        {
+          "key": "mon_video",
+          "device": "monitor",
+          "mode": "video",
+          "x": 0.09,
+          "y": 0.852,
+          "z": 0.51,
+          "yaw": -0.15,
+          "scale": 0.96,
+          "emitIntensity": 1.35
+        },
+        {
+          "key": "tv_off",
+          "device": "tv",
+          "mode": "off",
+          "power": 0,
+          "screenWidth": 0.62,
+          "x": 0.81,
+          "y": 0.852,
+          "z": 0.41,
+          "yaw": -0.15,
+          "scale": 0.96,
+          "emitIntensity": 0
+        }
+      ]
+    }
+  ]
+}

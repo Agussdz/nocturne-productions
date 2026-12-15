@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "Simpang Kopi Senja",
+    "seed": 3221
+  },
+  {
+    "id": 1,
+    "name": "Koridor Toko Kain",
+    "seed": 3542
+  },
+  {
+    "id": 2,
+    "name": "Jalan Apotek Jaya",
+    "seed": 3863
+  },
+  {
+    "id": 3,
+    "name": "Blok Toko Buku",
+    "seed": 4184
+  },
+  {
+    "id": 4,
+    "name": "Lorong Bengkel Lama",
+    "seed": 4505
+  },
+  {
+    "id": 5,
+    "name": "Simpang Kedai Pagi",
+    "seed": 4826
+  },
+  {
+    "id": 6,
+    "name": "Koridor Toko Bunga",
+    "seed": 5147
+  },
+  {
+    "id": 7,
+    "name": "Jalan Bioskop Surya",
+    "seed": 5468
+  },
+  {
+    "id": 8,
+    "name": "Blok Rumah Foto",
+    "seed": 5789
+  },
+  {
+    "id": 9,
+    "name": "Lorong Gudang Kota",
+    "seed": 6110
+  },
+  {
+    "id": 10,
+    "name": "Simpang Roti Manis",
+    "seed": 6431
+  },
+  {
+    "id": 11,
+    "name": "Koridor Hotel Melati",
+    "seed": 6752
+  },
+  {
+    "id": 12,
+    "name": "Jalan Kantor Pos",
+    "seed": 7073
+  },
+  {
+    "id": 13,
+    "name": "Blok Rumah Makan",
+    "seed": 7394
+  },
+  {
+    "id": 14,
+    "name": "Lorong Bengkel Motor",
+    "seed": 7715
+  },
+  {
+    "id": 15,
+    "name": "Simpang Toko Musik",
+    "seed": 8036
+  },
+  {
+    "id": 16,
+    "name": "Koridor Klinik Sehat",
+    "seed": 8357
+  },
+  {
+    "id": 17,
+    "name": "Jalan Wisma Indah",
+    "seed": 8678
+  },
+  {
+    "id": 18,
+    "name": "Blok Pasar Baru",
+    "seed": 8999
+  },
+  {
+    "id": 19,
+    "name": "Lorong Toko Jam",
+    "seed": 9320
+  },
+  {
+    "id": 20,
+    "name": "Simpang Nasi Padang",
+    "seed": 9641
+  },
+  {
+    "id": 21,
+    "name": "Koridor Salon Rini",
+    "seed": 9962
+  },
+  {
+    "id": 22,
+    "name": "Jalan Gedung Seni",
+    "seed": 10283
+  },
+  {
+    "id": 23,
+    "name": "Blok Toko Radio",
+    "seed": 10604
+  },
+  {
+    "id": 24,
+    "name": "Lorong Kios Malam",
+    "seed": 10925
+  }
+]

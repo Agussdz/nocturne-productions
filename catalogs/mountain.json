@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "name": "Punggung Langit",
+    "seed": 7812
+  },
+  {
+    "id": 1,
+    "name": "Lautan Awan",
+    "seed": 8123
+  },
+  {
+    "id": 2,
+    "name": "Kawah Belerang",
+    "seed": 8434
+  },
+  {
+    "id": 3,
+    "name": "Sabana Keemasan",
+    "seed": 8745
+  },
+  {
+    "id": 4,
+    "name": "Danau di Awan",
+    "seed": 9056
+  },
+  {
+    "id": 5,
+    "name": "Pos Pendakian",
+    "seed": 9367
+  },
+  {
+    "id": 6,
+    "name": "Ngarai Basalt",
+    "seed": 9678
+  },
+  {
+    "id": 7,
+    "name": "Kebun Terasering",
+    "seed": 9989
+  },
+  {
+    "id": 8,
+    "name": "Curug Lereng Timur",
+    "seed": 10300
+  },
+  {
+    "id": 9,
+    "name": "Hutan Kabut",
+    "seed": 10611
+  },
+  {
+    "id": 10,
+    "name": "Padang Edelweis",
+    "seed": 10922
+  },
+  {
+    "id": 11,
+    "name": "Tebing Badai",
+    "seed": 11233
+  },
+  {
+    "id": 12,
+    "name": "Puncak Bara",
+    "seed": 11544
+  },
+  {
+    "id": 13,
+    "name": "Perlintasan Gaib",
+    "seed": 11855
+  },
+  {
+    "id": 14,
+    "name": "Jalur Terlarang",
+    "seed": 12166
+  }
+]

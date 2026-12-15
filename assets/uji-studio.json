@@ -1,0 +1,91 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "jalan",
+      "studio": "road-highway",
+      "preset": 10,
+      "cam": 0,
+      "seconds": 3,
+      "label": "Permukaan jalan",
+      "settings": {
+        "hour": 16.6
+      }
+    },
+    {
+      "id": "kabin",
+      "studio": "vehicle-interior",
+      "preset": 5,
+      "cam": 0,
+      "seconds": 3,
+      "label": "Kabin MPV",
+      "settings": {
+        "gear": 2,
+        "speed": 31,
+        "wiper": 1,
+        "rain": 40
+      }
+    },
+    {
+      "id": "hotel",
+      "studio": "hotel",
+      "preset": 3,
+      "cam": 0,
+      "seconds": 3,
+      "label": "Fasad hotel",
+      "settings": {
+        "hour": 18.2
+      }
+    },
+    {
+      "id": "curug",
+      "studio": "forest",
+      "preset": 21,
+      "seconds": 4,
+      "label": "Penari",
+      "samples": [0, 0.5, 1],
+      "settings": {"hour":18.3,"wind":80,"fog":50},
+      "from": [
+        -3.48,
+        1.16,
+        4.9,
+        0,
+        0.1,
+        8
+      ],
+      "to": [
+        -3.48,
+        1.51,
+        4.9,
+        0,
+        0.06,
+        3.6
+      ],
+      "actors": [
+        {
+          "studio": "ghost",
+          "ghostId": 43,
+          "tint": "#ffdfb4",
+          "tintEnd": "#cec0da",
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "followGround": true,
+          "foot": 0.36,
+          "planeHeight": 2.45,
+          "queue": [
+            {
+              "motion": 67,
+              "seconds": 4,
+              "manifestFrom": 0,
+              "manifestTo": 100,
+              "ease": "smooth"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

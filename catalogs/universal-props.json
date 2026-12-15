@@ -1,0 +1,2552 @@
+[
+  {
+    "id": "FUR-001",
+    "name": "Meja makan",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-002",
+    "name": "Meja kopi",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-003",
+    "name": "Meja tulis",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-004",
+    "name": "Meja altar",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-005",
+    "name": "Meja piknik",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-006",
+    "name": "Meja bundar",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-007",
+    "name": "Meja konsol",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-008",
+    "name": "Meja nakas",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-009",
+    "name": "Kursi jati",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-010",
+    "name": "Kursi rotan",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-011",
+    "name": "Kursi goyang",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-012",
+    "name": "Kursi makan",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-013",
+    "name": "Kursi sekolah",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-014",
+    "name": "Bangku pendek",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-015",
+    "name": "Bangku taman",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-016",
+    "name": "Kursi bar",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-017",
+    "name": "Sofa dua dudukan",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-018",
+    "name": "Sofa tiga dudukan",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-019",
+    "name": "Kursi empuk",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-020",
+    "name": "Dipan",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-021",
+    "name": "Tempat tidur",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-022",
+    "name": "Ranjang kelambu",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-023",
+    "name": "Lemari pakaian",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-024",
+    "name": "Lemari kaca",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-025",
+    "name": "Rak buku",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-026",
+    "name": "Laci arsip",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-027",
+    "name": "Bufet",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-028",
+    "name": "Kitchen set",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-029",
+    "name": "Rak sepatu",
+    "category": "Furnitur"
+  },
+  {
+    "id": "FUR-030",
+    "name": "Etalase",
+    "category": "Furnitur"
+  },
+  {
+    "id": "LGT-001",
+    "name": "Senter patroli",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-002",
+    "name": "Senter pena",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-003",
+    "name": "Senter besar",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-004",
+    "name": "Senter taktis",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-005",
+    "name": "Senter kepala",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-006",
+    "name": "Lampu meja",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-007",
+    "name": "Lampu baca",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-008",
+    "name": "Lampu lantai",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-009",
+    "name": "Lampu minyak",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-010",
+    "name": "Lentera kereta",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-011",
+    "name": "Lampion",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-012",
+    "name": "Lilin lebah",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-013",
+    "name": "Lilin panjang",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-014",
+    "name": "Lilin ritual",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-015",
+    "name": "Lilin dalam gelas",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-016",
+    "name": "Obor kayu",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-017",
+    "name": "Pelita",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-018",
+    "name": "Lampu gantung",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-019",
+    "name": "Lampu jalan",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-020",
+    "name": "Lampu taman",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-021",
+    "name": "Lampu darurat",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-022",
+    "name": "Lampu neon",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-023",
+    "name": "Bohlam",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-024",
+    "name": "Lampu dinding",
+    "category": "Penerangan"
+  },
+  {
+    "id": "LGT-025",
+    "name": "Lampu kristal",
+    "category": "Penerangan"
+  },
+  {
+    "id": "BTL-001",
+    "name": "Botol anggur",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-002",
+    "name": "Botol obat",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-003",
+    "name": "Botol susu",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-004",
+    "name": "Botol sirup",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-005",
+    "name": "Botol parfum",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-006",
+    "name": "Botol tinta",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-007",
+    "name": "Botol soda",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-008",
+    "name": "Kendi",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-009",
+    "name": "Teko tanah",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-010",
+    "name": "Guci",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-011",
+    "name": "Termos",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-012",
+    "name": "Toples kue",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-013",
+    "name": "Toples kaca",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-014",
+    "name": "Stoples tinggi",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-015",
+    "name": "Galon",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-016",
+    "name": "Jeriken",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-017",
+    "name": "Vial",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-018",
+    "name": "Tabung sampel",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-019",
+    "name": "Vas leher panjang",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "BTL-020",
+    "name": "Tempayan",
+    "category": "Botol dan wadah"
+  },
+  {
+    "id": "KIT-001",
+    "name": "Piring makan",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-002",
+    "name": "Piring kecil",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-003",
+    "name": "Mangkuk sup",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-004",
+    "name": "Mangkuk mi",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-005",
+    "name": "Cangkir teh",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-006",
+    "name": "Gelas kopi",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-007",
+    "name": "Gelas tinggi",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-008",
+    "name": "Gelas kaki",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-009",
+    "name": "Panci sup",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-010",
+    "name": "Wajan",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-011",
+    "name": "Teko teh",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-012",
+    "name": "Nampan",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-013",
+    "name": "Ember nasi",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-014",
+    "name": "Kukusan",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-015",
+    "name": "Baskom",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-016",
+    "name": "Sendok",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-017",
+    "name": "Garpu",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-018",
+    "name": "Spatula",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-019",
+    "name": "Sumpit",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-020",
+    "name": "Sendok sayur",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-021",
+    "name": "Penggilas adonan",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-022",
+    "name": "Kompor gas",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-023",
+    "name": "Oven",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-024",
+    "name": "Penanak nasi",
+    "category": "Dapur"
+  },
+  {
+    "id": "KIT-025",
+    "name": "Kulkas",
+    "category": "Dapur"
+  },
+  {
+    "id": "FOD-001",
+    "name": "Apel",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-002",
+    "name": "Pir",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-003",
+    "name": "Jeruk",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-004",
+    "name": "Semangka",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-005",
+    "name": "Melon",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-006",
+    "name": "Manggis",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-007",
+    "name": "Tomat",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-008",
+    "name": "Kelapa",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-009",
+    "name": "Roti bulat",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-010",
+    "name": "Roti panjang",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-011",
+    "name": "Telur",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-012",
+    "name": "Kentang",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-013",
+    "name": "Anggur",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-014",
+    "name": "Pisang",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-015",
+    "name": "Nanas",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-016",
+    "name": "Labu",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-017",
+    "name": "Nasi putih",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-018",
+    "name": "Nasi tumpeng",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-019",
+    "name": "Sup hangat",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-020",
+    "name": "Mi kuah",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-021",
+    "name": "Kopi hitam",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-022",
+    "name": "Teh hangat",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-023",
+    "name": "Susu segar",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-024",
+    "name": "Jus jeruk",
+    "category": "Makanan"
+  },
+  {
+    "id": "FOD-025",
+    "name": "Kue ulang tahun",
+    "category": "Makanan"
+  },
+  {
+    "id": "HOM-001",
+    "name": "Sapu lidi",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-002",
+    "name": "Sapu ijuk",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-003",
+    "name": "Pel lantai",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-004",
+    "name": "Kemoceng",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-005",
+    "name": "Sikat baju",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-006",
+    "name": "Ember",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-007",
+    "name": "Bak air",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-008",
+    "name": "Keranjang cucian",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-009",
+    "name": "Bantal",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-010",
+    "name": "Guling",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-011",
+    "name": "Bantal sofa",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-012",
+    "name": "Kasur lipat",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-013",
+    "name": "Selimut",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-014",
+    "name": "Keset",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-015",
+    "name": "Karpet",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-016",
+    "name": "Jam dinding",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-017",
+    "name": "Jam meja",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-018",
+    "name": "Jam bandul",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-019",
+    "name": "Jam alarm",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-020",
+    "name": "Kipas meja",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-021",
+    "name": "Kipas berdiri",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-022",
+    "name": "Kipas plafon",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-023",
+    "name": "Cermin oval",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-024",
+    "name": "Cermin rias",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "HOM-025",
+    "name": "Cermin tinggi",
+    "category": "Rumah tangga"
+  },
+  {
+    "id": "ELC-001",
+    "name": "TV tabung",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-002",
+    "name": "TV layar datar",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-003",
+    "name": "Monitor",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-004",
+    "name": "Laptop",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-005",
+    "name": "Tablet",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-006",
+    "name": "Ponsel",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-007",
+    "name": "Mesin kasir digital",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-008",
+    "name": "Radio kayu",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-009",
+    "name": "Radio portabel",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-010",
+    "name": "Tape deck",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-011",
+    "name": "Speaker",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-012",
+    "name": "CPU",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-013",
+    "name": "Printer",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-014",
+    "name": "Mesin tik",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-015",
+    "name": "Proyektor",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-016",
+    "name": "Generator",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-017",
+    "name": "Kamera analog",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-018",
+    "name": "Kamera digital",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-019",
+    "name": "CCTV",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-020",
+    "name": "Handycam",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-021",
+    "name": "Webcam",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-022",
+    "name": "Telepon putar",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-023",
+    "name": "Telepon meja",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-024",
+    "name": "Interkom",
+    "category": "Elektronik"
+  },
+  {
+    "id": "ELC-025",
+    "name": "Walkie talkie",
+    "category": "Elektronik"
+  },
+  {
+    "id": "PER-001",
+    "name": "Ransel",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-002",
+    "name": "Tas selempang",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-003",
+    "name": "Tas tangan",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-004",
+    "name": "Koper besar",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-005",
+    "name": "Koper kabin",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-006",
+    "name": "Dompet",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-007",
+    "name": "Dompet koin",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-008",
+    "name": "Tas sekolah",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-009",
+    "name": "Sepatu bot",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-010",
+    "name": "Sepatu kulit",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-011",
+    "name": "Sandal",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-012",
+    "name": "Sandal jepit",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-013",
+    "name": "Topi koboi",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-014",
+    "name": "Topi petani",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-015",
+    "name": "Helm",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-016",
+    "name": "Topi sulap",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-017",
+    "name": "Kacamata",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-018",
+    "name": "Payung terbuka",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-019",
+    "name": "Payung tertutup",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-020",
+    "name": "Tongkat jalan",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-021",
+    "name": "Kunci rumah",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-022",
+    "name": "Kunci kuno",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-023",
+    "name": "Jam saku",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-024",
+    "name": "Jam tangan",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "PER-025",
+    "name": "Cermin saku",
+    "category": "Barang pribadi"
+  },
+  {
+    "id": "DOC-001",
+    "name": "Buku harian",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-002",
+    "name": "Novel",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-003",
+    "name": "Buku tebal",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-004",
+    "name": "Buku catatan",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-005",
+    "name": "Ensiklopedia",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-006",
+    "name": "Album foto",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-007",
+    "name": "Buku sekolah",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-008",
+    "name": "Buku resep",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-009",
+    "name": "Kitab tua",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-010",
+    "name": "Atlas",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-011",
+    "name": "Surat cinta",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-012",
+    "name": "Surat lama",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-013",
+    "name": "Koran",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-014",
+    "name": "Peta harta",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-015",
+    "name": "Peta kota",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-016",
+    "name": "Foto keluarga",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-017",
+    "name": "Foto hitam putih",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-018",
+    "name": "Tiket",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-019",
+    "name": "Manuskrip",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "DOC-020",
+    "name": "Poster hilang",
+    "category": "Buku dan dokumen"
+  },
+  {
+    "id": "MOT-001",
+    "name": "Motor bebek",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-002",
+    "name": "Motor matic",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-003",
+    "name": "Motor trail",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-004",
+    "name": "Motor klasik",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-005",
+    "name": "Motor touring",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-006",
+    "name": "Skuter retro",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-007",
+    "name": "Motor balap",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-008",
+    "name": "Motor kurir",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-009",
+    "name": "Motor sespan",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-010",
+    "name": "Motor polisi",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-011",
+    "name": "Sepeda ontel",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-012",
+    "name": "Sepeda gunung",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-013",
+    "name": "Sepeda balap",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-014",
+    "name": "Sepeda anak",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "MOT-015",
+    "name": "BMX",
+    "category": "Motor dan sepeda"
+  },
+  {
+    "id": "CAR-001",
+    "name": "Sedan",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-002",
+    "name": "City car",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-003",
+    "name": "Jip",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-004",
+    "name": "Pikap",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-005",
+    "name": "Ambulans",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-006",
+    "name": "Bus kota",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-007",
+    "name": "Bus wisata",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-008",
+    "name": "Truk boks",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-009",
+    "name": "Truk bak",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-010",
+    "name": "Angkot",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-011",
+    "name": "Minibus",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-012",
+    "name": "Taksi",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-013",
+    "name": "Mobil patroli",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-014",
+    "name": "Van roti",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-015",
+    "name": "Mobil sport",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-016",
+    "name": "Limusin",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-017",
+    "name": "SUV",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-018",
+    "name": "Station wagon",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-019",
+    "name": "Truk tangki",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-020",
+    "name": "Mobil pemadam",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-021",
+    "name": "Mobil jenazah",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-022",
+    "name": "Mobil klasik",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-023",
+    "name": "Bajaj",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-024",
+    "name": "Traktor",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "CAR-025",
+    "name": "Bus sekolah",
+    "category": "Kendaraan"
+  },
+  {
+    "id": "TRD-001",
+    "name": "Becak",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-002",
+    "name": "Delman",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-003",
+    "name": "Gerobak sapi",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-004",
+    "name": "Gerobak kayu",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-005",
+    "name": "Pedati",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-006",
+    "name": "Andong",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-007",
+    "name": "Gerobak dorong",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-008",
+    "name": "Kereta kuda",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-009",
+    "name": "Sampan",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-010",
+    "name": "Perahu layar",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-011",
+    "name": "Rakit bambu",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-012",
+    "name": "Kano",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-013",
+    "name": "Perahu nelayan",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-014",
+    "name": "Perahu naga",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "TRD-015",
+    "name": "Perahu dayung",
+    "category": "Transportasi tradisional"
+  },
+  {
+    "id": "OUT-001",
+    "name": "Tenda segitiga",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-002",
+    "name": "Tenda jelajah",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-003",
+    "name": "Tenda keluarga",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-004",
+    "name": "Tenda pos",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-005",
+    "name": "Carrier",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-006",
+    "name": "Daypack",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-007",
+    "name": "Tas logistik",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-008",
+    "name": "Sleeping bag",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-009",
+    "name": "Matras gulung",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-010",
+    "name": "Kompas",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-011",
+    "name": "Teropong",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-012",
+    "name": "Monokular",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-013",
+    "name": "Dayung",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-014",
+    "name": "Tongkat pendaki",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-015",
+    "name": "Pasak",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-016",
+    "name": "Pancing",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-017",
+    "name": "Botol lapangan",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-018",
+    "name": "Tabung air",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-019",
+    "name": "Gulungan tali",
+    "category": "Petualangan"
+  },
+  {
+    "id": "OUT-020",
+    "name": "Pelampung",
+    "category": "Petualangan"
+  },
+  {
+    "id": "TLS-001",
+    "name": "Palu",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-002",
+    "name": "Palu karet",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-003",
+    "name": "Tang",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-004",
+    "name": "Obeng",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-005",
+    "name": "Kunci pas",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-006",
+    "name": "Kunci inggris",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-007",
+    "name": "Sekop",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-008",
+    "name": "Cangkul",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-009",
+    "name": "Garpu kebun",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-010",
+    "name": "Kuas cat",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-011",
+    "name": "Roller cat",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-012",
+    "name": "Sikat kawat",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-013",
+    "name": "Serok",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-014",
+    "name": "Garuk taman",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-015",
+    "name": "Tangga kayu",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-016",
+    "name": "Tangga besi",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-017",
+    "name": "Tangga pendek",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-018",
+    "name": "Kotak perkakas",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-019",
+    "name": "Peti paku",
+    "category": "Bengkel"
+  },
+  {
+    "id": "TLS-020",
+    "name": "Ban cadangan",
+    "category": "Bengkel"
+  },
+  {
+    "id": "IDN-001",
+    "name": "Gong",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-002",
+    "name": "Kenong",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-003",
+    "name": "Bonang",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-004",
+    "name": "Saron",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-005",
+    "name": "Gambang",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-006",
+    "name": "Kendang",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-007",
+    "name": "Rebana",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-008",
+    "name": "Angklung",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-009",
+    "name": "Kentongan",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-010",
+    "name": "Wayang kulit",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-011",
+    "name": "Topeng tari",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-012",
+    "name": "Wayang golek",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-013",
+    "name": "Topeng kayu",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-014",
+    "name": "Caping",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-015",
+    "name": "Blangkon",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-016",
+    "name": "Peci",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-017",
+    "name": "Tampah",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-018",
+    "name": "Bakul",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-019",
+    "name": "Cobek",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-020",
+    "name": "Lesung",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-021",
+    "name": "Alu",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-022",
+    "name": "Kipas bambu",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-023",
+    "name": "Kain batik",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-024",
+    "name": "Sarung tenun",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-025",
+    "name": "Kendi gerabah",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-026",
+    "name": "Rantang",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-027",
+    "name": "Besek",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-028",
+    "name": "Centong kayu",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-029",
+    "name": "Gentong air",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "IDN-030",
+    "name": "Lampu teplok",
+    "category": "Tradisi Indonesia"
+  },
+  {
+    "id": "HOR-001",
+    "name": "Boneka porselen",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-002",
+    "name": "Boneka jahit",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-003",
+    "name": "Manekin",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-004",
+    "name": "Boneka kayu",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-005",
+    "name": "Boneka satu mata",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-006",
+    "name": "Cermin retak",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-007",
+    "name": "Foto pudar",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-008",
+    "name": "Potret terkutuk",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-009",
+    "name": "Cermin hitam",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-010",
+    "name": "Peti mati",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-011",
+    "name": "Peti berantai",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-012",
+    "name": "Kotak musik",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-013",
+    "name": "Topeng patah",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-014",
+    "name": "Topeng pucat",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-015",
+    "name": "Tengkorak dekoratif",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-016",
+    "name": "Buku kutukan",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-017",
+    "name": "Catatan hilang",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-018",
+    "name": "Lilin hitam",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-019",
+    "name": "Lentera arwah",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-020",
+    "name": "Kursi kosong",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-021",
+    "name": "Kursi tua",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-022",
+    "name": "TV gangguan",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-023",
+    "name": "Telepon misterius",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-024",
+    "name": "Jam terhenti",
+    "category": "Horor"
+  },
+  {
+    "id": "HOR-025",
+    "name": "Rantai tua",
+    "category": "Horor"
+  },
+  {
+    "id": "RIT-001",
+    "name": "Sesajen bunga",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-002",
+    "name": "Mangkuk dupa",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-003",
+    "name": "Piring saji",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-004",
+    "name": "Nampan ritual",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-005",
+    "name": "Bokor kuningan",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-006",
+    "name": "Pedupaan",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-007",
+    "name": "Kendi ritual",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-008",
+    "name": "Botol jimat",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-009",
+    "name": "Guci abu",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-010",
+    "name": "Air bunga",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-011",
+    "name": "Lilin merah",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-012",
+    "name": "Lilin persembahan",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-013",
+    "name": "Lilin tengkorak",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-014",
+    "name": "Pelita kuno",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-015",
+    "name": "Jimat mata",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-016",
+    "name": "Jimat batu",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-017",
+    "name": "Kristal malam",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-018",
+    "name": "Batu bulan",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-019",
+    "name": "Permata kutuk",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-020",
+    "name": "Patung penjaga",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-021",
+    "name": "Patung leluhur",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-022",
+    "name": "Topeng ritual",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-023",
+    "name": "Rajah fiktif",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-024",
+    "name": "Gulungan doa fiktif",
+    "category": "Mistis"
+  },
+  {
+    "id": "RIT-025",
+    "name": "Meja sesaji",
+    "category": "Mistis"
+  },
+  {
+    "id": "FAY-001",
+    "name": "Kristal ajaib",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-002",
+    "name": "Kristal es",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-003",
+    "name": "Batu peri",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-004",
+    "name": "Permata api",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-005",
+    "name": "Kristal melayang",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-006",
+    "name": "Bola ramal",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-007",
+    "name": "Telur naga",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-008",
+    "name": "Tongkat sihir",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-009",
+    "name": "Tongkat peri",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-010",
+    "name": "Tongkat penyihir",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-011",
+    "name": "Mahkota putri",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-012",
+    "name": "Mahkota raja",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-013",
+    "name": "Topi penyihir",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-014",
+    "name": "Sepatu kaca",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-015",
+    "name": "Ramuan merah",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-016",
+    "name": "Ramuan biru",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-017",
+    "name": "Ramuan hijau",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-018",
+    "name": "Botol peri",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-019",
+    "name": "Kitab mantra",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-020",
+    "name": "Buku dongeng",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-021",
+    "name": "Peti peri",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-022",
+    "name": "Kotak harapan",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-023",
+    "name": "Lentera peri",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-024",
+    "name": "Lampu jin",
+    "category": "Dongeng"
+  },
+  {
+    "id": "FAY-025",
+    "name": "Portal mini",
+    "category": "Dongeng"
+  },
+  {
+    "id": "TRS-001",
+    "name": "Peti emas",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-002",
+    "name": "Peti bajak laut",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-003",
+    "name": "Peti batu",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-004",
+    "name": "Kotak permata",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-005",
+    "name": "Berlian",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-006",
+    "name": "Rubi",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-007",
+    "name": "Zamrud",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-008",
+    "name": "Safir",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-009",
+    "name": "Opal",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-010",
+    "name": "Koin emas",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-011",
+    "name": "Koin perak",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-012",
+    "name": "Tumpukan emas",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-013",
+    "name": "Gulungan kuno",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-014",
+    "name": "Amfora",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TRS-015",
+    "name": "Cincin raja",
+    "category": "Harta dan pusaka"
+  },
+  {
+    "id": "TOY-001",
+    "name": "Beruang kain",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-002",
+    "name": "Boneka kelinci",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-003",
+    "name": "Boneka badut",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-004",
+    "name": "Robot mainan",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-005",
+    "name": "Bola karet",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-006",
+    "name": "Bola sepak",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-007",
+    "name": "Kelereng",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-008",
+    "name": "Mobil mainan",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-009",
+    "name": "Bus mini",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-010",
+    "name": "Layangan",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-011",
+    "name": "Kereta mainan",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-012",
+    "name": "Kuda goyang",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-013",
+    "name": "Hula hoop",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-014",
+    "name": "Yoyo",
+    "category": "Mainan"
+  },
+  {
+    "id": "TOY-015",
+    "name": "Buku gambar",
+    "category": "Mainan"
+  },
+  {
+    "id": "MED-001",
+    "name": "Kursi roda",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-002",
+    "name": "Tandu",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-003",
+    "name": "Ranjang pasien",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-004",
+    "name": "Kotak P3K",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-005",
+    "name": "Kotak obat",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-006",
+    "name": "Tabung oksigen",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-007",
+    "name": "Botol infus",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-008",
+    "name": "Botol antiseptik",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-009",
+    "name": "Botol vitamin",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-010",
+    "name": "Monitor pasien",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-011",
+    "name": "Termometer",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-012",
+    "name": "Tongkat bantu",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-013",
+    "name": "Kruk",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-014",
+    "name": "Perban",
+    "category": "Medis"
+  },
+  {
+    "id": "MED-015",
+    "name": "Bantal pasien",
+    "category": "Medis"
+  },
+  {
+    "id": "STR-001",
+    "name": "Gerobak bakso",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-002",
+    "name": "Gerobak es",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-003",
+    "name": "Gerobak buah",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-004",
+    "name": "Mesin kasir",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-005",
+    "name": "Mesin minuman",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-006",
+    "name": "ATM",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-007",
+    "name": "Rambu berhenti",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-008",
+    "name": "Rambu arah",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-009",
+    "name": "Papan toko",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-010",
+    "name": "Papan peringatan",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-011",
+    "name": "Tiang halte",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-012",
+    "name": "Keranjang belanja",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-013",
+    "name": "Bangku halte",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-014",
+    "name": "Pembatas ban",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "STR-015",
+    "name": "Lampu lalu lintas",
+    "category": "Jalan dan toko"
+  },
+  {
+    "id": "NAT-001",
+    "name": "Monstera",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-002",
+    "name": "Pakis",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-003",
+    "name": "Kaktus",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-004",
+    "name": "Palem mini",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-005",
+    "name": "Bunga mawar",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-006",
+    "name": "Bunga putih",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-007",
+    "name": "Bunga kering",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-008",
+    "name": "Semak",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-009",
+    "name": "Pohon bonsai",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-010",
+    "name": "Tanaman merambat",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-011",
+    "name": "Batu sungai",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-012",
+    "name": "Batu lumut",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-013",
+    "name": "Batu karang",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-014",
+    "name": "Kayu lapuk",
+    "category": "Alam"
+  },
+  {
+    "id": "NAT-015",
+    "name": "Ranting",
+    "category": "Alam"
+  },
+  {
+    "id": "DEB-001",
+    "name": "Pecahan kaca",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-002",
+    "name": "Puing bata",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-003",
+    "name": "Pecahan genteng",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-004",
+    "name": "Serpihan kayu",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-005",
+    "name": "Jejak kaki",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-006",
+    "name": "Kerikil",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-007",
+    "name": "Noda lumpur",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-008",
+    "name": "Foto robek",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-009",
+    "name": "Surat terbakar",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "DEB-010",
+    "name": "Kain sobek",
+    "category": "Jejak dan puing"
+  },
+  {
+    "id": "VFX-001",
+    "name": "Api biru",
+    "category": "Anomali"
+  },
+  {
+    "id": "VFX-002",
+    "name": "Inti portal",
+    "category": "Anomali"
+  },
+  {
+    "id": "VFX-003",
+    "name": "Batu bintang",
+    "category": "Anomali"
+  },
+  {
+    "id": "VFX-004",
+    "name": "Lentera kabut",
+    "category": "Anomali"
+  },
+  {
+    "id": "VFX-005",
+    "name": "Api penuntun",
+    "category": "Anomali"
+  }
+]

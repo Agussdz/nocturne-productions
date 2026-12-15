@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "SD Negeri • Halaman Ketapang",
+    "seed": 17031
+  },
+  {
+    "id": 1,
+    "name": "PAUD • Taman Pelangi",
+    "seed": 17344
+  },
+  {
+    "id": 2,
+    "name": "TK • Pondok Bambu",
+    "seed": 17657
+  },
+  {
+    "id": 3,
+    "name": "SD • Pesisir Kelapa",
+    "seed": 17970
+  },
+  {
+    "id": 4,
+    "name": "SD Inpres • Lereng Pinus",
+    "seed": 18283
+  },
+  {
+    "id": 5,
+    "name": "SD • Kota Tua",
+    "seed": 18596
+  },
+  {
+    "id": 6,
+    "name": "SD • Tepian Rimba",
+    "seed": 18909
+  },
+  {
+    "id": 7,
+    "name": "SMP • Pendopo Wiyata",
+    "seed": 19222
+  },
+  {
+    "id": 8,
+    "name": "SMP • Koridor Hujan",
+    "seed": 19535
+  },
+  {
+    "id": 9,
+    "name": "SMP • Bukit Lontar",
+    "seed": 19848
+  },
+  {
+    "id": 10,
+    "name": "SMP • Bel Terakhir",
+    "seed": 20161
+  },
+  {
+    "id": 11,
+    "name": "SMA • Perpustakaan Pusat",
+    "seed": 20474
+  },
+  {
+    "id": 12,
+    "name": "SMA • Lapangan Basket",
+    "seed": 20787
+  },
+  {
+    "id": 13,
+    "name": "SMA • Kompleks Kolonial",
+    "seed": 21100
+  },
+  {
+    "id": 14,
+    "name": "SMA • Asrama Cemara",
+    "seed": 21413
+  },
+  {
+    "id": 15,
+    "name": "SMK • Bengkel Mesin",
+    "seed": 21726
+  },
+  {
+    "id": 16,
+    "name": "SMK • Studio Seni",
+    "seed": 22039
+  },
+  {
+    "id": 17,
+    "name": "SMK • Teknologi Terapan",
+    "seed": 22352
+  },
+  {
+    "id": 18,
+    "name": "MI • Serambi Hijau",
+    "seed": 22665
+  },
+  {
+    "id": 19,
+    "name": "Madrasah • Menara Ilmu",
+    "seed": 22978
+  },
+  {
+    "id": 20,
+    "name": "Pesantren • Pondok Jati",
+    "seed": 23291
+  },
+  {
+    "id": 21,
+    "name": "Kampus • Rektorat Merdeka",
+    "seed": 23604
+  },
+  {
+    "id": 22,
+    "name": "Kampus • Politeknik",
+    "seed": 23917
+  },
+  {
+    "id": 23,
+    "name": "Kampus • Auditorium Budaya",
+    "seed": 24230
+  },
+  {
+    "id": 24,
+    "name": "Kampus • Observatorium Gunung",
+    "seed": 24543
+  }
+]

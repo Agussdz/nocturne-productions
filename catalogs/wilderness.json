@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "name": "Sabana Lontar Sumba",
+    "seed": 80317
+  },
+  {
+    "id": 1,
+    "name": "Lorong Karst Maros",
+    "seed": 81804
+  },
+  {
+    "id": 2,
+    "name": "Padang Bunga Lereng Argapura",
+    "seed": 83291
+  },
+  {
+    "id": 3,
+    "name": "Ngarai Tanah Merah",
+    "seed": 84778
+  },
+  {
+    "id": 4,
+    "name": "Belantara Akar Banir",
+    "seed": 86265
+  },
+  {
+    "id": 5,
+    "name": "Lautan Pasir Vulkanik",
+    "seed": 87752
+  },
+  {
+    "id": 6,
+    "name": "Lembah Purba Berkabut",
+    "seed": 89239
+  },
+  {
+    "id": 7,
+    "name": "Punggung Bukit Ilalang",
+    "seed": 90726
+  },
+  {
+    "id": 8,
+    "name": "Batu-Batu Granit Belitung",
+    "seed": 92213
+  },
+  {
+    "id": 9,
+    "name": "Padang Lava Membeku",
+    "seed": 93700
+  },
+  {
+    "id": 10,
+    "name": "Rimbun Bambu Liar",
+    "seed": 95187
+  },
+  {
+    "id": 11,
+    "name": "Kemah di Celah Pinus",
+    "seed": 96674
+  },
+  {
+    "id": 12,
+    "name": "Tanah Hangus Seusai Kebakaran",
+    "seed": 98161
+  },
+  {
+    "id": 13,
+    "name": "Tapak Hilang di Rimba",
+    "seed": 99648
+  },
+  {
+    "id": 14,
+    "name": "Telaga Kunang-Kunang",
+    "seed": 101135
+  }
+]

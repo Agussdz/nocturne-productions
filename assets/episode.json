@@ -1,0 +1,72 @@
+{
+  "title": "Contoh • Suara di serambi",
+  "stage": 1,
+  "timing": "perkiraan tanpa VO",
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "cast": [
+    {
+      "id": "S1",
+      "role": "Satpam",
+      "studio": "human",
+      "outfit": 72,
+      "heightMeters": 1.68,
+      "identity": "Topi biru, ramping, alis naik saat waspada"
+    }
+  ],
+  "locations": [
+    {
+      "id": "L1",
+      "studio": "forest",
+      "preset": 21,
+      "seed": 92562,
+      "anchors": [
+        "tangga gubuk",
+        "jalur tepi air",
+        "lampu serambi"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "seconds": 3.5,
+      "location": "L1",
+      "line": "Ia mendengar bunyi dari serambi.",
+      "beat": "Wajah menegang lalu pandangan menuju tangga",
+      "castIds": [
+        "S1"
+      ],
+      "camera": "Tampak samping, pandangan ke kanan",
+      "events": [
+        {
+          "at": 1.1,
+          "sound": "derit papan"
+        },
+        {
+          "at": 1.25,
+          "action": "mata melirik, bahu terangkat"
+        }
+      ],
+      "carry": "Air tetap mengalir. Lampu menyala."
+    },
+    {
+      "id": "S02",
+      "seconds": 3,
+      "location": "L1",
+      "line": "Tangga itu kosong.",
+      "beat": "Tunjukkan apa yang dilihatnya",
+      "camera": "Sudut pandang satpam ke tangga",
+      "events": [
+        {
+          "at": 1.8,
+          "action": "Tahan tangga kosong, sisa derit hilang"
+        }
+      ],
+      "carry": "Arah pandangan dan cahaya tidak berubah"
+    }
+  ]
+}

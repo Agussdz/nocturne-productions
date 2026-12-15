@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "name": "Pasar Pagi Kemuning",
+    "seed": 13073
+  },
+  {
+    "id": 1,
+    "name": "Los Rempah Tiga Dara",
+    "seed": 13686
+  },
+  {
+    "id": 2,
+    "name": "Pelelangan Ikan Karang",
+    "seed": 14299
+  },
+  {
+    "id": 3,
+    "name": "Pasar Terapung Riam",
+    "seed": 14912
+  },
+  {
+    "id": 4,
+    "name": "Pelataran Gerabah",
+    "seed": 15525
+  },
+  {
+    "id": 5,
+    "name": "Kios Bunga Puspa",
+    "seed": 16138
+  },
+  {
+    "id": 6,
+    "name": "Lorong Kain Soga",
+    "seed": 16751
+  },
+  {
+    "id": 7,
+    "name": "Bursa Buku Lawas",
+    "seed": 17364
+  },
+  {
+    "id": 8,
+    "name": "Angkringan Ujung Kota",
+    "seed": 17977
+  },
+  {
+    "id": 9,
+    "name": "Rumah Obat Naga Mas",
+    "seed": 18590
+  },
+  {
+    "id": 10,
+    "name": "Roti Pagi Melati",
+    "seed": 19203
+  },
+  {
+    "id": 11,
+    "name": "Bursa Buah Seberang",
+    "seed": 19816
+  },
+  {
+    "id": 12,
+    "name": "Swalayan Merpati",
+    "seed": 20429
+  },
+  {
+    "id": 13,
+    "name": "Bioskop Surya",
+    "seed": 21042
+  },
+  {
+    "id": 14,
+    "name": "Musik Piring Hitam",
+    "seed": 21655
+  },
+  {
+    "id": 15,
+    "name": "Kedai Kopi Lereng",
+    "seed": 22268
+  },
+  {
+    "id": 16,
+    "name": "Toko Besi Makmur",
+    "seed": 22881
+  },
+  {
+    "id": 17,
+    "name": "Pekan Jajan Malam",
+    "seed": 23494
+  },
+  {
+    "id": 18,
+    "name": "Sentra Anyaman Rawa",
+    "seed": 24107
+  },
+  {
+    "id": 19,
+    "name": "Pasar Tutup Kliwon",
+    "seed": 24720
+  }
+]

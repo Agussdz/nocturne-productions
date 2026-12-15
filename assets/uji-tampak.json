@@ -1,0 +1,164 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "satpam-front",
+      "label": "Satpam depan",
+      "seconds": 2,
+      "studio": "forest",
+      "preset": 21,
+      "from": [
+        -3.48,
+        1.15,
+        4.9,
+        0,
+        0.07,
+        4.7
+      ],
+      "samples": [
+        0.25,
+        0.8
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "sceneStart": "front",
+          "outfit": 72,
+          "character": {
+            "id": "SATPAM",
+            "face": 7,
+            "age": 4,
+            "hair": 2,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0
+          },
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "planeHeight": 2.45,
+          "foot": 0.36,
+          "followGround": true,
+          "queue": [
+            {
+              "motion": "alert",
+              "seconds": 2,
+              "layers": {
+                "mood": "fear",
+                "voice": "off"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satpam-side",
+      "label": "Satpam samping",
+      "seconds": 2,
+      "studio": "forest",
+      "preset": 21,
+      "from": [
+        -3.48,
+        1.15,
+        4.9,
+        0,
+        0.07,
+        4.7
+      ],
+      "samples": [
+        0.25,
+        0.8
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "sceneStart": "side",
+          "outfit": 72,
+          "character": {
+            "id": "SATPAM",
+            "face": 7,
+            "age": 4,
+            "hair": 2,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0
+          },
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "planeHeight": 2.45,
+          "foot": 0.36,
+          "followGround": true,
+          "queue": [
+            {
+              "motion": "alert",
+              "seconds": 2,
+              "layers": {
+                "mood": "fear",
+                "voice": "off"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satpam-back",
+      "label": "Satpam belakang",
+      "seconds": 2,
+      "studio": "forest",
+      "preset": 21,
+      "from": [
+        -3.48,
+        1.15,
+        4.9,
+        0,
+        0.07,
+        4.7
+      ],
+      "samples": [
+        0.25,
+        0.8
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "sceneStart": "back",
+          "outfit": 72,
+          "character": {
+            "id": "SATPAM",
+            "face": 7,
+            "age": 4,
+            "hair": 2,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0
+          },
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "planeHeight": 2.45,
+          "foot": 0.36,
+          "followGround": true,
+          "queue": [
+            {
+              "motion": "alert",
+              "seconds": 2,
+              "layers": {
+                "mood": "fear",
+                "voice": "off"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

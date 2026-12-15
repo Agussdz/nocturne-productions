@@ -1,0 +1,723 @@
+{
+  "title": "Lorong Kamar 304 — Uji Sinematik P4",
+  "fps": 30,
+  "audio": {
+    "vo": "uji-vo-p4.wav",
+    "subtitles": "uji-vo-p4.srt",
+    "voVolume": 1,
+    "ambientVolume": 0.2,
+    "mux": true
+  },
+  "worlds": {
+    "bukit_wisma": {
+      "length": 96,
+      "curve": 2.8,
+      "climb": 5.8,
+      "width": 5.8,
+      "seed": 313,
+      "trees": 1.2,
+      "hotel": {
+        "name": "WISMA KEMUNING",
+        "bays": 7,
+        "floors": 2,
+        "tower": true
+      },
+      "settings": {
+        "hour": 21.8,
+        "fog": 62,
+        "mist": 54,
+        "wind": 72,
+        "weather": "Kabut"
+      }
+    }
+  },
+  "direction": {
+    "story": {
+      "title": "Kamar 304",
+      "beats": [
+        {
+          "id": "B1",
+          "text": "Kabut malam turun di jalan Wisma Kemuning.",
+          "shotType": "establishing",
+          "locationName": "jalan hotel"
+        },
+        {
+          "id": "B2",
+          "text": "Dina melangkah pelan di lorong lantai tiga.",
+          "shotType": "overTheShoulder",
+          "locationName": "lorong hotel"
+        },
+        {
+          "id": "B3",
+          "text": "Tiba-tiba, lampu lorong berkedip keras.",
+          "shotType": "closeUp",
+          "locationName": "lorong hotel"
+        },
+        {
+          "id": "B4",
+          "text": "Bayangan panjang melintas di ujung koridor gelap.",
+          "shotType": "rackFocus",
+          "locationName": "lorong hotel"
+        },
+        {
+          "id": "B5",
+          "text": "Tanpa disentuh, pintu kamar tiga nol empat terbuka perlahan.",
+          "shotType": "lowAngle",
+          "locationName": "lorong hotel"
+        },
+        {
+          "id": "B6",
+          "text": "Di balik pintu, sosok Rina menatap tepat ke arahnya.",
+          "shotType": "reveal",
+          "locationName": "lorong hotel"
+        }
+      ]
+    },
+    "scenes": {
+      "B1": {
+        "world": "bukit_wisma",
+        "label": "1. Establishing kabut Wisma",
+        "samples": [
+          0.55
+        ],
+        "travel": {
+          "start": -4,
+          "end": -12,
+          "lane": 0,
+          "eye": 2.4,
+          "look": 24,
+          "aim": 3.4
+        },
+        "horror": {
+          "fogSurge": {
+            "start": 0,
+            "duration": 2.5,
+            "targetMult": 1.65
+          },
+          "vignette": 0.24
+        }
+      },
+      "B2": {
+        "studio": "interior-anthology",
+        "preset": 31,
+        "label": "2. OTS langkah di lorong",
+        "samples": [
+          0.55
+        ],
+        "settings": {
+          "mode": 0,
+          "time": 5,
+          "light": 88,
+          "seed": 31,
+          "fov": 58
+        },
+        "lookdev": {
+          "hemiScale": 0.48,
+          "studioLampScale": 0.46,
+          "sunScale": 0.9,
+          "keyLightPos": [
+            -1.45,
+            2.9,
+            2.2
+          ],
+          "keyTarget": [
+            0,
+            0,
+            -1.6
+          ],
+          "keyLightIntensity": 1.65
+        },
+        "from": [
+          0.15,
+          1.32,
+          0.85,
+          0.06,
+          0.06,
+          2.85
+        ],
+        "to": [
+          0.05,
+          1.32,
+          -0.35,
+          0.02,
+          0.05,
+          2.45
+        ],
+        "interactiveProps": [
+          {
+            "key": "pintu_304",
+            "type": "door",
+            "roomNumber": "304",
+            "wallFrame": true,
+            "wallSideWidth": 1.85,
+            "wallHeight": 4.5,
+            "wallColor": 5654074,
+            "wainscotColor": 3482143,
+            "x": 0,
+            "y": 0,
+            "z": -2.45,
+            "yaw": 0,
+            "open": 0
+          }
+        ],
+        "actors": [
+          {
+            "studio": "human",
+            "castId": "DINA",
+            "character": {
+              "age": 2,
+              "hair": 8,
+              "face": 2,
+              "eyes": 1,
+              "body": 0,
+              "sex": 1,
+              "spark": 0
+            },
+            "outfit": 40,
+            "at": [
+              -0.56,
+              0,
+              0.95
+            ],
+            "end": [
+              -0.56,
+              0,
+              -0.35
+            ],
+            "heightMeters": 1.66,
+            "sceneStart": "back",
+            "fill": 0.22,
+            "queue": [
+              {
+                "motion": "walk",
+                "seconds": 4
+              }
+            ],
+            "acting": {
+              "seed": 11,
+              "emotion": "uneasy",
+              "cues": [
+                {
+                  "at": 0,
+                  "emotion": "uneasy"
+                },
+                {
+                  "at": 1.4,
+                  "emotion": "dread"
+                }
+              ]
+            },
+            "freeHands": true
+          }
+        ],
+        "horror": {
+          "vignette": 0.28
+        }
+      },
+      "B3": {
+        "studio": "interior-anthology",
+        "preset": 31,
+        "label": "3. Close-up reaksi & kedip lampu",
+        "samples": [
+          0.3
+        ],
+        "settings": {
+          "mode": 0,
+          "time": 5,
+          "light": 88,
+          "seed": 31,
+          "fov": 46
+        },
+        "lookdev": {
+          "hemiScale": 0.44,
+          "studioLampScale": 0.42,
+          "sunScale": 0.85,
+          "keyLightPos": [
+            -1.35,
+            2.65,
+            1.35
+          ],
+          "keyTarget": [
+            -0.08,
+            1.2,
+            -0.35
+          ],
+          "keyLightIntensity": 1.55
+        },
+        "from": [
+          -0.56,
+          1.38,
+          -0.35,
+          3.12,
+          0.04,
+          1.7
+        ],
+        "to": [
+          -0.56,
+          1.38,
+          -0.35,
+          3.1,
+          0.04,
+          1.46
+        ],
+        "interactiveProps": [
+          {
+            "key": "pintu_304",
+            "type": "door",
+            "roomNumber": "304",
+            "wallFrame": true,
+            "wallSideWidth": 1.85,
+            "wallHeight": 4.5,
+            "wallColor": 5654074,
+            "wainscotColor": 3482143,
+            "x": 0,
+            "y": 0,
+            "z": -2.45,
+            "yaw": 0,
+            "open": 0
+          }
+        ],
+        "actors": [
+          {
+            "studio": "human",
+            "castId": "DINA",
+            "character": {
+              "age": 2,
+              "hair": 8,
+              "face": 2,
+              "eyes": 1,
+              "body": 0,
+              "sex": 1,
+              "spark": 0
+            },
+            "outfit": 40,
+            "at": [
+              -0.56,
+              0,
+              -0.35
+            ],
+            "heightMeters": 1.66,
+            "sceneStart": "front",
+            "fill": 0.36,
+            "queue": [
+              {
+                "motion": "idle",
+                "seconds": 4
+              }
+            ],
+            "acting": {
+              "seed": 33,
+              "emotion": "uneasy",
+              "cues": [
+                {
+                  "at": 0,
+                  "emotion": "uneasy",
+                  "gazeX": -0.35,
+                  "gazeY": 0.05
+                },
+                {
+                  "at": 0.68,
+                  "emotion": "dread",
+                  "gazeX": 0.55,
+                  "gazeY": 0.22,
+                  "blink": true,
+                  "clench": 0.48,
+                  "round": 0.05
+                },
+                {
+                  "at": 2.25,
+                  "emotion": "shock",
+                  "gazeX": 0.65,
+                  "gazeY": 0,
+                  "recoil": 0.85
+                }
+              ]
+            },
+            "freeHands": true
+          }
+        ],
+        "horror": {
+          "lampFlicker": {
+            "start": 0.65,
+            "end": 3.1,
+            "depth": 0.82,
+            "blackoutAt": 1.45,
+            "blackoutDuration": 0.22,
+            "coldTint": "#8cb6e8"
+          },
+          "vignette": 0.34
+        }
+      },
+      "B4": {
+        "studio": "interior-anthology",
+        "preset": 31,
+        "label": "4. Rack focus bayangan lorong",
+        "samples": [
+          0.58
+        ],
+        "settings": {
+          "mode": 0,
+          "time": 5,
+          "light": 82,
+          "seed": 31,
+          "fov": 52
+        },
+        "lookdev": {
+          "hemiScale": 0.46,
+          "studioLampScale": 0.42,
+          "sunScale": 0.85,
+          "keyLightPos": [
+            -1.45,
+            2.75,
+            1.5
+          ],
+          "keyTarget": [
+            0,
+            0.4,
+            -2.5
+          ],
+          "keyLightIntensity": 1.6
+        },
+        "from": [
+          0.18,
+          1.24,
+          -0.75,
+          -0.1,
+          0.05,
+          2.65
+        ],
+        "to": [
+          0.04,
+          1.24,
+          -1.25,
+          -0.02,
+          0.04,
+          2.4
+        ],
+        "actors": [
+          {
+            "studio": "human",
+            "castId": "DINA",
+            "character": {
+              "age": 2,
+              "hair": 8,
+              "face": 2,
+              "eyes": 1,
+              "body": 0,
+              "sex": 1,
+              "spark": 0
+            },
+            "outfit": 40,
+            "at": [
+              -0.56,
+              0,
+              -0.35
+            ],
+            "heightMeters": 1.66,
+            "sceneStart": "back",
+            "fill": 0.22,
+            "queue": [
+              {
+                "motion": "idle",
+                "seconds": 4
+              }
+            ],
+            "acting": {
+              "seed": 44,
+              "emotion": "uneasy",
+              "cues": [
+                {
+                  "at": 0,
+                  "emotion": "uneasy",
+                  "gazeX": -0.45,
+                  "headTilt": -0.04
+                },
+                {
+                  "at": 1.15,
+                  "emotion": "dread",
+                  "gazeX": -0.82,
+                  "headTilt": -0.08,
+                  "clench": 0.42,
+                  "round": 0.08
+                }
+              ]
+            },
+            "freeHands": true
+          }
+        ],
+        "horror": {
+          "distantFigure": {
+            "start": 0.25,
+            "duration": 2.4,
+            "from": [
+              -0.3,
+              0.94,
+              -2.14
+            ],
+            "to": [
+              0.98,
+              0.94,
+              -2.14
+            ],
+            "opacity": 0.92,
+            "stayVisible": true,
+            "castShadow": false
+          },
+          "shadowReveal": {
+            "start": 0.2,
+            "duration": 2.4,
+            "from": [
+              -1.1,
+              0,
+              -1.6
+            ],
+            "to": [
+              0.45,
+              0,
+              -1.6
+            ],
+            "shadowOnly": true
+          },
+          "rackFocus": {
+            "shiftAt": 0.85,
+            "duration": 0.8,
+            "direction": "frontToBack",
+            "strength": 0.65,
+            "vignette": 0.36,
+            "nearMeters": 2.1,
+            "farMeters": 4.3
+          }
+        },
+        "interactiveProps": [
+          {
+            "key": "pintu_304",
+            "type": "door",
+            "roomNumber": "304",
+            "wallFrame": true,
+            "wallSideWidth": 1.85,
+            "wallHeight": 4.5,
+            "wallColor": 5654074,
+            "wainscotColor": 3482143,
+            "x": 0,
+            "y": 0,
+            "z": -2.45,
+            "yaw": 0,
+            "open": 0
+          }
+        ]
+      },
+      "B5": {
+        "studio": "interior-anthology",
+        "preset": 31,
+        "label": "5. Low angle pintu 304 buka sendiri",
+        "samples": [
+          0.78
+        ],
+        "settings": {
+          "mode": 0,
+          "time": 5,
+          "light": 82,
+          "seed": 31,
+          "fov": 54
+        },
+        "lookdev": {
+          "hemiScale": 0.46,
+          "studioLampScale": 0.44,
+          "sunScale": 0.85,
+          "keyLightPos": [
+            -1.45,
+            2.75,
+            0.6
+          ],
+          "keyTarget": [
+            0,
+            0.8,
+            -2.5
+          ],
+          "keyLightIntensity": 1.65
+        },
+        "from": [
+          0,
+          1.05,
+          -2.15,
+          0.08,
+          -0.08,
+          3.25
+        ],
+        "to": [
+          0,
+          1.12,
+          -2.25,
+          0.02,
+          -0.05,
+          2.42
+        ],
+        "interactiveProps": [
+          {
+            "key": "pintu_304",
+            "type": "door",
+            "roomNumber": "304",
+            "wallFrame": true,
+            "wallSideWidth": 1.85,
+            "wallHeight": 4.5,
+            "wallColor": 5654074,
+            "wainscotColor": 3482143,
+            "x": 0,
+            "y": 0,
+            "z": -2.45,
+            "yaw": 0,
+            "swingSign": 1,
+            "maxAngle": 1.05,
+            "open": 0
+          }
+        ],
+        "horror": {
+          "creakDoor": {
+            "prop": "pintu_304",
+            "start": 0.95,
+            "duration": 3.1,
+            "from": 0,
+            "to": 0.72
+          },
+          "lampFlicker": {
+            "start": 0.5,
+            "end": 4.4,
+            "depth": 0.45
+          },
+          "vignette": 0.35
+        },
+        "continuity": {
+          "set": {
+            "door": "open"
+          }
+        }
+      },
+      "B6": {
+        "studio": "interior-anthology",
+        "preset": 31,
+        "label": "6. Reveal arwah Rina di ambang 304",
+        "samples": [
+          0.65
+        ],
+        "settings": {
+          "mode": 0,
+          "time": 5,
+          "light": 80,
+          "seed": 31,
+          "fov": 50
+        },
+        "lookdev": {
+          "hemiScale": 0.4,
+          "studioLampScale": 0.38,
+          "sunScale": 0.8,
+          "keyLightPos": [
+            -1.35,
+            2.65,
+            0.8
+          ],
+          "keyTarget": [
+            0,
+            0.8,
+            -2.2
+          ],
+          "keyLightIntensity": 1.55
+        },
+        "lights": [
+          {
+            "position": [
+              0.05,
+              1.65,
+              -2.85
+            ],
+            "color": "#7fd4ff",
+            "intensity": 2.4,
+            "range": 4.2
+          }
+        ],
+        "from": [
+          0,
+          1.19,
+          -2.4,
+          0.09,
+          0.04,
+          2.35
+        ],
+        "to": [
+          0,
+          1.23,
+          -2.4,
+          0.04,
+          0.03,
+          1.78
+        ],
+        "interactiveProps": [
+          {
+            "key": "pintu_304",
+            "type": "door",
+            "roomNumber": "304",
+            "wallFrame": true,
+            "wallSideWidth": 1.85,
+            "wallHeight": 4.5,
+            "wallColor": 5654074,
+            "wainscotColor": 3482143,
+            "x": 0,
+            "y": 0,
+            "z": -2.45,
+            "yaw": 0,
+            "swingSign": 1,
+            "maxAngle": 1.05,
+            "open": 0.78
+          }
+        ],
+        "actors": [
+          {
+            "studio": "ghost",
+            "castId": "RINA_ARWAH",
+            "ghostId": 10,
+            "at": [
+              0.06,
+              0,
+              -2.62
+            ],
+            "heightMeters": 1.68,
+            "sceneStart": "front",
+            "fill": 0.34,
+            "queue": [
+              {
+                "motion": "idle",
+                "seconds": 5
+              }
+            ],
+            "acting": {
+              "seed": 66,
+              "emotion": "stillHorror",
+              "intentionalStillness": true,
+              "cues": [
+                {
+                  "at": 0,
+                  "emotion": "stillHorror",
+                  "gazeX": 0,
+                  "gazeY": 0
+                }
+              ]
+            }
+          }
+        ],
+        "horror": {
+          "lampFlicker": {
+            "start": 0,
+            "end": 3.8,
+            "depth": 0.55,
+            "coldTint": "#8eb8e8"
+          },
+          "vignette": 0.4
+        },
+        "continuity": {
+          "requires": {
+            "door": "open"
+          }
+        }
+      }
+    }
+  }
+}

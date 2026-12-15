@@ -1,0 +1,357 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "hp_pesan",
+      "studio": "forest",
+      "preset": 21,
+      "label": "Ponsel & pesan horor",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"hour": 22.5, "lamp": 45, "wind": 45, "fog": 45},
+      "from": [-3.36, 1.48, 4.9, 0.08, 0.04, 1.95],
+      "to": [-3.36, 1.50, 4.9, 0.04, 0.03, 1.78],
+      "screens": [
+        {
+          "key": "hp_tokoh",
+          "device": "smartphone",
+          "mode": "chat",
+          "title": "Rina (Kamar 304)",
+          "battery": 14,
+          "signal": 0,
+          "noSignal": true,
+          "clockStart": 83580,
+          "x": -3.14,
+          "y": 1.28,
+          "z": 5.02,
+          "yaw": -0.22,
+          "scale": 1.45,
+          "emitIntensity": 1.25,
+          "emitRange": 2.1,
+          "messages": [
+            {"at": 0, "me": false, "text": "Kamu masih di lantai bawah?", "time": "23:12"},
+            {"at": 0.6, "me": true, "text": "Iya, baru parkir. Kenapa?", "time": "23:13"},
+            {"at": 1.4, "me": false, "text": "Jangan naik. Ada yang mengetuk dari dalam lemari.", "time": "23:13"}
+          ],
+          "events": [
+            {"at": 1.4, "notification": {"title": "PERINGATAN", "text": "Sinyal seluler terputus"}}
+          ],
+          "touches": [
+            {"at": 1.5, "x": 0.55, "y": 0.72, "duration": 0.5}
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [-3.48, 0, 4.9],
+          "followGround": true,
+          "heightMeters": 1.66,
+          "fill": 0.14,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "sentuh_hp",
+          "actor": "DINA",
+          "action": "tapPhone",
+          "hand": "right",
+          "start": 0.2,
+          "duration": 2.4,
+          "holdAfter": true,
+          "target": {"screen": "hp_tokoh"},
+          "reaction": "shock",
+          "insert": {"screen": "hp_tokoh", "start": 0.8, "end": 2.9, "widthFrac": 0.27, "heightFrac": 0.52, "xFrac": 0.68, "yFrac": 0.36, "targetX": 0.55, "targetY": 0.72, "caption": "LAYAR PONSEL DINAMIS"}
+        }
+      ]
+    },
+    {
+      "id": "laptop_berita",
+      "studio": "interior-anthology",
+      "preset": 24,
+      "label": "Laptop arsip berita (Atrium)",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 24, "fov": 56},
+      "lookdev": {"hemiScale": 0.52, "studioLampScale": 0.50, "sunScale": 1.0, "keyLightPos": [-2.3, 3.1, -1.6], "keyTarget": [0.28, 0.0, -3.65], "keyLightIntensity": 1.75},
+      "from": [0.28, 1.36, -3.55, 0.24, 0.11, 2.65],
+      "to": [0.28, 1.38, -3.55, 0.16, 0.09, 2.42],
+      "screens": [
+        {
+          "key": "laptop_resepsi",
+          "device": "laptop",
+          "mode": "news",
+          "mountedOnSurface": true,
+          "headline": "WISMA KEMUNING DITUTUP SEJAK 1984",
+          "body": "Tiga tamu hilang tanpa jejak setelah menekan tombol lantai tiga saat jam menara berhenti pukul 03.13.",
+          "battery": 38,
+          "x": 0.42,
+          "y": 1.17,
+          "z": -3.72,
+          "yaw": 0.16,
+          "scale": 1.22,
+          "emitIntensity": 1.35,
+          "keys": [
+            {"at": 0, "lidAngle": 0.15, "scroll": 0, "power": 0.1},
+            {"at": 1.2, "lidAngle": 1.85, "scroll": 0, "power": 1},
+            {"at": 2.8, "lidAngle": 1.85, "scroll": 0.55, "power": 1}
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [0.06, 0.0, -3.48],
+          "heightMeters": 1.66,
+          "fill": 0.08,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "buka_laptop",
+          "actor": "DINA",
+          "action": "openLaptop",
+          "hand": "right",
+          "start": 0.1,
+          "duration": 2.2,
+          "holdAfter": true,
+          "target": {"screen": "laptop_resepsi"}
+        }
+      ]
+    },
+    {
+      "id": "cctv_pos",
+      "studio": "interior-anthology",
+      "preset": 97,
+      "label": "Monitor CCTV (Pos Satpam)",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 97, "fov": 58},
+      "lookdev": {"hemiScale": 0.48, "studioLampScale": 0.45, "sunScale": 0.92, "keyLightPos": [-1.8, 2.75, 2.1], "keyTarget": [0.25, 0.0, 0.45], "keyLightIntensity": 1.55},
+      "from": [0.12, 1.18, 0.55, -0.18, 0.12, 2.65],
+      "to": [0.12, 1.20, 0.55, -0.10, 0.10, 2.45],
+      "items": [
+        {"id": "FUR-003", "key": "meja_cctv", "x": 0.48, "z": 0.45, "y": 0.0, "yaw": -0.22}
+      ],
+      "screens": [
+        {
+          "key": "layar_cctv",
+          "device": "cctv",
+          "mode": "cctv",
+          "cctvLabel": "CAM-04 KORIDOR LT.3",
+          "clockStart": 11580,
+          "x": 0.48,
+          "y": 0.77,
+          "z": 0.45,
+          "yaw": -0.22,
+          "scale": 1.18,
+          "emitIntensity": 1.35,
+          "events": [
+            {"at": 1.2, "cctvAlert": true}
+          ],
+          "keys": [
+            {"at": 0, "cctvFigure": 0, "glitch": 0.05},
+            {"at": 1.5, "cctvFigure": 0.95, "glitch": 0.55},
+            {"at": 2.8, "cctvFigure": 0.95, "glitch": 0.25}
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "SATPAM",
+          "character": {"age": 4, "hair": 1, "face": 7, "eyes": 0, "body": 1, "sex": 0, "spark": 0},
+          "outfit": 72,
+          "at": [-0.42, 0.0, 0.55],
+          "heightMeters": 1.74,
+          "fill": 0.07,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ]
+    },
+    {
+      "id": "panel_lift",
+      "studio": "interior-anthology",
+      "preset": 34,
+      "label": "Tekan tombol lift kuningan",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 34, "fov": 58},
+      "lookdev": {"hemiScale": 0.55, "studioLampScale": 0.50, "sunScale": 1.0, "keyLightPos": [-1.85, 2.75, -0.9], "keyTarget": [0.95, 0.0, -3.2], "keyLightIntensity": 1.65},
+      "from": [0.72, 1.28, -3.25, 0.18, 0.07, 2.85],
+      "screens": [
+        {
+          "key": "tombol_lift",
+          "device": "elevator",
+          "mode": "elevator",
+          "mountedOnSurface": true,
+          "floor": 1,
+          "direction": 1,
+          "litButtons": [],
+          "x": 1.44,
+          "y": 1.32,
+          "z": -3.86,
+          "yaw": 0.0,
+          "scale": 1.15,
+          "emitIntensity": 1.15,
+          "events": [
+            {"at": 1.35, "litButton": 3, "floor": 3, "direction": 1}
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [0.98, 0.0, -3.52],
+          "heightMeters": 1.66,
+          "fill": 0.08,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "tekan_lift",
+          "actor": "DINA",
+          "action": "pressButton",
+          "hand": "right",
+          "start": 0.2,
+          "duration": 2.3,
+          "holdAfter": true,
+          "target": {"screen": "tombol_lift"},
+          "insert": {"screen": "tombol_lift", "start": 1.0, "end": 2.9, "widthFrac": 0.25, "heightFrac": 0.46, "xFrac": 0.7, "yFrac": 0.42, "targetX": 0.68, "targetY": 0.56, "caption": "PANEL LIFT LT. 03"}
+        }
+      ]
+    },
+    {
+      "id": "senter_malam",
+      "studio": "forest",
+      "preset": 21,
+      "label": "Senter & jam dinding 03:13",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"hour": 23.5, "lamp": 32, "wind": 55, "fog": 60},
+      "from": [-3.25, 1.42, 4.75, 0.26, 0.07, 3.35],
+      "interactiveProps": [
+        {"key": "senter_patroli", "type": "flashlight", "x": -3.08, "y": 1.25, "z": 4.95, "intensity": 2.6, "range": 15}
+      ],
+      "screens": [
+        {
+          "key": "jam_dinding",
+          "device": "clock",
+          "mode": "clock",
+          "mountedOnSurface": true,
+          "clockStart": 11580,
+          "clockFrozen": true,
+          "showSeconds": false,
+          "color": "#ff3b2f",
+          "x": -3.28,
+          "y": 2.66,
+          "z": 1.77,
+          "yaw": 0.33,
+          "scale": 1.15,
+          "emitIntensity": 1.15
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "SATPAM",
+          "character": {"age": 4, "hair": 1, "face": 7, "eyes": 0, "body": 1, "sex": 0, "spark": 0},
+          "outfit": 72,
+          "at": [-3.52, 0, 4.9],
+          "followGround": true,
+          "heightMeters": 1.74,
+          "fill": 0.12,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "nyala_senter",
+          "actor": "SATPAM",
+          "action": "useFlashlight",
+          "hand": "right",
+          "start": 0.1,
+          "duration": 2.4,
+          "holdAfter": true,
+          "aimYaw": -0.5,
+          "aimPitch": -0.04,
+          "target": {"prop": "senter_patroli"}
+        }
+      ]
+    },
+    {
+      "id": "tv_glitch",
+      "studio": "interior-anthology",
+      "preset": 22,
+      "label": "TV peta, glitch & bawa tas",
+      "seconds": 3,
+      "samples": [0.75],
+      "settings": {"mode": 0, "time": 5, "light": 95, "seed": 22, "fov": 56},
+      "lookdev": {"hemiScale": 0.50, "studioLampScale": 0.46, "sunScale": 0.95, "keyLightPos": [-2.25, 3.1, 2.35], "keyTarget": [0.55, 0.0, 0.45], "keyLightIntensity": 1.65},
+      "from": [0.48, 1.18, 0.65, -0.22, 0.12, 2.85],
+      "items": [
+        {"id": "FUR-007", "key": "meja_tv", "x": 0.92, "z": 0.42, "y": 0.0, "yaw": -0.35, "scale": 1.12}
+      ],
+      "interactiveProps": [
+        {"key": "tas_kulit", "type": "bag", "x": 0.25, "y": 0.65, "z": 0.72, "color": 4862500}
+      ],
+      "screens": [
+        {
+          "key": "tv_lobi",
+          "device": "tv",
+          "mode": "map",
+          "mapDestination": "Wisma Kemuning",
+          "noSignal": true,
+          "battery": 9,
+          "x": 0.92,
+          "y": 0.908,
+          "z": 0.42,
+          "yaw": -0.35,
+          "scale": 0.96,
+          "emitIntensity": 1.35,
+          "keys": [
+            {"at": 0, "mapProgress": 0.25, "glitch": 0.1},
+            {"at": 1.5, "mapProgress": 0.72, "glitch": 0.65},
+            {"at": 2.8, "mapProgress": 0.9, "glitch": 0.4}
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "DINA",
+          "character": {"age": 2, "hair": 8, "face": 2, "eyes": 1, "body": 0, "sex": 1, "spark": 0},
+          "outfit": 40,
+          "at": [0.02, 0.0, 0.72],
+          "heightMeters": 1.66,
+          "fill": 0.08,
+          "queue": [{"motion": "idle", "seconds": 4}]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "bawa_tas",
+          "actor": "DINA",
+          "action": "carryBag",
+          "hand": "left",
+          "start": 0,
+          "duration": 2.8,
+          "holdAfter": true,
+          "target": {"prop": "tas_kulit"}
+        }
+      ]
+    }
+  ]
+}

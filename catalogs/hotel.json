@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "Hotel • Arunika",
+    "seed": 19031
+  },
+  {
+    "id": 1,
+    "name": "Hotel Kota • Garis Langit",
+    "seed": 19344
+  },
+  {
+    "id": 2,
+    "name": "Hotel Butik • Seroja",
+    "seed": 19657
+  },
+  {
+    "id": 3,
+    "name": "Hotel Pusaka • Savitri",
+    "seed": 19970
+  },
+  {
+    "id": 4,
+    "name": "Hotel Transit • Peron Tua",
+    "seed": 20283
+  },
+  {
+    "id": 5,
+    "name": "Wisma • Kenanga",
+    "seed": 20596
+  },
+  {
+    "id": 6,
+    "name": "Losmen • Tiga Dara",
+    "seed": 20909
+  },
+  {
+    "id": 7,
+    "name": "Vila • Kabut Pinus",
+    "seed": 21222
+  },
+  {
+    "id": 8,
+    "name": "Pondok • Pasir Putih",
+    "seed": 21535
+  },
+  {
+    "id": 9,
+    "name": "Homestay • Rumah Nira",
+    "seed": 21848
+  },
+  {
+    "id": 10,
+    "name": "Kos Putri • Kamboja",
+    "seed": 22161
+  },
+  {
+    "id": 11,
+    "name": "Kos Putra • Gang Sawo",
+    "seed": 22474
+  },
+  {
+    "id": 12,
+    "name": "Kos Petak • Melur",
+    "seed": 22787
+  },
+  {
+    "id": 13,
+    "name": "Kontrakan • Tepi Kebun",
+    "seed": 23100
+  },
+  {
+    "id": 14,
+    "name": "Kos Eksklusif • Nala",
+    "seed": 23413
+  },
+  {
+    "id": 15,
+    "name": "Asrama • Tunas Meranti",
+    "seed": 23726
+  },
+  {
+    "id": 16,
+    "name": "Apartemen • Senandika",
+    "seed": 24039
+  },
+  {
+    "id": 17,
+    "name": "Hostel • Titik Temu",
+    "seed": 24352
+  },
+  {
+    "id": 18,
+    "name": "Paviliun • Bunga Pala",
+    "seed": 24665
+  },
+  {
+    "id": 19,
+    "name": "Rumah Tamu • Purnama",
+    "seed": 24978
+  },
+  {
+    "id": 20,
+    "name": "Hotel Lama • Damar Wulan",
+    "seed": 25291
+  },
+  {
+    "id": 21,
+    "name": "Losmen • Kunci Hilang",
+    "seed": 25604
+  },
+  {
+    "id": 22,
+    "name": "Wisma • Pintu Ketujuh",
+    "seed": 25917
+  },
+  {
+    "id": 23,
+    "name": "Kos • Lorong Buntu",
+    "seed": 26230
+  },
+  {
+    "id": 24,
+    "name": "Hotel • Telaga Senyap",
+    "seed": 26543
+  }
+]

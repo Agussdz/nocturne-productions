@@ -1,0 +1,4525 @@
+[
+  {
+    "id": 0,
+    "name": "Pos Kamling RT 04",
+    "category": "Kehidupan desa",
+    "kind": "ronda",
+    "inside": false,
+    "seed": 3271,
+    "props": [
+      "chess",
+      "gong",
+      "thermos",
+      "bike"
+    ],
+    "sign": "JAGA MALAM"
+  },
+  {
+    "id": 1,
+    "name": "Gardu di Ujung Sawah",
+    "category": "Kehidupan desa",
+    "kind": "sawah",
+    "inside": false,
+    "seed": 4002,
+    "props": [
+      "radio",
+      "gong",
+      "flag",
+      "bench"
+    ],
+    "sign": "GARDU 02"
+  },
+  {
+    "id": 2,
+    "name": "Saung Nongkrong Kali Wungu",
+    "category": "Kehidupan desa",
+    "kind": "kali",
+    "inside": false,
+    "seed": 4733,
+    "props": [
+      "tea",
+      "guitar",
+      "radio",
+      "sandals"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Balai Warga Sukasari",
+    "category": "Kehidupan desa",
+    "kind": "balai",
+    "inside": false,
+    "seed": 5464,
+    "props": [
+      "meeting",
+      "flag",
+      "board",
+      "bike"
+    ],
+    "sign": "BALAI WARGA"
+  },
+  {
+    "id": 4,
+    "name": "Panggung Tujuh Belasan",
+    "category": "Kehidupan desa",
+    "kind": "stage",
+    "inside": false,
+    "seed": 6195,
+    "props": [
+      "band",
+      "flag",
+      "speaker",
+      "bench"
+    ],
+    "sign": "MALAM SENI"
+  },
+  {
+    "id": 5,
+    "name": "Lumbung Bersama",
+    "category": "Kehidupan desa",
+    "kind": "barn",
+    "inside": false,
+    "seed": 6926,
+    "props": [
+      "sacks",
+      "cart",
+      "scale",
+      "basket"
+    ],
+    "sign": "LUMBUNG"
+  },
+  {
+    "id": 6,
+    "name": "Halte Ojek Kampung",
+    "category": "Kehidupan desa",
+    "kind": "stop",
+    "inside": false,
+    "seed": 7657,
+    "props": [
+      "bench",
+      "bike",
+      "news",
+      "tire"
+    ],
+    "sign": "PANGKALAN"
+  },
+  {
+    "id": 7,
+    "name": "Rumah Kepala Dusun",
+    "category": "Kehidupan desa",
+    "kind": "home",
+    "inside": false,
+    "seed": 8388,
+    "props": [
+      "visitor",
+      "flag",
+      "bench",
+      "plant"
+    ],
+    "sign": "KEPALA DUSUN"
+  },
+  {
+    "id": 8,
+    "name": "Teras Penjahit Desa",
+    "category": "Kehidupan desa",
+    "kind": "porch",
+    "inside": false,
+    "seed": 9119,
+    "props": [
+      "sewing",
+      "rack",
+      "cloth",
+      "bike"
+    ],
+    "sign": "JAHIT SRI"
+  },
+  {
+    "id": 9,
+    "name": "Posyandu Melati",
+    "category": "Kehidupan desa",
+    "kind": "balai",
+    "inside": false,
+    "seed": 9850,
+    "props": [
+      "clinic",
+      "scale",
+      "board",
+      "bench"
+    ],
+    "sign": "POSYANDU"
+  },
+  {
+    "id": 10,
+    "name": "Bale Bambu Simpang Tiga",
+    "category": "Kehidupan desa",
+    "kind": "road",
+    "inside": false,
+    "seed": 10581,
+    "props": [
+      "chess",
+      "news",
+      "gong",
+      "cart"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Warung Bibit Dusun",
+    "category": "Kehidupan desa",
+    "kind": "stall",
+    "inside": false,
+    "seed": 11312,
+    "props": [
+      "seeds",
+      "bags",
+      "shelf",
+      "plant"
+    ],
+    "sign": "BIBIT TANI"
+  },
+  {
+    "id": 12,
+    "name": "Lapangan Bulu Tangkis",
+    "category": "Kehidupan desa",
+    "kind": "court",
+    "inside": false,
+    "seed": 12043,
+    "props": [
+      "net",
+      "bench",
+      "flag",
+      "bike"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Koperasi Tani Bukit Sari",
+    "category": "Kehidupan desa",
+    "kind": "shop",
+    "inside": false,
+    "seed": 12774,
+    "props": [
+      "counter",
+      "sacks",
+      "cabinet",
+      "cart"
+    ],
+    "sign": "KOPERASI"
+  },
+  {
+    "id": 14,
+    "name": "Tempat Giling Padi",
+    "category": "Kehidupan desa",
+    "kind": "shed",
+    "inside": false,
+    "seed": 13505,
+    "props": [
+      "motor",
+      "sacks",
+      "cart",
+      "bags"
+    ],
+    "sign": "GILING PADI"
+  },
+  {
+    "id": 15,
+    "name": "Kebun Pisang Pak Amir",
+    "category": "Kebun dan pertanian",
+    "kind": "banana",
+    "inside": false,
+    "seed": 14236,
+    "props": [
+      "harvest",
+      "basket",
+      "scare",
+      "cart"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Pematang Sawah Bertingkat",
+    "category": "Kebun dan pertanian",
+    "kind": "rice",
+    "inside": false,
+    "seed": 14967,
+    "props": [
+      "scare",
+      "hut",
+      "banana",
+      "basket"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Ladang Singkong",
+    "category": "Kebun dan pertanian",
+    "kind": "crop",
+    "inside": false,
+    "seed": 15698,
+    "props": [
+      "roots",
+      "scare",
+      "cart",
+      "bags"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Rumah Pupuk Organik",
+    "category": "Kebun dan pertanian",
+    "kind": "barn",
+    "inside": false,
+    "seed": 16429,
+    "props": [
+      "sacks",
+      "scale",
+      "seeds",
+      "barrel"
+    ],
+    "sign": "PUPUK"
+  },
+  {
+    "id": 19,
+    "name": "Persemaian Cabai",
+    "category": "Kebun dan pertanian",
+    "kind": "pepper",
+    "inside": false,
+    "seed": 17160,
+    "props": [
+      "seeds",
+      "barrel",
+      "shade",
+      "bucket"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Kebun Jagung Kering",
+    "category": "Kebun dan pertanian",
+    "kind": "corn",
+    "inside": false,
+    "seed": 17891,
+    "props": [
+      "scare",
+      "cart",
+      "sacks",
+      "basket"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Saung Petani Tembakau",
+    "category": "Kebun dan pertanian",
+    "kind": "sawah",
+    "inside": false,
+    "seed": 18622,
+    "props": [
+      "cloth",
+      "tools",
+      "tea",
+      "sandals"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Rumah Kaca Sayuran",
+    "category": "Kebun dan pertanian",
+    "kind": "glass",
+    "inside": false,
+    "seed": 19353,
+    "props": [
+      "seeds",
+      "plant",
+      "pump",
+      "bucket"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Parit Kebun Tebu",
+    "category": "Kebun dan pertanian",
+    "kind": "cane",
+    "inside": false,
+    "seed": 20084,
+    "props": [
+      "pump",
+      "barrel",
+      "tools",
+      "bridge"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Pondok Penyadap Nira",
+    "category": "Kebun dan pertanian",
+    "kind": "palm",
+    "inside": false,
+    "seed": 20815,
+    "props": [
+      "stove",
+      "jar",
+      "basket",
+      "wood"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Jalur Kebun Kopi",
+    "category": "Kebun dan pertanian",
+    "kind": "coffee",
+    "inside": false,
+    "seed": 21546,
+    "props": [
+      "harvest",
+      "sign",
+      "hut",
+      "basket"
+    ],
+    "sign": "BLOK C"
+  },
+  {
+    "id": 26,
+    "name": "Kebun Pepaya",
+    "category": "Kebun dan pertanian",
+    "kind": "fruit",
+    "inside": false,
+    "seed": 22277,
+    "props": [
+      "fruitcart",
+      "ladder",
+      "seeds",
+      "jar"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Petak Bunga Potong",
+    "category": "Kebun dan pertanian",
+    "kind": "flower",
+    "inside": false,
+    "seed": 23008,
+    "props": [
+      "flowers",
+      "arch",
+      "cart",
+      "bucket"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Teras Jemur Gabah",
+    "category": "Kebun dan pertanian",
+    "kind": "rice",
+    "inside": false,
+    "seed": 23739,
+    "props": [
+      "matgrain",
+      "sacks",
+      "scale",
+      "scare"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Pagar Kebun Labu",
+    "category": "Kebun dan pertanian",
+    "kind": "crop",
+    "inside": false,
+    "seed": 24470,
+    "props": [
+      "pumpkins",
+      "shed",
+      "scare",
+      "basket"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Sumur Belakang Rumah",
+    "category": "Halaman dan pekarangan",
+    "kind": "yard",
+    "inside": false,
+    "seed": 25201,
+    "props": [
+      "well",
+      "cloth",
+      "banana",
+      "bucket"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Jemuran Gang Sempit",
+    "category": "Halaman dan pekarangan",
+    "kind": "alley",
+    "inside": false,
+    "seed": 25932,
+    "props": [
+      "cloth",
+      "bike",
+      "barrel",
+      "basket"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Kandang Ayam Bambu",
+    "category": "Halaman dan pekarangan",
+    "kind": "yard",
+    "inside": false,
+    "seed": 26663,
+    "props": [
+      "coop",
+      "sacks",
+      "wood",
+      "bucket"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Kolam Ikan Pekarangan",
+    "category": "Halaman dan pekarangan",
+    "kind": "pond",
+    "inside": false,
+    "seed": 27394,
+    "props": [
+      "bridge",
+      "pump",
+      "banana",
+      "bench"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Halaman Pohon Mangga",
+    "category": "Halaman dan pekarangan",
+    "kind": "yard",
+    "inside": false,
+    "seed": 28125,
+    "props": [
+      "swing",
+      "ladder",
+      "fruitcart",
+      "bike"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Dapur Kayu Terbuka",
+    "category": "Halaman dan pekarangan",
+    "kind": "shed",
+    "inside": false,
+    "seed": 28856,
+    "props": [
+      "stove",
+      "wood",
+      "jar",
+      "bucket"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Teras Pot Anggrek",
+    "category": "Halaman dan pekarangan",
+    "kind": "porch",
+    "inside": false,
+    "seed": 29587,
+    "props": [
+      "tea",
+      "flowers",
+      "plant",
+      "sandals"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Lapak Cuci Motor",
+    "category": "Halaman dan pekarangan",
+    "kind": "yard",
+    "inside": false,
+    "seed": 30318,
+    "props": [
+      "bike",
+      "pump",
+      "tire",
+      "bucket"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Pagar Seng Berkarat",
+    "category": "Halaman dan pekarangan",
+    "kind": "lot",
+    "inside": false,
+    "seed": 31049,
+    "props": [
+      "gate",
+      "wood",
+      "barrel",
+      "cart"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Kandang Kambing",
+    "category": "Halaman dan pekarangan",
+    "kind": "farm",
+    "inside": false,
+    "seed": 31780,
+    "props": [
+      "pen",
+      "grass",
+      "sacks",
+      "bucket"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Bak Air Hujan",
+    "category": "Halaman dan pekarangan",
+    "kind": "yard",
+    "inside": false,
+    "seed": 32511,
+    "props": [
+      "tank",
+      "barrel",
+      "ladder",
+      "plant"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Taman Rumah Nenek",
+    "category": "Halaman dan pekarangan",
+    "kind": "flower",
+    "inside": false,
+    "seed": 33242,
+    "props": [
+      "swing",
+      "flowers",
+      "tea",
+      "bench"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Angkringan Lampu Minyak",
+    "category": "Tempat nongkrong",
+    "kind": "street",
+    "inside": false,
+    "seed": 33973,
+    "props": [
+      "foodcart",
+      "bench",
+      "guitar",
+      "crate"
+    ],
+    "sign": "NASI KUCING"
+  },
+  {
+    "id": 43,
+    "name": "Warkop Pinggir Rel",
+    "category": "Tempat nongkrong",
+    "kind": "rail",
+    "inside": false,
+    "seed": 34704,
+    "props": [
+      "coffee",
+      "bench",
+      "bike",
+      "sign"
+    ],
+    "sign": "KOPI REL"
+  },
+  {
+    "id": 44,
+    "name": "Lesehan Tepian Sungai",
+    "category": "Tempat nongkrong",
+    "kind": "kali",
+    "inside": false,
+    "seed": 35435,
+    "props": [
+      "tea",
+      "guitar",
+      "stove",
+      "sandals"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Pangkalan Ojek Malam",
+    "category": "Tempat nongkrong",
+    "kind": "stop",
+    "inside": false,
+    "seed": 36166,
+    "props": [
+      "bike",
+      "bench",
+      "tire",
+      "thermos"
+    ],
+    "sign": "OJEK 24 JAM"
+  },
+  {
+    "id": 46,
+    "name": "Kedai Mi Tek-Tek",
+    "category": "Tempat nongkrong",
+    "kind": "stall",
+    "inside": false,
+    "seed": 36897,
+    "props": [
+      "cook",
+      "pantry",
+      "bench",
+      "bike"
+    ],
+    "sign": "MI TEK TEK"
+  },
+  {
+    "id": 47,
+    "name": "Kantin Buruh Pabrik",
+    "category": "Tempat nongkrong",
+    "kind": "iCanteen",
+    "inside": true,
+    "seed": 37628,
+    "props": [
+      "eat",
+      "pantry",
+      "fridge",
+      "stool"
+    ],
+    "sign": "KANTIN"
+  },
+  {
+    "id": 48,
+    "name": "Teras Toko Tutup",
+    "category": "Tempat nongkrong",
+    "kind": "porch",
+    "inside": false,
+    "seed": 38359,
+    "props": [
+      "chess",
+      "bike",
+      "crate",
+      "news"
+    ],
+    "sign": "TOKO MAKMUR"
+  },
+  {
+    "id": 49,
+    "name": "Bangku Taman Kelurahan",
+    "category": "Tempat nongkrong",
+    "kind": "park",
+    "inside": false,
+    "seed": 39090,
+    "props": [
+      "bench",
+      "flowers",
+      "sign",
+      "bike"
+    ],
+    "sign": "TAMAN"
+  },
+  {
+    "id": 50,
+    "name": "Biliar Belakang Pasar",
+    "category": "Tempat nongkrong",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 39821,
+    "props": [
+      "pool",
+      "speaker",
+      "drink",
+      "stool"
+    ],
+    "sign": "BILIAR"
+  },
+  {
+    "id": 51,
+    "name": "Karaoke Keluarga",
+    "category": "Tempat nongkrong",
+    "kind": "iLounge",
+    "inside": true,
+    "seed": 40552,
+    "props": [
+      "karaoke",
+      "couch",
+      "speaker",
+      "tea"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Kedai Es Kelapa",
+    "category": "Tempat nongkrong",
+    "kind": "palm",
+    "inside": false,
+    "seed": 41283,
+    "props": [
+      "foodcart",
+      "fruitcart",
+      "bench",
+      "jar"
+    ],
+    "sign": "ES KELAPA"
+  },
+  {
+    "id": 53,
+    "name": "Pojok Komunitas Musik",
+    "category": "Tempat nongkrong",
+    "kind": "iLoft",
+    "inside": true,
+    "seed": 42014,
+    "props": [
+      "band",
+      "guitar",
+      "speaker",
+      "crate"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Halte Bus Gerimis",
+    "category": "Jalan dan persinggahan",
+    "kind": "stop",
+    "inside": false,
+    "seed": 42745,
+    "props": [
+      "bench",
+      "sign",
+      "board",
+      "tire"
+    ],
+    "sign": "BUS DESA"
+  },
+  {
+    "id": 55,
+    "name": "Perlintasan Tanpa Palang",
+    "category": "Jalan dan persinggahan",
+    "kind": "rail",
+    "inside": false,
+    "seed": 43476,
+    "props": [
+      "signal",
+      "hut",
+      "sign",
+      "bike"
+    ],
+    "sign": "AWAS KERETA"
+  },
+  {
+    "id": 56,
+    "name": "Jalan Kebun Menanjak",
+    "category": "Jalan dan persinggahan",
+    "kind": "trail",
+    "inside": false,
+    "seed": 44207,
+    "props": [
+      "sign",
+      "banana",
+      "scare",
+      "cart"
+    ],
+    "sign": "KEBUN"
+  },
+  {
+    "id": 57,
+    "name": "Pertigaan Desa",
+    "category": "Jalan dan persinggahan",
+    "kind": "road",
+    "inside": false,
+    "seed": 44938,
+    "props": [
+      "sign",
+      "stall",
+      "tree",
+      "bike"
+    ],
+    "sign": "KARANGSARI"
+  },
+  {
+    "id": 58,
+    "name": "Jembatan Papan Tua",
+    "category": "Jalan dan persinggahan",
+    "kind": "river",
+    "inside": false,
+    "seed": 45669,
+    "props": [
+      "bridge",
+      "sign",
+      "bamboo",
+      "bucket"
+    ],
+    "sign": "KALI ANYAR"
+  },
+  {
+    "id": 59,
+    "name": "Pos Retribusi",
+    "category": "Jalan dan persinggahan",
+    "kind": "street",
+    "inside": false,
+    "seed": 46400,
+    "props": [
+      "kiosk",
+      "flag",
+      "barrier",
+      "bike"
+    ],
+    "sign": "RETRIBUSI"
+  },
+  {
+    "id": 60,
+    "name": "Stasiun Pompa Bensin Eceran",
+    "category": "Jalan dan persinggahan",
+    "kind": "street",
+    "inside": false,
+    "seed": 47131,
+    "props": [
+      "fuel",
+      "tire",
+      "bench",
+      "barrel"
+    ],
+    "sign": "BENSIN"
+  },
+  {
+    "id": 61,
+    "name": "Peron Kereta Kecil",
+    "category": "Jalan dan persinggahan",
+    "kind": "station",
+    "inside": false,
+    "seed": 47862,
+    "props": [
+      "ticket",
+      "bench",
+      "clock",
+      "luggage"
+    ],
+    "sign": "WANAJATI"
+  },
+  {
+    "id": 62,
+    "name": "Jalan Setapak Hutan",
+    "category": "Jalan dan persinggahan",
+    "kind": "trail",
+    "inside": false,
+    "seed": 48593,
+    "props": [
+      "cairn",
+      "fallen",
+      "fern",
+      "logs"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Terowongan Bawah Rel",
+    "category": "Jalan dan persinggahan",
+    "kind": "tunnel",
+    "inside": false,
+    "seed": 49324,
+    "props": [
+      "barrier",
+      "moss",
+      "sign",
+      "tire"
+    ],
+    "sign": "BATAS 2 M"
+  },
+  {
+    "id": 64,
+    "name": "Pelataran Terminal",
+    "category": "Jalan dan persinggahan",
+    "kind": "lot",
+    "inside": false,
+    "seed": 50055,
+    "props": [
+      "ticket",
+      "cart",
+      "bench",
+      "luggage"
+    ],
+    "sign": "TERMINAL"
+  },
+  {
+    "id": 65,
+    "name": "Tanjakan Batu Kapur",
+    "category": "Jalan dan persinggahan",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 50786,
+    "props": [
+      "sign",
+      "rock",
+      "tree",
+      "cairn"
+    ],
+    "sign": "TANJAKAN"
+  },
+  {
+    "id": 66,
+    "name": "Ruang Keluarga Sore",
+    "category": "Interior rumah",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 51517,
+    "props": [
+      "tv",
+      "couch",
+      "plant",
+      "tea"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Dapur Tradisional",
+    "category": "Interior rumah",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 52248,
+    "props": [
+      "stove",
+      "pantry",
+      "jar",
+      "wood"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Kamar Tamu Belakang",
+    "category": "Interior rumah",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 52979,
+    "props": [
+      "bed",
+      "dresser",
+      "chair",
+      "luggage"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Ruang Makan Enam Kursi",
+    "category": "Interior rumah",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 53710,
+    "props": [
+      "eat",
+      "cabinet",
+      "fridge",
+      "plant"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Ruang Jahit Ibu",
+    "category": "Interior rumah",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 54441,
+    "props": [
+      "sewing",
+      "cloth",
+      "shelf",
+      "basket"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Kamar Mandi Bak Biru",
+    "category": "Interior rumah",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 55172,
+    "props": [
+      "bath",
+      "towel",
+      "mirror",
+      "bucket"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Loteng Barang Kenangan",
+    "category": "Interior rumah",
+    "kind": "iAttic",
+    "inside": true,
+    "seed": 55903,
+    "props": [
+      "chest",
+      "box",
+      "portrait",
+      "album"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Ruang Baca Ayah",
+    "category": "Interior rumah",
+    "kind": "iStudy",
+    "inside": true,
+    "seed": 56634,
+    "props": [
+      "read",
+      "library",
+      "plant",
+      "stool"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Dapur Rumah Kontrakan",
+    "category": "Interior rumah",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 57365,
+    "props": [
+      "cook",
+      "fridge",
+      "pantry",
+      "bucket"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Ruang Tamu Kursi Rotan",
+    "category": "Interior rumah",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 58096,
+    "props": [
+      "visitor",
+      "plant",
+      "radio",
+      "tea"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Kamar Anak Sulung",
+    "category": "Interior rumah",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 58827,
+    "props": [
+      "cot",
+      "toys",
+      "desk",
+      "ball"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Ruang Setrika",
+    "category": "Interior rumah",
+    "kind": "iUtility",
+    "inside": true,
+    "seed": 59558,
+    "props": [
+      "iron",
+      "cloth",
+      "rack",
+      "basket"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Ruang Televisi Lawas",
+    "category": "Interior rumah",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 60289,
+    "props": [
+      "crt",
+      "radio",
+      "couch",
+      "news"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Teras Dalam Beratap Kaca",
+    "category": "Interior rumah",
+    "kind": "iGarden",
+    "inside": true,
+    "seed": 61020,
+    "props": [
+      "tea",
+      "flowers",
+      "bench",
+      "plant"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Ruang Musik Keluarga",
+    "category": "Interior rumah",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 61751,
+    "props": [
+      "piano",
+      "guitar",
+      "shelf",
+      "stool"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Sudut Tangga Rumah",
+    "category": "Interior rumah",
+    "kind": "iLoft",
+    "inside": true,
+    "seed": 62482,
+    "props": [
+      "stairs",
+      "cabinet",
+      "plant",
+      "shoes"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Kamar Nenek",
+    "category": "Interior rumah",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 63213,
+    "props": [
+      "netbed",
+      "dresser",
+      "radio",
+      "sandals"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Ruang Penyimpanan Makanan",
+    "category": "Interior rumah",
+    "kind": "iUtility",
+    "inside": true,
+    "seed": 63944,
+    "props": [
+      "pantry",
+      "sacks",
+      "fridge",
+      "jar"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Kos Mahasiswa Tingkat Akhir",
+    "category": "Kamar dan kos",
+    "kind": "iKos",
+    "inside": true,
+    "seed": 64675,
+    "props": [
+      "laptop",
+      "bed",
+      "books",
+      "bag"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Kamar Pekerja Shift Malam",
+    "category": "Kamar dan kos",
+    "kind": "iKos",
+    "inside": true,
+    "seed": 65406,
+    "props": [
+      "bed",
+      "locker",
+      "uniform",
+      "shoes"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Kamar Kontrakan Berdua",
+    "category": "Kamar dan kos",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 66137,
+    "props": [
+      "bunk",
+      "desk",
+      "rack",
+      "luggage"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Kos Musisi",
+    "category": "Kamar dan kos",
+    "kind": "iKos",
+    "inside": true,
+    "seed": 66868,
+    "props": [
+      "studio",
+      "guitar",
+      "mattress",
+      "case"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Kamar Loteng Sempit",
+    "category": "Kamar dan kos",
+    "kind": "iAttic",
+    "inside": true,
+    "seed": 67599,
+    "props": [
+      "mattress",
+      "chest",
+      "books",
+      "candle"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Kos Penghobi Gim",
+    "category": "Kamar dan kos",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 68330,
+    "props": [
+      "gaming",
+      "bed",
+      "speaker",
+      "bag"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Kamar Anak Perantauan",
+    "category": "Kamar dan kos",
+    "kind": "iKos",
+    "inside": true,
+    "seed": 69061,
+    "props": [
+      "mattea",
+      "luggage",
+      "dresser",
+      "sandals"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Asrama Ranjang Susun",
+    "category": "Kamar dan kos",
+    "kind": "iDorm",
+    "inside": true,
+    "seed": 69792,
+    "props": [
+      "bunk",
+      "locker",
+      "bunk",
+      "bag"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Kamar Pelukis",
+    "category": "Kamar dan kos",
+    "kind": "iLoft",
+    "inside": true,
+    "seed": 70523,
+    "props": [
+      "easel",
+      "canvas",
+      "bed",
+      "paint"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Kos Beranda Kota",
+    "category": "Kamar dan kos",
+    "kind": "iBalcony",
+    "inside": true,
+    "seed": 71254,
+    "props": [
+      "read",
+      "mattress",
+      "plant",
+      "cup"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Kamar Sewa Harian",
+    "category": "Kamar dan kos",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 71985,
+    "props": [
+      "bed",
+      "tv",
+      "luggage",
+      "chair"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Kamar Fotografer",
+    "category": "Kamar dan kos",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 72716,
+    "props": [
+      "camera",
+      "shelf",
+      "bed",
+      "case"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Ruang Kerja Laptop",
+    "category": "Kerja dan teknologi",
+    "kind": "iStudy",
+    "inside": true,
+    "seed": 73447,
+    "props": [
+      "laptop",
+      "library",
+      "plant",
+      "chair"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Studio Editor Video",
+    "category": "Kerja dan teknologi",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 74178,
+    "props": [
+      "edit",
+      "speaker",
+      "camera",
+      "stool"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Kamar Kreator Konten",
+    "category": "Kerja dan teknologi",
+    "kind": "iLoft",
+    "inside": true,
+    "seed": 74909,
+    "props": [
+      "studio",
+      "tripod",
+      "shelf",
+      "bag"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Warnet Tengah Malam",
+    "category": "Kerja dan teknologi",
+    "kind": "iLab",
+    "inside": true,
+    "seed": 75640,
+    "props": [
+      "gaming",
+      "counter",
+      "speaker",
+      "chair"
+    ],
+    "sign": "WARNET"
+  },
+  {
+    "id": 100,
+    "name": "Ruang Pantau CCTV",
+    "category": "Kerja dan teknologi",
+    "kind": "iOps",
+    "inside": true,
+    "seed": 76371,
+    "props": [
+      "cctv",
+      "locker",
+      "files",
+      "chair"
+    ],
+    "sign": "PENGAWASAN"
+  },
+  {
+    "id": 101,
+    "name": "Kantor Akuntan",
+    "category": "Kerja dan teknologi",
+    "kind": "iStudy",
+    "inside": true,
+    "seed": 77102,
+    "props": [
+      "ledger",
+      "files",
+      "cabinet",
+      "stool"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Ruang Desain Arsitek",
+    "category": "Kerja dan teknologi",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 77833,
+    "props": [
+      "draft",
+      "shelf",
+      "easel",
+      "plant"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Studio Siaran Radio",
+    "category": "Kerja dan teknologi",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 78564,
+    "props": [
+      "broadcast",
+      "speaker",
+      "rack",
+      "chair"
+    ],
+    "sign": "RADIO SENJA"
+  },
+  {
+    "id": 104,
+    "name": "Meja Teknisi Komputer",
+    "category": "Kerja dan teknologi",
+    "kind": "iUtility",
+    "inside": true,
+    "seed": 79295,
+    "props": [
+      "repair",
+      "computer",
+      "shelf",
+      "wire"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Pojok Kerja Apartemen",
+    "category": "Kerja dan teknologi",
+    "kind": "iBalcony",
+    "inside": true,
+    "seed": 80026,
+    "props": [
+      "laptop",
+      "couch",
+      "books",
+      "cup"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Ruang Server",
+    "category": "Kerja dan teknologi",
+    "kind": "iLab",
+    "inside": true,
+    "seed": 80757,
+    "props": [
+      "server",
+      "server",
+      "computer",
+      "wire"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Studio Rekaman",
+    "category": "Kerja dan teknologi",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 81488,
+    "props": [
+      "mixer",
+      "guitar",
+      "speaker",
+      "stool"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Meja Mesin Tik",
+    "category": "Kerja dan teknologi",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 82219,
+    "props": [
+      "type",
+      "library",
+      "files",
+      "news"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Kantor Ekspedisi",
+    "category": "Kerja dan teknologi",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 82950,
+    "props": [
+      "parcel",
+      "scale",
+      "files",
+      "box"
+    ],
+    "sign": "EKSPEDISI"
+  },
+  {
+    "id": 110,
+    "name": "Ruang Rapat Lembur",
+    "category": "Kerja dan teknologi",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 83681,
+    "props": [
+      "meeting",
+      "board",
+      "computer",
+      "bag"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Gudang Sembako",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iStore",
+    "inside": true,
+    "seed": 84412,
+    "props": [
+      "sacks",
+      "pantry",
+      "scale",
+      "crate"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Gudang Perkakas",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 85143,
+    "props": [
+      "tools",
+      "tire",
+      "ladder",
+      "case"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Gudang Belakang Toko",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iStore",
+    "inside": true,
+    "seed": 85874,
+    "props": [
+      "parcel",
+      "shelf",
+      "fridge",
+      "box"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Gudang Kain",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 86605,
+    "props": [
+      "rack",
+      "cloth",
+      "sewing",
+      "basket"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Gudang Arsip Lama",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 87336,
+    "props": [
+      "files",
+      "cabinet",
+      "files",
+      "news"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Gudang Barang Pindahan",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iAttic",
+    "inside": true,
+    "seed": 88067,
+    "props": [
+      "box",
+      "chest",
+      "couch",
+      "luggage"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Gudang Minyak",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 88798,
+    "props": [
+      "barrel",
+      "pump",
+      "tools",
+      "wire"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Gudang Meja Sekolah",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iStore",
+    "inside": true,
+    "seed": 89529,
+    "props": [
+      "desk",
+      "chair",
+      "board",
+      "stool"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Gudang Furnitur Antik",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 90260,
+    "props": [
+      "dresser",
+      "piano",
+      "mirror",
+      "chair"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Gudang Properti Panggung",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 90991,
+    "props": [
+      "mask",
+      "costume",
+      "speaker",
+      "case"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Gudang Elektronik Bekas",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iStore",
+    "inside": true,
+    "seed": 91722,
+    "props": [
+      "crt",
+      "server",
+      "repair",
+      "wire"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Gudang Hasil Panen",
+    "category": "Gudang dan penyimpanan",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 92453,
+    "props": [
+      "harvest",
+      "sacks",
+      "cart",
+      "basket"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Toko Kelontong Bu Narti",
+    "category": "Usaha dan perdagangan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 93184,
+    "props": [
+      "counter",
+      "pantry",
+      "fridge",
+      "crate"
+    ],
+    "sign": "KELONTONG"
+  },
+  {
+    "id": 124,
+    "name": "Laundry Kiloan",
+    "category": "Usaha dan perdagangan",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 93915,
+    "props": [
+      "washer",
+      "iron",
+      "rack",
+      "basket"
+    ],
+    "sign": "CUCI LIPAT"
+  },
+  {
+    "id": 125,
+    "name": "Fotokopi dan Jilid",
+    "category": "Usaha dan perdagangan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 94646,
+    "props": [
+      "copier",
+      "computer",
+      "files",
+      "paper"
+    ],
+    "sign": "FOTOKOPI"
+  },
+  {
+    "id": 126,
+    "name": "Konter Pulsa",
+    "category": "Usaha dan perdagangan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 95377,
+    "props": [
+      "phone",
+      "shelf",
+      "computer",
+      "stool"
+    ],
+    "sign": "PULSA"
+  },
+  {
+    "id": 127,
+    "name": "Kios Buah Musiman",
+    "category": "Usaha dan perdagangan",
+    "kind": "stall",
+    "inside": false,
+    "seed": 96108,
+    "props": [
+      "fruitcart",
+      "scale",
+      "banana",
+      "basket"
+    ],
+    "sign": "BUAH SEGAR"
+  },
+  {
+    "id": 128,
+    "name": "Toko Roti Rumahan",
+    "category": "Usaha dan perdagangan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 96839,
+    "props": [
+      "bread",
+      "cook",
+      "pantry",
+      "chair"
+    ],
+    "sign": "ROTI PAGI"
+  },
+  {
+    "id": 129,
+    "name": "Pangkas Rambut",
+    "category": "Usaha dan perdagangan",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 97570,
+    "props": [
+      "barber",
+      "mirror",
+      "cabinet",
+      "stool"
+    ],
+    "sign": "PANGKAS"
+  },
+  {
+    "id": 130,
+    "name": "Lapak Buku Bekas",
+    "category": "Usaha dan perdagangan",
+    "kind": "street",
+    "inside": false,
+    "seed": 98301,
+    "props": [
+      "books",
+      "library",
+      "bench",
+      "crate"
+    ],
+    "sign": "BUKU BEKAS"
+  },
+  {
+    "id": 131,
+    "name": "Pasar Ikan Pagi",
+    "category": "Usaha dan perdagangan",
+    "kind": "market",
+    "inside": false,
+    "seed": 99032,
+    "props": [
+      "fish",
+      "scale",
+      "barrel",
+      "bucket"
+    ],
+    "sign": "IKAN SEGAR"
+  },
+  {
+    "id": 132,
+    "name": "Apotek Jaga Malam",
+    "category": "Usaha dan perdagangan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 99763,
+    "props": [
+      "meds",
+      "shelf",
+      "cabinet",
+      "plant"
+    ],
+    "sign": "APOTEK"
+  },
+  {
+    "id": 133,
+    "name": "Toko Bunga",
+    "category": "Usaha dan perdagangan",
+    "kind": "glass",
+    "inside": false,
+    "seed": 100494,
+    "props": [
+      "flowers",
+      "seeds",
+      "counter",
+      "basket"
+    ],
+    "sign": "BUNGA"
+  },
+  {
+    "id": 134,
+    "name": "Rumah Makan Padang",
+    "category": "Usaha dan perdagangan",
+    "kind": "iCanteen",
+    "inside": true,
+    "seed": 101225,
+    "props": [
+      "dishes",
+      "pantry",
+      "eat",
+      "stool"
+    ],
+    "sign": "SELERA"
+  },
+  {
+    "id": 135,
+    "name": "Toko Kaset dan Piringan",
+    "category": "Usaha dan perdagangan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 101956,
+    "props": [
+      "vinyl",
+      "speaker",
+      "guitar",
+      "case"
+    ],
+    "sign": "NADA"
+  },
+  {
+    "id": 136,
+    "name": "Kios Reparasi Jam",
+    "category": "Usaha dan perdagangan",
+    "kind": "iStudy",
+    "inside": true,
+    "seed": 102687,
+    "props": [
+      "clocks",
+      "tools",
+      "glasscase",
+      "chair"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Pasar Loak",
+    "category": "Usaha dan perdagangan",
+    "kind": "market",
+    "inside": false,
+    "seed": 103418,
+    "props": [
+      "chest",
+      "crt",
+      "radio",
+      "tire"
+    ],
+    "sign": "BARANG LAMA"
+  },
+  {
+    "id": 138,
+    "name": "Puskesmas Pembantu",
+    "category": "Fasilitas umum",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 104149,
+    "props": [
+      "clinic",
+      "meds",
+      "files",
+      "chair"
+    ],
+    "sign": "PUSTU"
+  },
+  {
+    "id": 139,
+    "name": "Kantor Desa",
+    "category": "Fasilitas umum",
+    "kind": "iOffice",
+    "inside": true,
+    "seed": 104880,
+    "props": [
+      "ledger",
+      "flag",
+      "cabinet",
+      "bench"
+    ],
+    "sign": "PELAYANAN"
+  },
+  {
+    "id": 140,
+    "name": "Ruang Tunggu Klinik",
+    "category": "Fasilitas umum",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 105611,
+    "props": [
+      "rows",
+      "plant",
+      "board",
+      "stool"
+    ],
+    "sign": "PENDAFTARAN"
+  },
+  {
+    "id": 141,
+    "name": "Perpustakaan Desa",
+    "category": "Fasilitas umum",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 106342,
+    "props": [
+      "read",
+      "library",
+      "library",
+      "books"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Kelas Sekolah Dasar",
+    "category": "Fasilitas umum",
+    "kind": "iClass",
+    "inside": true,
+    "seed": 107073,
+    "props": [
+      "school",
+      "flag",
+      "cabinet",
+      "bag"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Laboratorium Sekolah",
+    "category": "Fasilitas umum",
+    "kind": "iLab",
+    "inside": true,
+    "seed": 107804,
+    "props": [
+      "lab",
+      "shelf",
+      "board",
+      "stool"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Balai Pertemuan",
+    "category": "Fasilitas umum",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 108535,
+    "props": [
+      "podium",
+      "flag",
+      "speaker",
+      "rows"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Ruang Guru",
+    "category": "Fasilitas umum",
+    "kind": "iOffice",
+    "inside": true,
+    "seed": 109266,
+    "props": [
+      "meeting",
+      "files",
+      "board",
+      "plant"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Loket Pembayaran",
+    "category": "Fasilitas umum",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 109997,
+    "props": [
+      "ticket",
+      "files",
+      "chair",
+      "bench"
+    ],
+    "sign": "LOKET 01"
+  },
+  {
+    "id": 147,
+    "name": "Aula Serbaguna",
+    "category": "Fasilitas umum",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 110728,
+    "props": [
+      "rows",
+      "piano",
+      "speaker",
+      "chair"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Toilet Terminal",
+    "category": "Fasilitas umum",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 111459,
+    "props": [
+      "sink",
+      "bath",
+      "sign",
+      "bucket"
+    ],
+    "sign": "TOILET"
+  },
+  {
+    "id": 149,
+    "name": "Ruang UKS",
+    "category": "Fasilitas umum",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 112190,
+    "props": [
+      "cot",
+      "meds",
+      "scale",
+      "chair"
+    ],
+    "sign": "UKS"
+  },
+  {
+    "id": 150,
+    "name": "Bengkel Las",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "shed",
+    "inside": false,
+    "seed": 112921,
+    "props": [
+      "tools",
+      "motor",
+      "tank",
+      "wire"
+    ],
+    "sign": "BENGKEL LAS"
+  },
+  {
+    "id": 151,
+    "name": "Servis Elektronik",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 113652,
+    "props": [
+      "repair",
+      "crt",
+      "shelf",
+      "case"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Penjahit Pasar",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 114383,
+    "props": [
+      "sewing",
+      "costume",
+      "cloth",
+      "basket"
+    ],
+    "sign": "MODISTE"
+  },
+  {
+    "id": 153,
+    "name": "Bengkel Motor",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "shed",
+    "inside": false,
+    "seed": 115114,
+    "props": [
+      "bike",
+      "tire",
+      "tools",
+      "barrel"
+    ],
+    "sign": "SERVIS"
+  },
+  {
+    "id": 154,
+    "name": "Bengkel Sepeda",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "shed",
+    "inside": false,
+    "seed": 115845,
+    "props": [
+      "cycle",
+      "tools",
+      "tire",
+      "basket"
+    ],
+    "sign": "SEPEDA"
+  },
+  {
+    "id": 155,
+    "name": "Pengrajin Gerabah",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "shed",
+    "inside": false,
+    "seed": 116576,
+    "props": [
+      "pottery",
+      "jar",
+      "shelf",
+      "bucket"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Bengkel Mebel",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 117307,
+    "props": [
+      "work",
+      "wood",
+      "ladder",
+      "stool"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Studio Sablon",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "iLoft",
+    "inside": true,
+    "seed": 118038,
+    "props": [
+      "print",
+      "rack",
+      "canvas",
+      "paint"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Rumah Pembuat Wayang",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 118769,
+    "props": [
+      "puppet",
+      "tools",
+      "mask",
+      "stool"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Ruang Cuci Foto",
+    "category": "Bengkel dan pekerjaan",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 119500,
+    "props": [
+      "photo",
+      "rack",
+      "camera",
+      "bucket"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Lorong Kos",
+    "category": "Ruang peralihan",
+    "kind": "iCorridor",
+    "inside": true,
+    "seed": 120231,
+    "props": [
+      "doors",
+      "rack",
+      "plant",
+      "shoes"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Tangga Belakang",
+    "category": "Ruang peralihan",
+    "kind": "iStair",
+    "inside": true,
+    "seed": 120962,
+    "props": [
+      "stairs",
+      "ladder",
+      "box",
+      "bucket"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Balkon Apartemen",
+    "category": "Ruang peralihan",
+    "kind": "iBalcony",
+    "inside": true,
+    "seed": 121693,
+    "props": [
+      "tea",
+      "plant",
+      "cloth",
+      "stool"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Teras Malam Hujan",
+    "category": "Ruang peralihan",
+    "kind": "porch",
+    "inside": false,
+    "seed": 122424,
+    "props": [
+      "bench",
+      "plant",
+      "cloth",
+      "sandals"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Gang Samping Rumah",
+    "category": "Ruang peralihan",
+    "kind": "alley",
+    "inside": false,
+    "seed": 123155,
+    "props": [
+      "bike",
+      "barrel",
+      "cloth",
+      "bucket"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Lorong Rumah Sakit",
+    "category": "Ruang peralihan",
+    "kind": "iWard",
+    "inside": true,
+    "seed": 123886,
+    "props": [
+      "stretcher",
+      "trolley",
+      "doors",
+      "chair"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Selasar Sekolah",
+    "category": "Ruang peralihan",
+    "kind": "iCorridor",
+    "inside": true,
+    "seed": 124617,
+    "props": [
+      "board",
+      "bench",
+      "doors",
+      "bag"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Lobi Lift",
+    "category": "Ruang peralihan",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 125348,
+    "props": [
+      "lift",
+      "plant",
+      "sign",
+      "luggage"
+    ],
+    "sign": "LANTAI 3"
+  },
+  {
+    "id": 168,
+    "name": "Beranda Kayu",
+    "category": "Ruang peralihan",
+    "kind": "porch",
+    "inside": false,
+    "seed": 126079,
+    "props": [
+      "swing",
+      "flowers",
+      "radio",
+      "sandals"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Pintu Belakang Dapur",
+    "category": "Ruang peralihan",
+    "kind": "iUtility",
+    "inside": true,
+    "seed": 126810,
+    "props": [
+      "door",
+      "pantry",
+      "mop",
+      "bucket"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Rumah Pompa",
+    "category": "Lokasi terpencil",
+    "kind": "shed",
+    "inside": false,
+    "seed": 127541,
+    "props": [
+      "pump",
+      "tank",
+      "barrel",
+      "tools"
+    ],
+    "sign": "POMPA 03"
+  },
+  {
+    "id": 171,
+    "name": "Gardu Listrik Kebun",
+    "category": "Lokasi terpencil",
+    "kind": "lot",
+    "inside": false,
+    "seed": 128272,
+    "props": [
+      "power",
+      "sign",
+      "tree",
+      "wire"
+    ],
+    "sign": "TEGANGAN TINGGI"
+  },
+  {
+    "id": 172,
+    "name": "Pondok Pemancing",
+    "category": "Lokasi terpencil",
+    "kind": "kali",
+    "inside": false,
+    "seed": 129003,
+    "props": [
+      "fish",
+      "bench",
+      "netfish",
+      "bucket"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Dermaga Kayu",
+    "category": "Lokasi terpencil",
+    "kind": "river",
+    "inside": false,
+    "seed": 129734,
+    "props": [
+      "pier",
+      "boat",
+      "hut",
+      "crate"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Pos Penjaga Bendungan",
+    "category": "Lokasi terpencil",
+    "kind": "dam",
+    "inside": false,
+    "seed": 130465,
+    "props": [
+      "kiosk",
+      "barrier",
+      "pump",
+      "bench"
+    ],
+    "sign": "BENDUNG"
+  },
+  {
+    "id": 175,
+    "name": "Menara Pengawas",
+    "category": "Lokasi terpencil",
+    "kind": "trail",
+    "inside": false,
+    "seed": 131196,
+    "props": [
+      "tower",
+      "sign",
+      "fallen",
+      "logs"
+    ],
+    "sign": "POS 7"
+  },
+  {
+    "id": 176,
+    "name": "Gubuk Lereng Bukit",
+    "category": "Lokasi terpencil",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 131927,
+    "props": [
+      "hut",
+      "wood",
+      "banana",
+      "basket"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Stasiun Cuaca",
+    "category": "Lokasi terpencil",
+    "kind": "lot",
+    "inside": false,
+    "seed": 132658,
+    "props": [
+      "weather",
+      "tower",
+      "cabinet",
+      "case"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Shelter Pendakian",
+    "category": "Lokasi terpencil",
+    "kind": "camp",
+    "inside": false,
+    "seed": 133389,
+    "props": [
+      "tent",
+      "sign",
+      "rock",
+      "fire"
+    ],
+    "sign": "POS II"
+  },
+  {
+    "id": 179,
+    "name": "Rumah Perahu",
+    "category": "Lokasi terpencil",
+    "kind": "pond",
+    "inside": false,
+    "seed": 134120,
+    "props": [
+      "boat",
+      "pier",
+      "netfish",
+      "bucket"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Dusun Akar Mati",
+    "category": "Desa mati",
+    "kind": "ruin",
+    "inside": false,
+    "seed": 134851,
+    "props": [
+      "wreck",
+      "banyan",
+      "well",
+      "rubble"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Kampung Genteng Runtuh",
+    "category": "Desa mati",
+    "kind": "ruin",
+    "inside": false,
+    "seed": 135582,
+    "props": [
+      "wreck",
+      "wreck",
+      "cart",
+      "tile"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Desa Kabut Lereng",
+    "category": "Desa mati",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 136313,
+    "props": [
+      "broken",
+      "fallen",
+      "wreck",
+      "cairn"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "Kampung Bekas Banjir",
+    "category": "Desa mati",
+    "kind": "flood",
+    "inside": false,
+    "seed": 137044,
+    "props": [
+      "broken",
+      "boat",
+      "barrel",
+      "crate"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Permukiman Terendam",
+    "category": "Desa mati",
+    "kind": "flood",
+    "inside": false,
+    "seed": 137775,
+    "props": [
+      "wreck",
+      "banana",
+      "gate",
+      "boat"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Dusun Tanpa Listrik",
+    "category": "Desa mati",
+    "kind": "ruin",
+    "inside": false,
+    "seed": 138506,
+    "props": [
+      "broken",
+      "wood",
+      "scare",
+      "candle"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Kampung Sulur Hijau",
+    "category": "Desa mati",
+    "kind": "ruin",
+    "inside": false,
+    "seed": 139237,
+    "props": [
+      "gate",
+      "wreck",
+      "banyan",
+      "moss"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Perumahan Mangkrak",
+    "category": "Desa mati",
+    "kind": "lot",
+    "inside": false,
+    "seed": 139968,
+    "props": [
+      "frame",
+      "frame",
+      "barrier",
+      "rubble"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "Desa Tahun 1976",
+    "category": "Desa mati",
+    "kind": "yard",
+    "inside": false,
+    "seed": 140699,
+    "props": [
+      "broken",
+      "cycle",
+      "crt",
+      "news"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Dusun Bekas Longsor",
+    "category": "Desa mati",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 141430,
+    "props": [
+      "wreck",
+      "rock",
+      "broken",
+      "stone"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Jalan Desa yang Hilang",
+    "category": "Desa mati",
+    "kind": "road",
+    "inside": false,
+    "seed": 142161,
+    "props": [
+      "gate",
+      "fallen",
+      "wreck",
+      "logs"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Bale Ronda Roboh",
+    "category": "Desa mati",
+    "kind": "ronda",
+    "inside": false,
+    "seed": 142892,
+    "props": [
+      "radio",
+      "gong",
+      "wood",
+      "tile"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Dapur Rumah Terakhir",
+    "category": "Desa mati",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 143623,
+    "props": [
+      "stove",
+      "doors",
+      "jar",
+      "rubble"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Reruntuhan Rumah Lurah",
+    "category": "Desa mati",
+    "kind": "home",
+    "inside": false,
+    "seed": 144354,
+    "props": [
+      "files",
+      "flag",
+      "wreck",
+      "rubble"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Lapangan Sunyi",
+    "category": "Desa mati",
+    "kind": "court",
+    "inside": false,
+    "seed": 145085,
+    "props": [
+      "net",
+      "wreck",
+      "swing",
+      "tire"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Kampung Dinding Arang",
+    "category": "Desa mati",
+    "kind": "burn",
+    "inside": false,
+    "seed": 145816,
+    "props": [
+      "wreck",
+      "fallen",
+      "frame",
+      "logs"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Lumbung yang Jebol",
+    "category": "Desa mati",
+    "kind": "barn",
+    "inside": false,
+    "seed": 146547,
+    "props": [
+      "sacks",
+      "scare",
+      "broken",
+      "tile"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Desa di Dalam Hutan Bambu",
+    "category": "Desa mati",
+    "kind": "bamboo",
+    "inside": false,
+    "seed": 147278,
+    "props": [
+      "broken",
+      "gate",
+      "well",
+      "moss"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Pasar Desa Terlupakan",
+    "category": "Desa mati",
+    "kind": "market",
+    "inside": false,
+    "seed": 148009,
+    "props": [
+      "cart",
+      "stall",
+      "wreck",
+      "crate"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Kamar di Rumah Ambruk",
+    "category": "Desa mati",
+    "kind": "iAttic",
+    "inside": true,
+    "seed": 148740,
+    "props": [
+      "netbed",
+      "chest",
+      "portrait",
+      "rubble"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "Masjid Limasan Tiga Susun",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "mosque",
+    "inside": false,
+    "seed": 149471,
+    "props": [
+      "porch",
+      "drum",
+      "tower",
+      "sandals"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Musala Pematang Sawah",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "prayer",
+    "inside": false,
+    "seed": 150202,
+    "props": [
+      "mat",
+      "drum",
+      "rice",
+      "sandals"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Masjid Tepi Hutan",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "mosque",
+    "inside": false,
+    "seed": 150933,
+    "props": [
+      "porch",
+      "bamboo",
+      "well",
+      "plant"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Ruang Salat Tiang Jati",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "iMosque",
+    "inside": true,
+    "seed": 151664,
+    "props": [
+      "mihrab",
+      "drum",
+      "library",
+      "mat"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Serambi Masjid Selepas Isya",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "veranda",
+    "inside": false,
+    "seed": 152395,
+    "props": [
+      "drum",
+      "bench",
+      "plant",
+      "sandals"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Tempat Wudu Batu",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "wash",
+    "inside": false,
+    "seed": 153126,
+    "props": [
+      "taps",
+      "towel",
+      "plant",
+      "bucket"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Langgar Kayu Desa",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "prayer",
+    "inside": false,
+    "seed": 153857,
+    "props": [
+      "drum",
+      "banana",
+      "bench",
+      "sandals"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Pesantren Halaman Dalam",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "balai",
+    "inside": false,
+    "seed": 154588,
+    "props": [
+      "read",
+      "rack",
+      "flag",
+      "shoes"
+    ],
+    "sign": "PESANTREN"
+  },
+  {
+    "id": 208,
+    "name": "Gereja Tua Bukit",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "church",
+    "inside": false,
+    "seed": 155319,
+    "props": [
+      "doors",
+      "tree",
+      "flowers",
+      "bench"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Pura di Pelataran Batu",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "temple",
+    "inside": false,
+    "seed": 156050,
+    "props": [
+      "shrine",
+      "split",
+      "banyan",
+      "flowers"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Kelenteng Lentera Merah",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "pagoda",
+    "inside": false,
+    "seed": 156781,
+    "props": [
+      "incense",
+      "lampion",
+      "gate",
+      "pot"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Pertapaan Bukit Kapur",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "cave",
+    "inside": false,
+    "seed": 157512,
+    "props": [
+      "mat",
+      "rock",
+      "fern",
+      "candle"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Ruang Doa Kapel",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "iChapel",
+    "inside": true,
+    "seed": 158243,
+    "props": [
+      "altar",
+      "flowers",
+      "piano",
+      "rows"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "Perpustakaan Pesantren",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 158974,
+    "props": [
+      "read",
+      "library",
+      "rack",
+      "mat"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Pendopo Hening",
+    "category": "Tempat ibadah dan spiritual",
+    "kind": "balai",
+    "inside": false,
+    "seed": 159705,
+    "props": [
+      "mat",
+      "tree",
+      "pond",
+      "pot"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Sesajen di Bawah Beringin",
+    "category": "Ritual dan folklor",
+    "kind": "grove",
+    "inside": false,
+    "seed": 160436,
+    "props": [
+      "banyan",
+      "torch",
+      "rock",
+      "offering"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Simpang Bunga Tabur",
+    "category": "Ritual dan folklor",
+    "kind": "road",
+    "inside": false,
+    "seed": 161167,
+    "props": [
+      "offering",
+      "tree",
+      "sign",
+      "petals"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Mata Air Keramat",
+    "category": "Ritual dan folklor",
+    "kind": "pond",
+    "inside": false,
+    "seed": 161898,
+    "props": [
+      "spring",
+      "banyan",
+      "rock",
+      "pot"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Sendang Tersembunyi",
+    "category": "Ritual dan folklor",
+    "kind": "pond",
+    "inside": false,
+    "seed": 162629,
+    "props": [
+      "steps",
+      "bamboo",
+      "torch",
+      "flowers"
+    ]
+  },
+  {
+    "id": 219,
+    "name": "Batu Berselimut Kain",
+    "category": "Ritual dan folklor",
+    "kind": "grove",
+    "inside": false,
+    "seed": 163360,
+    "props": [
+      "monolith",
+      "fern",
+      "tree",
+      "incense"
+    ]
+  },
+  {
+    "id": 220,
+    "name": "Rumah Peramu Tradisional",
+    "category": "Ritual dan folklor",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 164091,
+    "props": [
+      "herbs",
+      "shelf",
+      "jar",
+      "offering"
+    ]
+  },
+  {
+    "id": 221,
+    "name": "Kamar Pusaka",
+    "category": "Ritual dan folklor",
+    "kind": "iStudy",
+    "inside": true,
+    "seed": 164822,
+    "props": [
+      "chest",
+      "mask",
+      "puppet",
+      "incense"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Pendopo Upacara",
+    "category": "Ritual dan folklor",
+    "kind": "balai",
+    "inside": false,
+    "seed": 165553,
+    "props": [
+      "feast",
+      "drum",
+      "gong",
+      "petals"
+    ]
+  },
+  {
+    "id": 223,
+    "name": "Gua Pertapaan",
+    "category": "Ritual dan folklor",
+    "kind": "cave",
+    "inside": false,
+    "seed": 166284,
+    "props": [
+      "incense",
+      "torch",
+      "pot",
+      "mat"
+    ]
+  },
+  {
+    "id": 224,
+    "name": "Sumur Berpagar Bambu",
+    "category": "Ritual dan folklor",
+    "kind": "bamboo",
+    "inside": false,
+    "seed": 167015,
+    "props": [
+      "well",
+      "fence",
+      "torch",
+      "offering"
+    ]
+  },
+  {
+    "id": 225,
+    "name": "Jembatan Pantangan",
+    "category": "Ritual dan folklor",
+    "kind": "river",
+    "inside": false,
+    "seed": 167746,
+    "props": [
+      "bridge",
+      "cloth",
+      "banyan",
+      "petals"
+    ]
+  },
+  {
+    "id": 226,
+    "name": "Petilasan di Tengah Hutan",
+    "category": "Ritual dan folklor",
+    "kind": "grove",
+    "inside": false,
+    "seed": 168477,
+    "props": [
+      "shrine",
+      "rock",
+      "cairn",
+      "incense"
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Pelataran Seribu Lilin",
+    "category": "Ritual dan folklor",
+    "kind": "lot",
+    "inside": false,
+    "seed": 169208,
+    "props": [
+      "circle",
+      "torch",
+      "shrine",
+      "candle"
+    ]
+  },
+  {
+    "id": 228,
+    "name": "Persembahan Pantai Selatan",
+    "category": "Ritual dan folklor",
+    "kind": "beach",
+    "inside": false,
+    "seed": 169939,
+    "props": [
+      "feast",
+      "palm",
+      "rock",
+      "petals"
+    ]
+  },
+  {
+    "id": 229,
+    "name": "Rias Cermin Antik",
+    "category": "Ritual dan folklor",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 170670,
+    "props": [
+      "mirror",
+      "costume",
+      "chest",
+      "incense"
+    ]
+  },
+  {
+    "id": 230,
+    "name": "Sanggar Topeng Kayu",
+    "category": "Ritual dan folklor",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 171401,
+    "props": [
+      "mask",
+      "puppet",
+      "drum",
+      "stool"
+    ]
+  },
+  {
+    "id": 231,
+    "name": "Rumah Dupa",
+    "category": "Ritual dan folklor",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 172132,
+    "props": [
+      "incense",
+      "herbs",
+      "cabinet",
+      "pot"
+    ]
+  },
+  {
+    "id": 232,
+    "name": "Pohon Pita Merah",
+    "category": "Ritual dan folklor",
+    "kind": "grove",
+    "inside": false,
+    "seed": 172863,
+    "props": [
+      "ribbon",
+      "rock",
+      "lampion",
+      "petals"
+    ]
+  },
+  {
+    "id": 233,
+    "name": "Kamar Wayang Tengah Malam",
+    "category": "Ritual dan folklor",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 173594,
+    "props": [
+      "puppet",
+      "gong",
+      "mask",
+      "candle"
+    ]
+  },
+  {
+    "id": 234,
+    "name": "Pelataran Kendi Tua",
+    "category": "Ritual dan folklor",
+    "kind": "temple",
+    "inside": false,
+    "seed": 174325,
+    "props": [
+      "pottery",
+      "gate",
+      "banyan",
+      "incense"
+    ]
+  },
+  {
+    "id": 235,
+    "name": "TPU Kampung Kamboja",
+    "category": "Pemakaman",
+    "kind": "cemetery",
+    "inside": false,
+    "seed": 175056,
+    "props": [
+      "grave",
+      "gate",
+      "tree",
+      "petals"
+    ]
+  },
+  {
+    "id": 236,
+    "name": "Makam Keluarga di Pekarangan",
+    "category": "Pemakaman",
+    "kind": "yard",
+    "inside": false,
+    "seed": 175787,
+    "props": [
+      "grave",
+      "banana",
+      "fence",
+      "flowers"
+    ]
+  },
+  {
+    "id": 237,
+    "name": "Nisan Tertutup Akar",
+    "category": "Pemakaman",
+    "kind": "cemetery",
+    "inside": false,
+    "seed": 176518,
+    "props": [
+      "banyan",
+      "grave",
+      "rock",
+      "moss"
+    ]
+  },
+  {
+    "id": 238,
+    "name": "Permakaman Kolonial",
+    "category": "Pemakaman",
+    "kind": "graveyard",
+    "inside": false,
+    "seed": 177249,
+    "props": [
+      "crossgrave",
+      "tree",
+      "arch",
+      "bench"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "Makam di Hutan",
+    "category": "Pemakaman",
+    "kind": "grove",
+    "inside": false,
+    "seed": 177980,
+    "props": [
+      "grave",
+      "bamboo",
+      "fern",
+      "petals"
+    ]
+  },
+  {
+    "id": 240,
+    "name": "Pemakaman Lereng",
+    "category": "Pemakaman",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 178711,
+    "props": [
+      "grave",
+      "grave",
+      "tree",
+      "cairn"
+    ]
+  },
+  {
+    "id": 241,
+    "name": "Rumah Penjaga Makam",
+    "category": "Pemakaman",
+    "kind": "home",
+    "inside": false,
+    "seed": 179442,
+    "props": [
+      "tools",
+      "grave",
+      "tree",
+      "bucket"
+    ]
+  },
+  {
+    "id": 242,
+    "name": "Jalan Menuju Pemakaman",
+    "category": "Pemakaman",
+    "kind": "trail",
+    "inside": false,
+    "seed": 180173,
+    "props": [
+      "gate",
+      "grave",
+      "grave",
+      "sign"
+    ],
+    "sign": "PEMAKAMAN"
+  },
+  {
+    "id": 243,
+    "name": "Gapura Makam Kuno",
+    "category": "Pemakaman",
+    "kind": "cemetery",
+    "inside": false,
+    "seed": 180904,
+    "props": [
+      "split",
+      "banyan",
+      "torch",
+      "flowers"
+    ]
+  },
+  {
+    "id": 244,
+    "name": "Makam Tergenang",
+    "category": "Pemakaman",
+    "kind": "flood",
+    "inside": false,
+    "seed": 181635,
+    "props": [
+      "grave",
+      "tree",
+      "grave",
+      "boat"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "Mausoleum Bukit",
+    "category": "Pemakaman",
+    "kind": "graveyard",
+    "inside": false,
+    "seed": 182366,
+    "props": [
+      "tomb",
+      "crossgrave",
+      "flowers",
+      "stone"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Makam Pesisir",
+    "category": "Pemakaman",
+    "kind": "beach",
+    "inside": false,
+    "seed": 183097,
+    "props": [
+      "grave",
+      "palm",
+      "fence",
+      "petals"
+    ]
+  },
+  {
+    "id": 247,
+    "name": "Rumah Jawa 1950-an",
+    "category": "Indonesia tempo dulu",
+    "kind": "joglo",
+    "inside": false,
+    "seed": 183828,
+    "props": [
+      "visitor",
+      "cycle",
+      "jar",
+      "sandals"
+    ]
+  },
+  {
+    "id": 248,
+    "name": "Vila Kolonial",
+    "category": "Indonesia tempo dulu",
+    "kind": "mansion",
+    "inside": false,
+    "seed": 184559,
+    "props": [
+      "porch",
+      "flowers",
+      "cycle",
+      "bench"
+    ]
+  },
+  {
+    "id": 249,
+    "name": "Rumah Panggung Sungai",
+    "category": "Indonesia tempo dulu",
+    "kind": "stilt",
+    "inside": false,
+    "seed": 185290,
+    "props": [
+      "porch",
+      "boat",
+      "banana",
+      "basket"
+    ]
+  },
+  {
+    "id": 250,
+    "name": "Televisi Tabung 1986",
+    "category": "Indonesia tempo dulu",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 186021,
+    "props": [
+      "crt",
+      "couch",
+      "radio",
+      "news"
+    ]
+  },
+  {
+    "id": 251,
+    "name": "Kamar Kelambu Putih",
+    "category": "Indonesia tempo dulu",
+    "kind": "iRoom",
+    "inside": true,
+    "seed": 186752,
+    "props": [
+      "netbed",
+      "mirror",
+      "chest",
+      "sandals"
+    ]
+  },
+  {
+    "id": 252,
+    "name": "Dapur Tungku Tanah",
+    "category": "Indonesia tempo dulu",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 187483,
+    "props": [
+      "stove",
+      "wood",
+      "pantry",
+      "pottery"
+    ]
+  },
+  {
+    "id": 253,
+    "name": "Warung Tahun 1982",
+    "category": "Indonesia tempo dulu",
+    "kind": "stall",
+    "inside": false,
+    "seed": 188214,
+    "props": [
+      "coffee",
+      "news",
+      "cycle",
+      "crate"
+    ],
+    "sign": "WARUNG SARI"
+  },
+  {
+    "id": 254,
+    "name": "Bioskop Rakyat",
+    "category": "Indonesia tempo dulu",
+    "kind": "cinema",
+    "inside": false,
+    "seed": 188945,
+    "props": [
+      "ticket",
+      "poster",
+      "cycle",
+      "bench"
+    ],
+    "sign": "BIOSKOP RIA"
+  },
+  {
+    "id": 255,
+    "name": "Wartel Tiga Bilik",
+    "category": "Indonesia tempo dulu",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 189676,
+    "props": [
+      "phones",
+      "counter",
+      "files",
+      "stool"
+    ],
+    "sign": "WARTEL"
+  },
+  {
+    "id": 256,
+    "name": "Studio Foto Analog",
+    "category": "Indonesia tempo dulu",
+    "kind": "iLoft",
+    "inside": true,
+    "seed": 190407,
+    "props": [
+      "camera",
+      "costume",
+      "portrait",
+      "chair"
+    ]
+  },
+  {
+    "id": 257,
+    "name": "Kantor Lurah 1965",
+    "category": "Indonesia tempo dulu",
+    "kind": "iOffice",
+    "inside": true,
+    "seed": 191138,
+    "props": [
+      "type",
+      "flag",
+      "files",
+      "bench"
+    ],
+    "sign": "KELURAHAN"
+  },
+  {
+    "id": 258,
+    "name": "Stasiun Uap",
+    "category": "Indonesia tempo dulu",
+    "kind": "station",
+    "inside": false,
+    "seed": 191869,
+    "props": [
+      "ticket",
+      "clock",
+      "luggage",
+      "cycle"
+    ],
+    "sign": "PURWASARI"
+  },
+  {
+    "id": 259,
+    "name": "Penginapan 1974",
+    "category": "Indonesia tempo dulu",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 192600,
+    "props": [
+      "reception",
+      "clock",
+      "couch",
+      "luggage"
+    ],
+    "sign": "WISMA ASRI"
+  },
+  {
+    "id": 260,
+    "name": "Toko Obat Tradisional",
+    "category": "Indonesia tempo dulu",
+    "kind": "iShop",
+    "inside": true,
+    "seed": 193331,
+    "props": [
+      "herbs",
+      "meds",
+      "jar",
+      "stool"
+    ],
+    "sign": "JAMU"
+  },
+  {
+    "id": 261,
+    "name": "Salon Gramofon",
+    "category": "Indonesia tempo dulu",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 194062,
+    "props": [
+      "gram",
+      "piano",
+      "couch",
+      "album"
+    ]
+  },
+  {
+    "id": 262,
+    "name": "Gudang Film Seluloid",
+    "category": "Indonesia tempo dulu",
+    "kind": "iStore",
+    "inside": true,
+    "seed": 194793,
+    "props": [
+      "projector",
+      "cabinet",
+      "vinyl",
+      "case"
+    ]
+  },
+  {
+    "id": 263,
+    "name": "Kelas Papan Tulis Kapur",
+    "category": "Indonesia tempo dulu",
+    "kind": "iWood",
+    "inside": true,
+    "seed": 195524,
+    "props": [
+      "school",
+      "books",
+      "flag",
+      "stool"
+    ]
+  },
+  {
+    "id": 264,
+    "name": "Rumah Batik",
+    "category": "Indonesia tempo dulu",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 196255,
+    "props": [
+      "batik",
+      "cloth",
+      "rack",
+      "pot"
+    ]
+  },
+  {
+    "id": 265,
+    "name": "Tukang Sol Sepatu",
+    "category": "Indonesia tempo dulu",
+    "kind": "porch",
+    "inside": false,
+    "seed": 196986,
+    "props": [
+      "work",
+      "rack",
+      "cycle",
+      "shoes"
+    ],
+    "sign": "SOL SEPATU"
+  },
+  {
+    "id": 266,
+    "name": "Kantor Pos Lama",
+    "category": "Indonesia tempo dulu",
+    "kind": "iOffice",
+    "inside": true,
+    "seed": 197717,
+    "props": [
+      "parcel",
+      "type",
+      "cabinet",
+      "bag"
+    ],
+    "sign": "KANTOR POS"
+  },
+  {
+    "id": 267,
+    "name": "Rumah Sakit Lama",
+    "category": "Bangunan terbengkalai",
+    "kind": "iWard",
+    "inside": true,
+    "seed": 198448,
+    "props": [
+      "stretcher",
+      "meds",
+      "trolley",
+      "rubble"
+    ]
+  },
+  {
+    "id": 268,
+    "name": "Sekolah Tanpa Murid",
+    "category": "Bangunan terbengkalai",
+    "kind": "iClass",
+    "inside": true,
+    "seed": 199179,
+    "props": [
+      "school",
+      "cabinet",
+      "board",
+      "bag"
+    ]
+  },
+  {
+    "id": 269,
+    "name": "Pabrik Gula",
+    "category": "Bangunan terbengkalai",
+    "kind": "factory",
+    "inside": false,
+    "seed": 199910,
+    "props": [
+      "motor",
+      "tower",
+      "barrel",
+      "rubble"
+    ]
+  },
+  {
+    "id": 270,
+    "name": "Hotel Terakhir",
+    "category": "Bangunan terbengkalai",
+    "kind": "iHall",
+    "inside": true,
+    "seed": 200641,
+    "props": [
+      "reception",
+      "lift",
+      "couch",
+      "luggage"
+    ],
+    "sign": "HOTEL SURYA"
+  },
+  {
+    "id": 271,
+    "name": "Sanatorium Pegunungan",
+    "category": "Bangunan terbengkalai",
+    "kind": "iWard",
+    "inside": true,
+    "seed": 201372,
+    "props": [
+      "cot",
+      "stretcher",
+      "medicine",
+      "chair"
+    ]
+  },
+  {
+    "id": 272,
+    "name": "Bioskop Mati",
+    "category": "Bangunan terbengkalai",
+    "kind": "iTheatre",
+    "inside": true,
+    "seed": 202103,
+    "props": [
+      "screen",
+      "speaker",
+      "projector",
+      "rows"
+    ]
+  },
+  {
+    "id": 273,
+    "name": "Panti Asuhan",
+    "category": "Bangunan terbengkalai",
+    "kind": "iDorm",
+    "inside": true,
+    "seed": 202834,
+    "props": [
+      "cot",
+      "toys",
+      "bunk",
+      "ball"
+    ]
+  },
+  {
+    "id": 274,
+    "name": "Gudang Perkebunan",
+    "category": "Bangunan terbengkalai",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 203565,
+    "props": [
+      "sacks",
+      "tools",
+      "cart",
+      "crate"
+    ]
+  },
+  {
+    "id": 275,
+    "name": "Stasiun Nonaktif",
+    "category": "Bangunan terbengkalai",
+    "kind": "station",
+    "inside": false,
+    "seed": 204296,
+    "props": [
+      "bench",
+      "clock",
+      "signal",
+      "luggage"
+    ],
+    "sign": "KEDUNGSARI"
+  },
+  {
+    "id": 276,
+    "name": "Kolam Renang Berlumut",
+    "category": "Bangunan terbengkalai",
+    "kind": "poolside",
+    "inside": false,
+    "seed": 205027,
+    "props": [
+      "poolwater",
+      "ladder",
+      "bench",
+      "moss"
+    ]
+  },
+  {
+    "id": 277,
+    "name": "Mal Tutup Selamanya",
+    "category": "Bangunan terbengkalai",
+    "kind": "iMall",
+    "inside": true,
+    "seed": 205758,
+    "props": [
+      "lift",
+      "kiosk",
+      "plant",
+      "rubble"
+    ]
+  },
+  {
+    "id": 278,
+    "name": "Taman Bermain Karat",
+    "category": "Bangunan terbengkalai",
+    "kind": "park",
+    "inside": false,
+    "seed": 206489,
+    "props": [
+      "carousel",
+      "swing",
+      "kiosk",
+      "tire"
+    ]
+  },
+  {
+    "id": 279,
+    "name": "Asrama Kosong",
+    "category": "Bangunan terbengkalai",
+    "kind": "iDorm",
+    "inside": true,
+    "seed": 207220,
+    "props": [
+      "bunk",
+      "bunk",
+      "locker",
+      "shoes"
+    ]
+  },
+  {
+    "id": 280,
+    "name": "Terowongan Rel Mati",
+    "category": "Bangunan terbengkalai",
+    "kind": "tunnel",
+    "inside": false,
+    "seed": 207951,
+    "props": [
+      "signal",
+      "barrel",
+      "moss",
+      "rubble"
+    ]
+  },
+  {
+    "id": 281,
+    "name": "Vila Terakhir di Bukit",
+    "category": "Bangunan terbengkalai",
+    "kind": "mansion",
+    "inside": false,
+    "seed": 208682,
+    "props": [
+      "couch",
+      "tree",
+      "wreck",
+      "tile"
+    ]
+  },
+  {
+    "id": 282,
+    "name": "Ruang Operasi Lama",
+    "category": "Bangunan terbengkalai",
+    "kind": "iTile",
+    "inside": true,
+    "seed": 209413,
+    "props": [
+      "surgery",
+      "trolley",
+      "medicine",
+      "wire"
+    ]
+  },
+  {
+    "id": 283,
+    "name": "Pabrik Tekstil",
+    "category": "Bangunan terbengkalai",
+    "kind": "iShed",
+    "inside": true,
+    "seed": 210144,
+    "props": [
+      "sewing",
+      "motor",
+      "cloth",
+      "barrel"
+    ]
+  },
+  {
+    "id": 284,
+    "name": "Menara Air Terbengkalai",
+    "category": "Bangunan terbengkalai",
+    "kind": "lot",
+    "inside": false,
+    "seed": 210875,
+    "props": [
+      "tower",
+      "tank",
+      "tree",
+      "rubble"
+    ]
+  },
+  {
+    "id": 285,
+    "name": "Rumah Kaca Pecah",
+    "category": "Bangunan terbengkalai",
+    "kind": "glass",
+    "inside": false,
+    "seed": 211606,
+    "props": [
+      "seeds",
+      "ladder",
+      "plant",
+      "moss"
+    ]
+  },
+  {
+    "id": 286,
+    "name": "Aula Pertunjukan Tua",
+    "category": "Bangunan terbengkalai",
+    "kind": "iTheatre",
+    "inside": true,
+    "seed": 212337,
+    "props": [
+      "band",
+      "curtain",
+      "piano",
+      "rows"
+    ]
+  },
+  {
+    "id": 287,
+    "name": "Lorong yang Terus Memanjang",
+    "category": "Lokasi ganjil",
+    "kind": "iLong",
+    "inside": true,
+    "seed": 213068,
+    "props": [
+      "doors",
+      "portrait",
+      "mirror",
+      "shoes"
+    ]
+  },
+  {
+    "id": 288,
+    "name": "Desa Pintu Terbuka",
+    "category": "Lokasi ganjil",
+    "kind": "ruin",
+    "inside": false,
+    "seed": 213799,
+    "props": [
+      "door",
+      "broken",
+      "door",
+      "chair"
+    ]
+  },
+  {
+    "id": 289,
+    "name": "Rumah Tanpa Jendela",
+    "category": "Lokasi ganjil",
+    "kind": "blind",
+    "inside": false,
+    "seed": 214530,
+    "props": [
+      "door",
+      "tree",
+      "barrel",
+      "sandals"
+    ]
+  },
+  {
+    "id": 290,
+    "name": "Pasar Malam Tanpa Pembeli",
+    "category": "Lokasi ganjil",
+    "kind": "fair",
+    "inside": false,
+    "seed": 215261,
+    "props": [
+      "carousel",
+      "stall",
+      "lampion",
+      "crate"
+    ]
+  },
+  {
+    "id": 291,
+    "name": "Ruang Berselubung Putih",
+    "category": "Lokasi ganjil",
+    "kind": "iWide",
+    "inside": true,
+    "seed": 215992,
+    "props": [
+      "shroud",
+      "shroud",
+      "shroud",
+      "candle"
+    ]
+  },
+  {
+    "id": 292,
+    "name": "Kamar Jam Berhenti",
+    "category": "Lokasi ganjil",
+    "kind": "iDark",
+    "inside": true,
+    "seed": 216723,
+    "props": [
+      "clocks",
+      "clock",
+      "clocks",
+      "stool"
+    ]
+  },
+  {
+    "id": 293,
+    "name": "Jalan yang Kembali",
+    "category": "Lokasi ganjil",
+    "kind": "road",
+    "inside": false,
+    "seed": 217454,
+    "props": [
+      "sign",
+      "gate",
+      "sign",
+      "bike"
+    ],
+    "sign": "KEMBALI"
+  },
+  {
+    "id": 294,
+    "name": "Hutan Kain Putih",
+    "category": "Lokasi ganjil",
+    "kind": "grove",
+    "inside": false,
+    "seed": 218185,
+    "props": [
+      "ribbon",
+      "cloth",
+      "ribbon",
+      "petals"
+    ]
+  },
+  {
+    "id": 295,
+    "name": "Ruang Seribu Cermin",
+    "category": "Lokasi ganjil",
+    "kind": "iLong",
+    "inside": true,
+    "seed": 218916,
+    "props": [
+      "mirror",
+      "mirror",
+      "mirror",
+      "chair"
+    ]
+  },
+  {
+    "id": 296,
+    "name": "Pohon di Dalam Rumah",
+    "category": "Lokasi ganjil",
+    "kind": "iGarden",
+    "inside": true,
+    "seed": 219647,
+    "props": [
+      "indoorTree",
+      "couch",
+      "chair",
+      "moss"
+    ]
+  },
+  {
+    "id": 297,
+    "name": "Desa Pukul 03.17",
+    "category": "Lokasi ganjil",
+    "kind": "home",
+    "inside": false,
+    "seed": 220378,
+    "props": [
+      "clocks",
+      "clock",
+      "clock",
+      "bench"
+    ]
+  },
+  {
+    "id": 298,
+    "name": "Kelas Menghadap Dinding",
+    "category": "Lokasi ganjil",
+    "kind": "iClass",
+    "inside": true,
+    "seed": 221109,
+    "props": [
+      "reverse",
+      "board",
+      "portrait",
+      "bag"
+    ]
+  },
+  {
+    "id": 299,
+    "name": "Panggung Boneka Sepi",
+    "category": "Lokasi ganjil",
+    "kind": "iTheatre",
+    "inside": true,
+    "seed": 221840,
+    "props": [
+      "puppet",
+      "mask",
+      "curtain",
+      "rows"
+    ]
+  },
+  {
+    "id": 300,
+    "name": "Televisi di Pematang",
+    "category": "Lokasi ganjil",
+    "kind": "rice",
+    "inside": false,
+    "seed": 222571,
+    "props": [
+      "crt",
+      "scare",
+      "crt",
+      "chair"
+    ]
+  },
+  {
+    "id": 301,
+    "name": "Pintu Tunggal di Rawa",
+    "category": "Lokasi ganjil",
+    "kind": "swamp",
+    "inside": false,
+    "seed": 223302,
+    "props": [
+      "door",
+      "tree",
+      "cairn",
+      "candle"
+    ]
+  },
+  {
+    "id": 302,
+    "name": "Hutan Bambu Lebat",
+    "category": "Alam terpencil",
+    "kind": "bamboo",
+    "inside": false,
+    "seed": 224033,
+    "props": [
+      "bamboo",
+      "rock",
+      "bamboo",
+      "logs"
+    ]
+  },
+  {
+    "id": 303,
+    "name": "Rawa Berkabut",
+    "category": "Alam terpencil",
+    "kind": "swamp",
+    "inside": false,
+    "seed": 224764,
+    "props": [
+      "fallen",
+      "bamboo",
+      "tree",
+      "boat"
+    ]
+  },
+  {
+    "id": 304,
+    "name": "Kebun Karet Malam",
+    "category": "Alam terpencil",
+    "kind": "rubber",
+    "inside": false,
+    "seed": 225495,
+    "props": [
+      "tap",
+      "tree",
+      "tap",
+      "bucket"
+    ]
+  },
+  {
+    "id": 305,
+    "name": "Kebun Teh Tua",
+    "category": "Alam terpencil",
+    "kind": "tea",
+    "inside": false,
+    "seed": 226226,
+    "props": [
+      "hill",
+      "hut",
+      "tree",
+      "basket"
+    ]
+  },
+  {
+    "id": 306,
+    "name": "Hutan Jati Kemarau",
+    "category": "Alam terpencil",
+    "kind": "dry",
+    "inside": false,
+    "seed": 226957,
+    "props": [
+      "fallen",
+      "tree",
+      "rock",
+      "logs"
+    ]
+  },
+  {
+    "id": 307,
+    "name": "Sungai Batu Hitam",
+    "category": "Alam terpencil",
+    "kind": "river",
+    "inside": false,
+    "seed": 227688,
+    "props": [
+      "rock",
+      "tree",
+      "bamboo",
+      "stone"
+    ]
+  },
+  {
+    "id": 308,
+    "name": "Air Terjun Sela Batu",
+    "category": "Alam terpencil",
+    "kind": "falls",
+    "inside": false,
+    "seed": 228419,
+    "props": [
+      "cascade",
+      "rock",
+      "fern",
+      "stone"
+    ]
+  },
+  {
+    "id": 309,
+    "name": "Pantai Karang Selatan",
+    "category": "Alam terpencil",
+    "kind": "beach",
+    "inside": false,
+    "seed": 229150,
+    "props": [
+      "rock",
+      "palm",
+      "rock",
+      "boat"
+    ]
+  },
+  {
+    "id": 310,
+    "name": "Mulut Tambang",
+    "category": "Alam terpencil",
+    "kind": "mine",
+    "inside": false,
+    "seed": 229881,
+    "props": [
+      "cart",
+      "barrel",
+      "frame",
+      "rubble"
+    ]
+  },
+  {
+    "id": 311,
+    "name": "Jalur Pendakian Puncak",
+    "category": "Alam terpencil",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 230612,
+    "props": [
+      "cairn",
+      "sign",
+      "fallen",
+      "logs"
+    ],
+    "sign": "PUNCAK"
+  },
+  {
+    "id": 312,
+    "name": "Hutan Bekas Kebakaran",
+    "category": "Alam terpencil",
+    "kind": "burn",
+    "inside": false,
+    "seed": 231343,
+    "props": [
+      "fallen",
+      "fallen",
+      "rock",
+      "logs"
+    ]
+  },
+  {
+    "id": 313,
+    "name": "Rumah Mandor Sawit",
+    "category": "Alam terpencil",
+    "kind": "palm",
+    "inside": false,
+    "seed": 232074,
+    "props": [
+      "broken",
+      "palm",
+      "sign",
+      "barrel"
+    ],
+    "sign": "AFDELING II"
+  },
+  {
+    "id": 314,
+    "name": "Muara Bakau",
+    "category": "Alam terpencil",
+    "kind": "swamp",
+    "inside": false,
+    "seed": 232805,
+    "props": [
+      "tree",
+      "boat",
+      "tree",
+      "netfish"
+    ]
+  },
+  {
+    "id": 315,
+    "name": "Tebing Pandang Senja",
+    "category": "Alam terpencil",
+    "kind": "cliff",
+    "inside": false,
+    "seed": 233536,
+    "props": [
+      "bench",
+      "tree",
+      "sign",
+      "rock"
+    ],
+    "sign": "BUKIT SENJA"
+  },
+  {
+    "id": 316,
+    "name": "Perkemahan Danau",
+    "category": "Alam terpencil",
+    "kind": "pond",
+    "inside": false,
+    "seed": 234267,
+    "props": [
+      "tent",
+      "wood",
+      "pier",
+      "fire"
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "RSUD • Tirta Wening",
+    "seed": 18067
+  },
+  {
+    "id": 1,
+    "name": "RS Kota • Puspa Raya",
+    "seed": 18380
+  },
+  {
+    "id": 2,
+    "name": "RS Kecamatan • Palem Sari",
+    "seed": 18693
+  },
+  {
+    "id": 3,
+    "name": "RS Pesisir • Tanjung Biru",
+    "seed": 19006
+  },
+  {
+    "id": 4,
+    "name": "RS Pegunungan • Bukit Arum",
+    "seed": 19319
+  },
+  {
+    "id": 5,
+    "name": "IGD • Siaga Malam",
+    "seed": 19632
+  },
+  {
+    "id": 6,
+    "name": "Klinik 24 Jam • Lentera",
+    "seed": 19945
+  },
+  {
+    "id": 7,
+    "name": "Puskesmas • Sukamukti",
+    "seed": 20258
+  },
+  {
+    "id": 8,
+    "name": "Klinik Desa • Bambu Kuning",
+    "seed": 20571
+  },
+  {
+    "id": 9,
+    "name": "Balai Kesehatan • Lembah Hijau",
+    "seed": 20884
+  },
+  {
+    "id": 10,
+    "name": "RS Ibu dan Anak • Melati",
+    "seed": 21197
+  },
+  {
+    "id": 11,
+    "name": "Rumah Bersalin • Kartini",
+    "seed": 21510
+  },
+  {
+    "id": 12,
+    "name": "Paviliun Anak • Kencana",
+    "seed": 21823
+  },
+  {
+    "id": 13,
+    "name": "Klinik Gigi • Mutiara",
+    "seed": 22136
+  },
+  {
+    "id": 14,
+    "name": "Rehabilitasi • Taman Pulih",
+    "seed": 22449
+  },
+  {
+    "id": 15,
+    "name": "Rawat Inap • Cempaka",
+    "seed": 22762
+  },
+  {
+    "id": 16,
+    "name": "Perawatan Intensif • Nusa",
+    "seed": 23075
+  },
+  {
+    "id": 17,
+    "name": "Radiologi • Citra Utama",
+    "seed": 23388
+  },
+  {
+    "id": 18,
+    "name": "Laboratorium • Pranata",
+    "seed": 23701
+  },
+  {
+    "id": 19,
+    "name": "Instalasi Farmasi • Sehat",
+    "seed": 24014
+  },
+  {
+    "id": 20,
+    "name": "Gedung Bedah • Anggrek",
+    "seed": 24327
+  },
+  {
+    "id": 21,
+    "name": "RS Pendidikan • Adiwiyata",
+    "seed": 24640
+  },
+  {
+    "id": 22,
+    "name": "RS Lama • Bangsal Barat",
+    "seed": 24953
+  },
+  {
+    "id": 23,
+    "name": "Kamar Jenazah • Pintu Timur",
+    "seed": 25266
+  },
+  {
+    "id": 24,
+    "name": "Sanatorium • Lorong Sunyi",
+    "seed": 25579
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "name": "Terminal Lintas Nusa",
+    "seed": 14023
+  },
+  {
+    "id": 1,
+    "name": "Bus Pegunungan",
+    "seed": 14964
+  },
+  {
+    "id": 2,
+    "name": "Kabin Bus Malam",
+    "seed": 15905
+  },
+  {
+    "id": 3,
+    "name": "Simpang Angkot",
+    "seed": 16846
+  },
+  {
+    "id": 4,
+    "name": "Taksi Hujan Senja",
+    "seed": 17787
+  },
+  {
+    "id": 5,
+    "name": "Bajaj Kota Lama",
+    "seed": 18728
+  },
+  {
+    "id": 6,
+    "name": "Becak Taman Sari",
+    "seed": 19669
+  },
+  {
+    "id": 7,
+    "name": "Pangkalan Ojek",
+    "seed": 20610
+  },
+  {
+    "id": 8,
+    "name": "Depo Peti Kemas",
+    "seed": 21551
+  },
+  {
+    "id": 9,
+    "name": "Peron Cendana",
+    "seed": 22492
+  },
+  {
+    "id": 10,
+    "name": "Palang Kampung",
+    "seed": 23433
+  },
+  {
+    "id": 11,
+    "name": "Gerbong Ekonomi",
+    "seed": 24374
+  },
+  {
+    "id": 12,
+    "name": "Stasiun Layang",
+    "seed": 25315
+  },
+  {
+    "id": 13,
+    "name": "Depo Uap Waringin",
+    "seed": 26256
+  },
+  {
+    "id": 14,
+    "name": "Pelabuhan Layar",
+    "seed": 27197
+  },
+  {
+    "id": 15,
+    "name": "Tambatan Sungai",
+    "seed": 28138
+  },
+  {
+    "id": 16,
+    "name": "Feri Selat Timur",
+    "seed": 29079
+  },
+  {
+    "id": 17,
+    "name": "Lapangan Terbang Pulau",
+    "seed": 30020
+  },
+  {
+    "id": 18,
+    "name": "Ruang Tunggu Bandara",
+    "seed": 30961
+  },
+  {
+    "id": 19,
+    "name": "Bus Terakhir",
+    "seed": 31902
+  }
+]

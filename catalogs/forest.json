@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "Tropis Indonesia",
+    "seed": 8201
+  },
+  {
+    "id": 1,
+    "name": "Hujan lebat",
+    "seed": 8802
+  },
+  {
+    "id": 2,
+    "name": "Keramat",
+    "seed": 9403
+  },
+  {
+    "id": 3,
+    "name": "Terlarang",
+    "seed": 10004
+  },
+  {
+    "id": 4,
+    "name": "Bambu",
+    "seed": 10605
+  },
+  {
+    "id": 5,
+    "name": "Pinus",
+    "seed": 11206
+  },
+  {
+    "id": 6,
+    "name": "Jati",
+    "seed": 11807
+  },
+  {
+    "id": 7,
+    "name": "Beringin",
+    "seed": 12408
+  },
+  {
+    "id": 8,
+    "name": "Rawa",
+    "seed": 13009
+  },
+  {
+    "id": 9,
+    "name": "Bakau",
+    "seed": 13610
+  },
+  {
+    "id": 10,
+    "name": "Pegunungan",
+    "seed": 14211
+  },
+  {
+    "id": 11,
+    "name": "Berkabut",
+    "seed": 14812
+  },
+  {
+    "id": 12,
+    "name": "Lumut",
+    "seed": 15413
+  },
+  {
+    "id": 13,
+    "name": "Purba",
+    "seed": 16014
+  },
+  {
+    "id": 14,
+    "name": "Kemarau",
+    "seed": 16615
+  },
+  {
+    "id": 15,
+    "name": "Tandus",
+    "seed": 17216
+  },
+  {
+    "id": 16,
+    "name": "Mati",
+    "seed": 17817
+  },
+  {
+    "id": 17,
+    "name": "Terbakar",
+    "seed": 18418
+  },
+  {
+    "id": 18,
+    "name": "Bekas penebangan",
+    "seed": 19019
+  },
+  {
+    "id": 19,
+    "name": "Kampung hilang",
+    "seed": 19620
+  },
+  {
+    "id": 20,
+    "name": "Sungai berliku",
+    "seed": 20221
+  },
+  {
+    "id": 21,
+    "name": "Curug Sunyi",
+    "seed": 92562
+  },
+  {
+    "id": 22,
+    "name": "Perkemahan",
+    "seed": 21423
+  },
+  {
+    "id": 23,
+    "name": "Mistis",
+    "seed": 22024
+  },
+  {
+    "id": 24,
+    "name": "Alam gaib",
+    "seed": 22625
+  }
+]

@@ -1,0 +1,534 @@
+{
+  "fps": 30,
+  "worlds": {
+    "bukit_malam": {
+      "length": 104,
+      "curve": 3.4,
+      "climb": 6.5,
+      "width": 6,
+      "seed": 213,
+      "trees": 1.15,
+      "clearings": [
+        {
+          "x": -0.5,
+          "z": -33,
+          "radius": 5.5
+        }
+      ],
+      "atmosphere": [
+        {
+          "at": 0,
+          "mist": 36,
+          "hour": 18,
+          "lamp": 115
+        },
+        {
+          "at": 6,
+          "mist": 44,
+          "hour": 18.35,
+          "lamp": 150
+        },
+        {
+          "at": 12,
+          "mist": 52,
+          "hour": 18.75,
+          "lamp": 175
+        }
+      ],
+      "hotel": {
+        "name": "WISMA KEMUNING",
+        "bays": 7,
+        "floors": 2,
+        "tower": true
+      },
+      "settings": {
+        "hour": 18.1,
+        "fog": 50,
+        "mist": 34,
+        "wind": 80,
+        "weather": "Mendung"
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "mobil_luar",
+      "world": "bukit_malam",
+      "label": "MPV mendaki bukit",
+      "seconds": 3,
+      "offset": 0,
+      "samples": [
+        0.5
+      ],
+      "cameraFollow": {
+        "vehicle": "mpv_keluarga",
+        "mode": "threeQuarter",
+        "relYaw": 2.54,
+        "elev": 0.17,
+        "distance": 5.3,
+        "aimHeight": 1.08,
+        "yawSweep": -0.18
+      },
+      "journey": "keluarga"
+    },
+    {
+      "id": "kabin_lanjut",
+      "studio": "vehicle-interior",
+      "preset": 5,
+      "cam": 0,
+      "label": "Kabin sinkron dunia",
+      "seconds": 3,
+      "offset": 3,
+      "samples": [
+        0.5
+      ],
+      "settings": {
+        "gear": 2,
+        "speed": 36,
+        "wiper": 1,
+        "rain": 28,
+        "lamp": true,
+        "head": 2,
+        "fov": 74
+      },
+      "cabinCam": {
+        "x": 0,
+        "y": 1.38,
+        "z": 1.96,
+        "yaw": 0,
+        "pitch": -0.14,
+        "fov": 76
+      },
+      "cabinSync": {
+        "world": "bukit_malam",
+        "vehicle": "mpv_keluarga",
+        "dashboard": {
+          "clockStart": 66780,
+          "warning": "KABUT"
+        }
+      },
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "AYAH",
+          "character": {
+            "age": 4,
+            "hair": 1,
+            "face": 3,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0,
+            "spark": 0
+          },
+          "outfit": 14,
+          "heightMeters": 1.72,
+          "seat": "driver",
+          "seatY": -0.18,
+          "cabinYaw": 0,
+          "sceneStart": "back",
+          "fill": 0.34,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4
+            }
+          ]
+        },
+        {
+          "studio": "human",
+          "castId": "IBU",
+          "character": {
+            "age": 3,
+            "hair": 7,
+            "face": 2,
+            "eyes": 1,
+            "body": 0,
+            "sex": 1,
+            "spark": 0
+          },
+          "outfit": 40,
+          "heightMeters": 1.62,
+          "seat": "passenger",
+          "seatY": -0.16,
+          "cabinYaw": 0.18,
+          "sceneStart": "side",
+          "fill": 0.36,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4
+            }
+          ]
+        }
+      ],
+      "journey": "keluarga"
+    },
+    {
+      "id": "mobil_tiba",
+      "world": "bukit_malam",
+      "label": "Tiba & buka pintu",
+      "seconds": 4.5,
+      "offset": 6,
+      "samples": [
+        0.93
+      ],
+      "cameraFollow": {
+        "vehicle": "mpv_keluarga",
+        "mode": "threeQuarter",
+        "relYaw": 0.44,
+        "elev": 0.15,
+        "distance": 5.4,
+        "aimHeight": 1.15
+      },
+      "journey": "keluarga",
+      "boarding": {
+        "AYAH": {
+          "door": "fr",
+          "action": "exit",
+          "start": 2.75,
+          "seconds": 1.45
+        }
+      }
+    },
+    {
+      "id": "motor_jalan",
+      "world": "bukit_malam",
+      "label": "Motor melaju miring",
+      "seconds": 3,
+      "offset": 0,
+      "samples": [
+        0.5
+      ],
+      "cameraFollow": {
+        "vehicle": "motor_kurir",
+        "mode": "threeQuarter",
+        "relYaw": 1.32,
+        "elev": 0.14,
+        "distance": 3.9,
+        "aimHeight": 0.98
+      },
+      "journey": "kurir"
+    },
+    {
+      "id": "motor_berhenti",
+      "world": "bukit_malam",
+      "label": "Motor berhenti & kaki turun",
+      "seconds": 3,
+      "offset": 3,
+      "samples": [
+        0.95
+      ],
+      "cameraFollow": {
+        "vehicle": "motor_kurir",
+        "mode": "threeQuarter",
+        "relYaw": 1.48,
+        "elev": 0.12,
+        "distance": 3.85,
+        "aimHeight": 0.9
+      },
+      "journey": "kurir"
+    },
+    {
+      "id": "interaksi_pintu",
+      "studio": "interior-anthology",
+      "preset": 31,
+      "label": "Buka pintu lorong hotel",
+      "seconds": 3,
+      "offset": 0,
+      "samples": [
+        0.75
+      ],
+      "settings": {
+        "mode": 0,
+        "time": 5,
+        "light": 90,
+        "seed": 31,
+        "fov": 60
+      },
+      "lookdev": {
+        "hemiScale": 0.5,
+        "studioLampScale": 0.48,
+        "sunScale": 1,
+        "keyLightPos": [
+          -1.55,
+          2.75,
+          0.95
+        ],
+        "keyTarget": [
+          0,
+          0,
+          -1.65
+        ],
+        "keyLightIntensity": 1.55
+      },
+      "from": [
+        0.22,
+        1.13,
+        -1.25,
+        -0.16,
+        0.06,
+        1.65
+      ],
+      "interactiveProps": [
+        {
+          "key": "pintu_utama",
+          "type": "door",
+          "wallFrame": true,
+          "wallSideWidth": 1.85,
+          "wallHeight": 4.5,
+          "wallColor": 5654074,
+          "wainscotColor": 3482143,
+          "x": 0,
+          "y": 0,
+          "z": -1.75,
+          "yaw": 0,
+          "swingSign": -1,
+          "maxAngle": 0.45,
+          "handleHeight": 0.87
+        }
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "SATPAM",
+          "character": {
+            "age": 4,
+            "hair": 1,
+            "face": 7,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0,
+            "spark": 0
+          },
+          "outfit": 72,
+          "at": [
+            -0.04,
+            0,
+            -1.28
+          ],
+          "heightMeters": 1.72,
+          "sceneStart": "front",
+          "fill": 0.08,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4
+            }
+          ],
+          "yaw": 0
+        }
+      ],
+      "interactions": [
+        {
+          "id": "buka_pintu",
+          "actor": "SATPAM",
+          "action": "openDoor",
+          "hand": "right",
+          "start": 0.2,
+          "duration": 2.4,
+          "holdAfter": true,
+          "target": {
+            "prop": "pintu_utama"
+          },
+          "reaction": "alert",
+          "insert": {
+            "kind": "knob",
+            "start": 1.1,
+            "end": 2.8,
+            "caption": "KONTAK GAGANG PINTU",
+            "skin": "#d6b08e",
+            "sleeve": "#273746"
+          }
+        }
+      ]
+    }
+  ],
+  "journeys": {
+    "keluarga": {
+      "vehicle": {
+        "id": "mpv_keluarga",
+        "type": "car",
+        "style": "mpv",
+        "color": 1989732,
+        "plate": "B 1974 NC",
+        "startZ": 28,
+        "endZ": -28,
+        "lane": 1.05,
+        "duration": 9,
+        "profile": "cruise",
+        "headlights": "high",
+        "wiper": 1,
+        "signal": "right",
+        "keys": [
+          {
+            "at": 0,
+            "z": 28,
+            "ease": "linear"
+          },
+          {
+            "at": 6,
+            "z": -20
+          },
+          {
+            "at": 7.6,
+            "z": -32
+          }
+        ],
+        "events": [
+          {
+            "at": 5.7,
+            "headlights": "low",
+            "signal": "off"
+          },
+          {
+            "at": 7.6,
+            "brake": true,
+            "gear": "P",
+            "wiper": 0
+          },
+          {
+            "at": 7.7,
+            "duration": 0.9,
+            "doors": {
+              "fr": 0.85
+            }
+          }
+        ]
+      },
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "AYAH",
+          "character": {
+            "age": 4,
+            "hair": 1,
+            "face": 3,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0,
+            "spark": 0
+          },
+          "outfit": 14,
+          "heightMeters": 1.72,
+          "vehicle": "mpv_keluarga",
+          "seat": "driverSeat",
+          "seatOffsetY": 0.055,
+          "faceCamera": true,
+          "sceneStart": "front",
+          "fill": 0.24,
+          "order": 4,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4
+            }
+          ]
+        },
+        {
+          "studio": "human",
+          "castId": "IBU",
+          "character": {
+            "age": 3,
+            "hair": 7,
+            "face": 2,
+            "eyes": 1,
+            "body": 0,
+            "sex": 1,
+            "spark": 0
+          },
+          "outfit": 40,
+          "heightMeters": 1.62,
+          "vehicle": "mpv_keluarga",
+          "seat": "passengerSeat",
+          "seatOffsetY": 0.055,
+          "faceCamera": true,
+          "sceneStart": "front",
+          "fill": 0.24,
+          "order": 4,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "setir_luar",
+          "actor": "AYAH",
+          "action": "driveCar",
+          "vehicle": "mpv_keluarga"
+        }
+      ]
+    },
+    "kurir": {
+      "vehicle": {
+        "id": "motor_kurir",
+        "type": "motorcycle",
+        "style": "klasik",
+        "color": 8003098,
+        "startZ": 26,
+        "endZ": -4,
+        "lane": -0.9,
+        "duration": 5.4,
+        "profile": "cruise",
+        "headlights": "high",
+        "keys": [
+          {
+            "at": 0,
+            "z": 26,
+            "ease": "linear"
+          },
+          {
+            "at": 3,
+            "z": 8
+          },
+          {
+            "at": 5.4,
+            "z": -2
+          }
+        ]
+      },
+      "actors": [
+        {
+          "studio": "human",
+          "castId": "KURIR",
+          "character": {
+            "age": 2,
+            "hair": 3,
+            "face": 5,
+            "eyes": 2,
+            "body": 1,
+            "sex": 0,
+            "spark": 0,
+            "hat": 28
+          },
+          "outfit": 145,
+          "heightMeters": 1.72,
+          "vehicle": "motor_kurir",
+          "seat": "seatHip",
+          "sceneStart": "side",
+          "fill": 0.42,
+          "queue": [
+            {
+              "motion": "idle",
+              "seconds": 4
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "naik_motor",
+          "actor": "KURIR",
+          "action": "rideMotorcycle",
+          "vehicle": "motor_kurir",
+          "yawOffset": 1.5708,
+          "sideOffset": 0.26,
+          "supportFoot": "right"
+        }
+      ]
+    }
+  }
+}

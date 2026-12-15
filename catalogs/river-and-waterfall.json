@@ -1,0 +1,77 @@
+[
+  {
+    "id": 0,
+    "name": "Curug Kemuning",
+    "seed": 8035
+  },
+  {
+    "id": 1,
+    "name": "Tirai Sembilan",
+    "seed": 8751
+  },
+  {
+    "id": 2,
+    "name": "Jeram Batu Hitam",
+    "seed": 9467
+  },
+  {
+    "id": 3,
+    "name": "Kincir di Hilir",
+    "seed": 10183
+  },
+  {
+    "id": 4,
+    "name": "Lubuk Teratai",
+    "seed": 10899
+  },
+  {
+    "id": 5,
+    "name": "Celah Naga",
+    "seed": 11615
+  },
+  {
+    "id": 6,
+    "name": "Rakit Bambu",
+    "seed": 12331
+  },
+  {
+    "id": 7,
+    "name": "Tujuh Undakan",
+    "seed": 13047
+  },
+  {
+    "id": 8,
+    "name": "Sungai Nipah",
+    "seed": 13763
+  },
+  {
+    "id": 9,
+    "name": "Jembatan Tua",
+    "seed": 14479
+  },
+  {
+    "id": 10,
+    "name": "Sendang Purnama",
+    "seed": 15195
+  },
+  {
+    "id": 11,
+    "name": "Kampung Lentera",
+    "seed": 15911
+  },
+  {
+    "id": 12,
+    "name": "Bah Merah",
+    "seed": 16627
+  },
+  {
+    "id": 13,
+    "name": "Muara Arwah",
+    "seed": 17343
+  },
+  {
+    "id": 14,
+    "name": "Curug Larangan",
+    "seed": 18059
+  }
+]

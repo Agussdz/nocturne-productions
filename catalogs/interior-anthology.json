@@ -1,0 +1,902 @@
+[
+  {
+    "id": "INT-001",
+    "name": "Salon tangga melayang",
+    "category": "Vila mewah"
+  },
+  {
+    "id": "INT-002",
+    "name": "Suite teluk kaca",
+    "category": "Vila mewah"
+  },
+  {
+    "id": "INT-003",
+    "name": "Jamuan bawah langit",
+    "category": "Vila mewah"
+  },
+  {
+    "id": "INT-004",
+    "name": "Perapian batu Sagara",
+    "category": "Vila mewah"
+  },
+  {
+    "id": "INT-005",
+    "name": "Pemandian marmer",
+    "category": "Vila mewah"
+  },
+  {
+    "id": "INT-006",
+    "name": "Pustaka mezzanine",
+    "category": "Vila mewah"
+  },
+  {
+    "id": "INT-007",
+    "name": "Rumah di antara damar",
+    "category": "Vila hutan"
+  },
+  {
+    "id": "INT-008",
+    "name": "Kabin segitiga",
+    "category": "Vila hutan"
+  },
+  {
+    "id": "INT-009",
+    "name": "Loteng pinus",
+    "category": "Vila hutan"
+  },
+  {
+    "id": "INT-010",
+    "name": "Dapur pemburu",
+    "category": "Vila hutan"
+  },
+  {
+    "id": "INT-011",
+    "name": "Menara pengamat",
+    "category": "Vila hutan"
+  },
+  {
+    "id": "INT-012",
+    "name": "Ruang akar hidup",
+    "category": "Vila hutan"
+  },
+  {
+    "id": "INT-013",
+    "name": "Chalet batu",
+    "category": "Retret gunung"
+  },
+  {
+    "id": "INT-014",
+    "name": "Tungku di ceruk",
+    "category": "Retret gunung"
+  },
+  {
+    "id": "INT-015",
+    "name": "Kamar di tepi jurang",
+    "category": "Retret gunung"
+  },
+  {
+    "id": "INT-016",
+    "name": "Balai pendaki",
+    "category": "Retret gunung"
+  },
+  {
+    "id": "INT-017",
+    "name": "Pos jaga gunung",
+    "category": "Retret gunung"
+  },
+  {
+    "id": "INT-018",
+    "name": "Onsen batu lereng",
+    "category": "Retret gunung"
+  },
+  {
+    "id": "INT-019",
+    "name": "Aula dua sayap",
+    "category": "Wisma kolonial"
+  },
+  {
+    "id": "INT-020",
+    "name": "Salon piano",
+    "category": "Wisma kolonial"
+  },
+  {
+    "id": "INT-021",
+    "name": "Kamar kelambu",
+    "category": "Wisma kolonial"
+  },
+  {
+    "id": "INT-022",
+    "name": "Jamuan administratur",
+    "category": "Wisma kolonial"
+  },
+  {
+    "id": "INT-023",
+    "name": "Kantor perkebunan",
+    "category": "Wisma kolonial"
+  },
+  {
+    "id": "INT-024",
+    "name": "Galeri leluhur",
+    "category": "Wisma kolonial"
+  },
+  {
+    "id": "INT-025",
+    "name": "Atrium Arunika",
+    "category": "Hotel mewah"
+  },
+  {
+    "id": "INT-026",
+    "name": "Suite presiden",
+    "category": "Hotel mewah"
+  },
+  {
+    "id": "INT-027",
+    "name": "Restoran cakrawala",
+    "category": "Hotel mewah"
+  },
+  {
+    "id": "INT-028",
+    "name": "Balairung janur",
+    "category": "Hotel mewah"
+  },
+  {
+    "id": "INT-029",
+    "name": "Lounge eksekutif",
+    "category": "Hotel mewah"
+  },
+  {
+    "id": "INT-030",
+    "name": "Spa di bawah kota",
+    "category": "Hotel mewah"
+  },
+  {
+    "id": "INT-031",
+    "name": "Resepsi 1982",
+    "category": "Hotel lama"
+  },
+  {
+    "id": "INT-032",
+    "name": "Lorong beludru",
+    "category": "Hotel lama"
+  },
+  {
+    "id": "INT-033",
+    "name": "Kamar televisi tabung",
+    "category": "Hotel lama"
+  },
+  {
+    "id": "INT-034",
+    "name": "Ruang sarapan",
+    "category": "Hotel lama"
+  },
+  {
+    "id": "INT-035",
+    "name": "Lift sangkar kuningan",
+    "category": "Hotel lama"
+  },
+  {
+    "id": "INT-036",
+    "name": "Linen lantai tujuh",
+    "category": "Hotel lama"
+  },
+  {
+    "id": "INT-037",
+    "name": "Motel jalan lintas",
+    "category": "Penginapan transit"
+  },
+  {
+    "id": "INT-038",
+    "name": "Wisma terminal",
+    "category": "Penginapan transit"
+  },
+  {
+    "id": "INT-039",
+    "name": "Kamar sopir",
+    "category": "Penginapan transit"
+  },
+  {
+    "id": "INT-040",
+    "name": "Loket tripleks",
+    "category": "Penginapan transit"
+  },
+  {
+    "id": "INT-041",
+    "name": "Losmen pelabuhan",
+    "category": "Penginapan transit"
+  },
+  {
+    "id": "INT-042",
+    "name": "Kamar mandi deret",
+    "category": "Penginapan transit"
+  },
+  {
+    "id": "INT-043",
+    "name": "Studio satu petak",
+    "category": "Apartemen"
+  },
+  {
+    "id": "INT-044",
+    "name": "Duplex langit",
+    "category": "Apartemen"
+  },
+  {
+    "id": "INT-045",
+    "name": "Unit belum selesai",
+    "category": "Apartemen"
+  },
+  {
+    "id": "INT-046",
+    "name": "Unit kaca sudut",
+    "category": "Apartemen"
+  },
+  {
+    "id": "INT-047",
+    "name": "Selasar rusun",
+    "category": "Apartemen"
+  },
+  {
+    "id": "INT-048",
+    "name": "Unit penimbun",
+    "category": "Apartemen"
+  },
+  {
+    "id": "INT-049",
+    "name": "Pendopo empat saka",
+    "category": "Rumah Jawa"
+  },
+  {
+    "id": "INT-050",
+    "name": "Senthong tengah",
+    "category": "Rumah Jawa"
+  },
+  {
+    "id": "INT-051",
+    "name": "Ruang karawitan",
+    "category": "Rumah Jawa"
+  },
+  {
+    "id": "INT-052",
+    "name": "Dalem jati",
+    "category": "Rumah Jawa"
+  },
+  {
+    "id": "INT-053",
+    "name": "Kamar pengantin",
+    "category": "Rumah Jawa"
+  },
+  {
+    "id": "INT-054",
+    "name": "Gudang pusaka",
+    "category": "Rumah Jawa"
+  },
+  {
+    "id": "INT-055",
+    "name": "Rumah panggung Melayu",
+    "category": "Warisan Nusantara"
+  },
+  {
+    "id": "INT-056",
+    "name": "Balairung rumah gadang",
+    "category": "Warisan Nusantara"
+  },
+  {
+    "id": "INT-057",
+    "name": "Rumah panjang Kalimantan",
+    "category": "Warisan Nusantara"
+  },
+  {
+    "id": "INT-058",
+    "name": "Rumah kayu Sulawesi",
+    "category": "Warisan Nusantara"
+  },
+  {
+    "id": "INT-059",
+    "name": "Rumah nelayan",
+    "category": "Warisan Nusantara"
+  },
+  {
+    "id": "INT-060",
+    "name": "Bale keluarga Bali",
+    "category": "Warisan Nusantara"
+  },
+  {
+    "id": "INT-061",
+    "name": "Rumah gedek nenek",
+    "category": "Desa terpencil"
+  },
+  {
+    "id": "INT-062",
+    "name": "Pawon tanah",
+    "category": "Desa terpencil"
+  },
+  {
+    "id": "INT-063",
+    "name": "Pondok penjaga kebun",
+    "category": "Desa terpencil"
+  },
+  {
+    "id": "INT-064",
+    "name": "Gubuk pematang",
+    "category": "Desa terpencil"
+  },
+  {
+    "id": "INT-065",
+    "name": "Rumah lurah lama",
+    "category": "Desa terpencil"
+  },
+  {
+    "id": "INT-066",
+    "name": "Rumah tepian sungai",
+    "category": "Desa terpencil"
+  },
+  {
+    "id": "INT-067",
+    "name": "Kos mahasiswa",
+    "category": "Rumah kos"
+  },
+  {
+    "id": "INT-068",
+    "name": "Lorong kos putri",
+    "category": "Rumah kos"
+  },
+  {
+    "id": "INT-069",
+    "name": "Kamar ujung",
+    "category": "Rumah kos"
+  },
+  {
+    "id": "INT-070",
+    "name": "Dapur komunal",
+    "category": "Rumah kos"
+  },
+  {
+    "id": "INT-071",
+    "name": "Ruang ibu kos",
+    "category": "Rumah kos"
+  },
+  {
+    "id": "INT-072",
+    "name": "Kamar disegel",
+    "category": "Rumah kos"
+  },
+  {
+    "id": "INT-073",
+    "name": "Warung hutan",
+    "category": "Warung Indonesia"
+  },
+  {
+    "id": "INT-074",
+    "name": "Warteg dini hari",
+    "category": "Warung Indonesia"
+  },
+  {
+    "id": "INT-075",
+    "name": "Kopi jalur gunung",
+    "category": "Warung Indonesia"
+  },
+  {
+    "id": "INT-076",
+    "name": "Rumah makan bus",
+    "category": "Warung Indonesia"
+  },
+  {
+    "id": "INT-077",
+    "name": "Kantin perkebunan",
+    "category": "Warung Indonesia"
+  },
+  {
+    "id": "INT-078",
+    "name": "Kedai batas desa",
+    "category": "Warung Indonesia"
+  },
+  {
+    "id": "INT-079",
+    "name": "Kantor terbuka",
+    "category": "Kantor"
+  },
+  {
+    "id": "INT-080",
+    "name": "Ruang direktur",
+    "category": "Kantor"
+  },
+  {
+    "id": "INT-081",
+    "name": "Rapat lantai 26",
+    "category": "Kantor"
+  },
+  {
+    "id": "INT-082",
+    "name": "Kubikel lembur",
+    "category": "Kantor"
+  },
+  {
+    "id": "INT-083",
+    "name": "Pantry karyawan",
+    "category": "Kantor"
+  },
+  {
+    "id": "INT-084",
+    "name": "Resepsi menara",
+    "category": "Kantor"
+  },
+  {
+    "id": "INT-085",
+    "name": "Kantor kecamatan",
+    "category": "Administrasi lama"
+  },
+  {
+    "id": "INT-086",
+    "name": "Arsip daerah",
+    "category": "Administrasi lama"
+  },
+  {
+    "id": "INT-087",
+    "name": "Ruang kepala dinas",
+    "category": "Administrasi lama"
+  },
+  {
+    "id": "INT-088",
+    "name": "Loket pelayanan",
+    "category": "Administrasi lama"
+  },
+  {
+    "id": "INT-089",
+    "name": "Sidang kayu",
+    "category": "Administrasi lama"
+  },
+  {
+    "id": "INT-090",
+    "name": "Administrasi kolonial",
+    "category": "Administrasi lama"
+  },
+  {
+    "id": "INT-091",
+    "name": "Radio tengah malam",
+    "category": "Media dan siaran"
+  },
+  {
+    "id": "INT-092",
+    "name": "Studio rekaman",
+    "category": "Media dan siaran"
+  },
+  {
+    "id": "INT-093",
+    "name": "Televisi analog",
+    "category": "Media dan siaran"
+  },
+  {
+    "id": "INT-094",
+    "name": "Editing malam",
+    "category": "Media dan siaran"
+  },
+  {
+    "id": "INT-095",
+    "name": "Redaksi koran",
+    "category": "Media dan siaran"
+  },
+  {
+    "id": "INT-096",
+    "name": "Studio foto analog",
+    "category": "Media dan siaran"
+  },
+  {
+    "id": "INT-097",
+    "name": "Pusat CCTV",
+    "category": "Keamanan"
+  },
+  {
+    "id": "INT-098",
+    "name": "Pos satpam",
+    "category": "Keamanan"
+  },
+  {
+    "id": "INT-099",
+    "name": "Operator lift",
+    "category": "Keamanan"
+  },
+  {
+    "id": "INT-100",
+    "name": "Pusat kendali",
+    "category": "Keamanan"
+  },
+  {
+    "id": "INT-101",
+    "name": "Interkom hotel",
+    "category": "Keamanan"
+  },
+  {
+    "id": "INT-102",
+    "name": "Pengawas parkir",
+    "category": "Keamanan"
+  },
+  {
+    "id": "INT-103",
+    "name": "Pabrik tenun",
+    "category": "Industri"
+  },
+  {
+    "id": "INT-104",
+    "name": "Bengkel mesin",
+    "category": "Industri"
+  },
+  {
+    "id": "INT-105",
+    "name": "Rumah generator",
+    "category": "Industri"
+  },
+  {
+    "id": "INT-106",
+    "name": "Ruang ketel",
+    "category": "Industri"
+  },
+  {
+    "id": "INT-107",
+    "name": "Pengalengan",
+    "category": "Industri"
+  },
+  {
+    "id": "INT-108",
+    "name": "Pabrik perkebunan",
+    "category": "Industri"
+  },
+  {
+    "id": "INT-109",
+    "name": "Basement vila",
+    "category": "Bawah tanah"
+  },
+  {
+    "id": "INT-110",
+    "name": "Gudang anggur kolonial",
+    "category": "Bawah tanah"
+  },
+  {
+    "id": "INT-111",
+    "name": "Basement kantor",
+    "category": "Bawah tanah"
+  },
+  {
+    "id": "INT-112",
+    "name": "Ruang banjir",
+    "category": "Bawah tanah"
+  },
+  {
+    "id": "INT-113",
+    "name": "Bawah tangga",
+    "category": "Bawah tanah"
+  },
+  {
+    "id": "INT-114",
+    "name": "Sumur dalam rumah",
+    "category": "Bawah tanah"
+  },
+  {
+    "id": "INT-115",
+    "name": "Furnitur antik",
+    "category": "Gudang"
+  },
+  {
+    "id": "INT-116",
+    "name": "Gudang pelabuhan",
+    "category": "Gudang"
+  },
+  {
+    "id": "INT-117",
+    "name": "Lumbung beras",
+    "category": "Gudang"
+  },
+  {
+    "id": "INT-118",
+    "name": "Gudang manekin",
+    "category": "Gudang"
+  },
+  {
+    "id": "INT-119",
+    "name": "Properti panggung",
+    "category": "Gudang"
+  },
+  {
+    "id": "INT-120",
+    "name": "Warisan keluarga",
+    "category": "Gudang"
+  },
+  {
+    "id": "INT-121",
+    "name": "Loteng koper",
+    "category": "Loteng dan sela"
+  },
+  {
+    "id": "INT-122",
+    "name": "Kamar anak tersembunyi",
+    "category": "Loteng dan sela"
+  },
+  {
+    "id": "INT-123",
+    "name": "Balik lemari",
+    "category": "Loteng dan sela"
+  },
+  {
+    "id": "INT-124",
+    "name": "Sela dinding",
+    "category": "Loteng dan sela"
+  },
+  {
+    "id": "INT-125",
+    "name": "Kamar tanpa jendela",
+    "category": "Loteng dan sela"
+  },
+  {
+    "id": "INT-126",
+    "name": "Atas plafon",
+    "category": "Loteng dan sela"
+  },
+  {
+    "id": "INT-127",
+    "name": "Di balik pustaka",
+    "category": "Kamar rahasia"
+  },
+  {
+    "id": "INT-128",
+    "name": "Ruang privat vila",
+    "category": "Kamar rahasia"
+  },
+  {
+    "id": "INT-129",
+    "name": "Kamar pemilik hotel",
+    "category": "Kamar rahasia"
+  },
+  {
+    "id": "INT-130",
+    "name": "Koleksi ganjil",
+    "category": "Kamar rahasia"
+  },
+  {
+    "id": "INT-131",
+    "name": "Bawah papan lantai",
+    "category": "Kamar rahasia"
+  },
+  {
+    "id": "INT-132",
+    "name": "Balik potret",
+    "category": "Kamar rahasia"
+  },
+  {
+    "id": "INT-133",
+    "name": "Bunker tua",
+    "category": "Fasilitas bawah tanah"
+  },
+  {
+    "id": "INT-134",
+    "name": "Lorong utilitas",
+    "category": "Fasilitas bawah tanah"
+  },
+  {
+    "id": "INT-135",
+    "name": "Komunikasi bawah tanah",
+    "category": "Fasilitas bawah tanah"
+  },
+  {
+    "id": "INT-136",
+    "name": "Penampungan air",
+    "category": "Fasilitas bawah tanah"
+  },
+  {
+    "id": "INT-137",
+    "name": "Penyimpanan tertutup",
+    "category": "Fasilitas bawah tanah"
+  },
+  {
+    "id": "INT-138",
+    "name": "Lift lantai hilang",
+    "category": "Fasilitas bawah tanah"
+  },
+  {
+    "id": "INT-139",
+    "name": "Kekayaan tersembunyi",
+    "category": "Pesugihan"
+  },
+  {
+    "id": "INT-140",
+    "name": "Di balik toko",
+    "category": "Pesugihan"
+  },
+  {
+    "id": "INT-141",
+    "name": "Pemujaan keluarga",
+    "category": "Pesugihan"
+  },
+  {
+    "id": "INT-142",
+    "name": "Emas tanpa pemilik",
+    "category": "Pesugihan"
+  },
+  {
+    "id": "INT-143",
+    "name": "Sumur saudagar",
+    "category": "Pesugihan"
+  },
+  {
+    "id": "INT-144",
+    "name": "Kamar pantangan",
+    "category": "Pesugihan"
+  },
+  {
+    "id": "INT-145",
+    "name": "Altar bawah tanah",
+    "category": "Persembahan"
+  },
+  {
+    "id": "INT-146",
+    "name": "Aula batu hitam",
+    "category": "Persembahan"
+  },
+  {
+    "id": "INT-147",
+    "name": "Seribu nyala",
+    "category": "Persembahan"
+  },
+  {
+    "id": "INT-148",
+    "name": "Persembahan akar",
+    "category": "Persembahan"
+  },
+  {
+    "id": "INT-149",
+    "name": "Tirai merah",
+    "category": "Persembahan"
+  },
+  {
+    "id": "INT-150",
+    "name": "Lingkar jurang",
+    "category": "Persembahan"
+  },
+  {
+    "id": "INT-151",
+    "name": "Kolektor boneka",
+    "category": "Koleksi gaib"
+  },
+  {
+    "id": "INT-152",
+    "name": "Galeri topeng",
+    "category": "Koleksi gaib"
+  },
+  {
+    "id": "INT-153",
+    "name": "Rumah cermin",
+    "category": "Koleksi gaib"
+  },
+  {
+    "id": "INT-154",
+    "name": "Naskah terlarang",
+    "category": "Koleksi gaib"
+  },
+  {
+    "id": "INT-155",
+    "name": "Benda terkutuk",
+    "category": "Koleksi gaib"
+  },
+  {
+    "id": "INT-156",
+    "name": "Arsip wajah",
+    "category": "Koleksi gaib"
+  },
+  {
+    "id": "INT-157",
+    "name": "Istana kabut",
+    "category": "Kediaman gaib"
+  },
+  {
+    "id": "INT-158",
+    "name": "Vila seberang",
+    "category": "Kediaman gaib"
+  },
+  {
+    "id": "INT-159",
+    "name": "Perjamuan sunyi",
+    "category": "Kediaman gaib"
+  },
+  {
+    "id": "INT-160",
+    "name": "Pengantin bayang",
+    "category": "Kediaman gaib"
+  },
+  {
+    "id": "INT-161",
+    "name": "Takhta malam",
+    "category": "Kediaman gaib"
+  },
+  {
+    "id": "INT-162",
+    "name": "Dalam pohon tua",
+    "category": "Kediaman gaib"
+  },
+  {
+    "id": "INT-163",
+    "name": "Bioskop tua",
+    "category": "Hiburan"
+  },
+  {
+    "id": "INT-164",
+    "name": "Teater kota",
+    "category": "Hiburan"
+  },
+  {
+    "id": "INT-165",
+    "name": "Karaoke kosong",
+    "category": "Hiburan"
+  },
+  {
+    "id": "INT-166",
+    "name": "Taman bermain",
+    "category": "Hiburan"
+  },
+  {
+    "id": "INT-167",
+    "name": "Balairung senyap",
+    "category": "Hiburan"
+  },
+  {
+    "id": "INT-168",
+    "name": "Panggung boneka",
+    "category": "Hiburan"
+  },
+  {
+    "id": "INT-169",
+    "name": "Lorong berulang",
+    "category": "Liminal"
+  },
+  {
+    "id": "INT-170",
+    "name": "Kolam dalam gedung",
+    "category": "Liminal"
+  },
+  {
+    "id": "INT-171",
+    "name": "Mal tutup",
+    "category": "Liminal"
+  },
+  {
+    "id": "INT-172",
+    "name": "Ruang tunggu",
+    "category": "Liminal"
+  },
+  {
+    "id": "INT-173",
+    "name": "Tangga berulang",
+    "category": "Liminal"
+  },
+  {
+    "id": "INT-174",
+    "name": "Restoran tanpa ujung",
+    "category": "Liminal"
+  },
+  {
+    "id": "INT-175",
+    "name": "Ruang terbalik",
+    "category": "Arsitektur mustahil"
+  },
+  {
+    "id": "INT-176",
+    "name": "Gravitasi silang",
+    "category": "Arsitektur mustahil"
+  },
+  {
+    "id": "INT-177",
+    "name": "Pintu rekursif",
+    "category": "Arsitektur mustahil"
+  },
+  {
+    "id": "INT-178",
+    "name": "Hotel melengkung",
+    "category": "Arsitektur mustahil"
+  },
+  {
+    "id": "INT-179",
+    "name": "Hutan di ruang tamu",
+    "category": "Arsitektur mustahil"
+  },
+  {
+    "id": "INT-180",
+    "name": "Langit di dalam rumah",
+    "category": "Arsitektur mustahil"
+  }
+]

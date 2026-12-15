@@ -1,0 +1,269 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "penjaga-0",
+      "label": "Pagi",
+      "studio": "forest",
+      "preset": 21,
+      "settings": {
+        "hour": 8,
+        "lamp": 145,
+        "lampPulse": true,
+        "quality": 2,
+        "shadows": true
+      },
+      "seconds": 3,
+      "from": [
+        -3.48,
+        1.18,
+        4.9,
+        0,
+        0.08,
+        5
+      ],
+      "to": [
+        -3.48,
+        1.55,
+        4.9,
+        0,
+        0.06,
+        2.2
+      ],
+      "samples": [
+        0,
+        0.83
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "outfit": 72,
+          "character": {
+            "id": "SATPAM",
+            "hair": 1,
+            "face": 7,
+            "age": 4,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0
+          },
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "followGround": true,
+          "heightMeters": 1.7,
+          "queue": [
+            {
+              "seconds": 3,
+              "motion": "alert",
+              "layers": {
+                "mood": "suspicious",
+                "voice": "off"
+              },
+              "events": [
+                {
+                  "at": 0.42,
+                  "key": "gaze",
+                  "value": "left"
+                },
+                {
+                  "at": 0.87,
+                  "key": "brow",
+                  "value": "raise"
+                },
+                {
+                  "at": 1.5,
+                  "key": "mood",
+                  "value": "fear"
+                },
+                {
+                  "at": 2.1,
+                  "key": "gaze",
+                  "value": "steady"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penjaga-1",
+      "label": "Senja",
+      "studio": "forest",
+      "preset": 21,
+      "settings": {
+        "hour": 17.8,
+        "lamp": 145,
+        "lampPulse": true,
+        "quality": 2,
+        "shadows": true
+      },
+      "seconds": 3,
+      "from": [
+        -3.48,
+        1.18,
+        4.9,
+        0,
+        0.08,
+        5
+      ],
+      "to": [
+        -3.48,
+        1.55,
+        4.9,
+        0,
+        0.06,
+        2.2
+      ],
+      "samples": [
+        0,
+        0.83
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "outfit": 72,
+          "character": {
+            "id": "SATPAM",
+            "hair": 1,
+            "face": 7,
+            "age": 4,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0
+          },
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "followGround": true,
+          "heightMeters": 1.7,
+          "queue": [
+            {
+              "seconds": 3,
+              "motion": "alert",
+              "layers": {
+                "mood": "suspicious",
+                "voice": "off"
+              },
+              "events": [
+                {
+                  "at": 0.42,
+                  "key": "gaze",
+                  "value": "left"
+                },
+                {
+                  "at": 0.87,
+                  "key": "brow",
+                  "value": "raise"
+                },
+                {
+                  "at": 1.5,
+                  "key": "mood",
+                  "value": "fear"
+                },
+                {
+                  "at": 2.1,
+                  "key": "gaze",
+                  "value": "steady"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penjaga-2",
+      "label": "Malam",
+      "studio": "forest",
+      "preset": 21,
+      "settings": {
+        "hour": 22,
+        "lamp": 145,
+        "lampPulse": true,
+        "quality": 2,
+        "shadows": true
+      },
+      "seconds": 3,
+      "from": [
+        -3.48,
+        1.18,
+        4.9,
+        0,
+        0.08,
+        5
+      ],
+      "to": [
+        -3.48,
+        1.55,
+        4.9,
+        0,
+        0.06,
+        2.2
+      ],
+      "samples": [
+        0,
+        0.83
+      ],
+      "actors": [
+        {
+          "studio": "human",
+          "outfit": 72,
+          "character": {
+            "id": "SATPAM",
+            "hair": 1,
+            "face": 7,
+            "age": 4,
+            "eyes": 0,
+            "body": 1,
+            "sex": 0
+          },
+          "at": [
+            -3.48,
+            0,
+            4.9
+          ],
+          "followGround": true,
+          "heightMeters": 1.7,
+          "queue": [
+            {
+              "seconds": 3,
+              "motion": "alert",
+              "layers": {
+                "mood": "suspicious",
+                "voice": "off"
+              },
+              "events": [
+                {
+                  "at": 0.42,
+                  "key": "gaze",
+                  "value": "left"
+                },
+                {
+                  "at": 0.87,
+                  "key": "brow",
+                  "value": "raise"
+                },
+                {
+                  "at": 1.5,
+                  "key": "mood",
+                  "value": "fear"
+                },
+                {
+                  "at": 2.1,
+                  "key": "gaze",
+                  "value": "steady"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

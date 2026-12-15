@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "name": "Kampung Genteng Merah",
+    "seed": 3221
+  },
+  {
+    "id": 1,
+    "name": "Dusun Pinus Lereng Bukit",
+    "seed": 3542
+  },
+  {
+    "id": 2,
+    "name": "Kampung Panggung Kali Jernih",
+    "seed": 3863
+  },
+  {
+    "id": 3,
+    "name": "Pelataran Beringin",
+    "seed": 4184
+  },
+  {
+    "id": 4,
+    "name": "Dusun Anyaman Bambu",
+    "seed": 4505
+  },
+  {
+    "id": 5,
+    "name": "Kampung Sumur Tua",
+    "seed": 4826
+  },
+  {
+    "id": 6,
+    "name": "Desa Kelapa Gading",
+    "seed": 5147
+  },
+  {
+    "id": 7,
+    "name": "Kampung Titian Sungai",
+    "seed": 5468
+  },
+  {
+    "id": 8,
+    "name": "Dusun Tanah Merah",
+    "seed": 5789
+  },
+  {
+    "id": 9,
+    "name": "Lapangan Tujuh Belas",
+    "seed": 6110
+  },
+  {
+    "id": 10,
+    "name": "Kampung Jati Kering",
+    "seed": 6431
+  },
+  {
+    "id": 11,
+    "name": "Dusun Kaki Gunung",
+    "seed": 6752
+  },
+  {
+    "id": 12,
+    "name": "Desa Saluran Irigasi",
+    "seed": 7073
+  },
+  {
+    "id": 13,
+    "name": "Kampung Lentera Biru",
+    "seed": 7394
+  },
+  {
+    "id": 14,
+    "name": "Dusun Pagar Kayu",
+    "seed": 7715
+  },
+  {
+    "id": 15,
+    "name": "Pelataran Jemuran",
+    "seed": 8036
+  },
+  {
+    "id": 16,
+    "name": "Desa Rumbia Lontar",
+    "seed": 8357
+  },
+  {
+    "id": 17,
+    "name": "Kampung Muara Teh",
+    "seed": 8678
+  },
+  {
+    "id": 18,
+    "name": "Dusun Kabut Pinus",
+    "seed": 8999
+  },
+  {
+    "id": 19,
+    "name": "Kampung Kembang Sore",
+    "seed": 9320
+  },
+  {
+    "id": 20,
+    "name": "Desa Kapur Putih",
+    "seed": 9641
+  },
+  {
+    "id": 21,
+    "name": "Dusun Bambu Kuning",
+    "seed": 9962
+  },
+  {
+    "id": 22,
+    "name": "Kampung Jembatan Batang",
+    "seed": 10283
+  },
+  {
+    "id": 23,
+    "name": "Desa Bukit Hijau",
+    "seed": 10604
+  },
+  {
+    "id": 24,
+    "name": "Pekarangan Batu Susun",
+    "seed": 10925
+  },
+  {
+    "id": 25,
+    "name": "Dusun Lampu Minyak",
+    "seed": 11246
+  },
+  {
+    "id": 26,
+    "name": "Kampung Hujan Seng",
+    "seed": 11567
+  },
+  {
+    "id": 27,
+    "name": "Kampung Tepi Arus",
+    "seed": 11888
+  },
+  {
+    "id": 28,
+    "name": "Desa Malam Kliwon",
+    "seed": 12209
+  },
+  {
+    "id": 29,
+    "name": "Dusun Ujung Jalan",
+    "seed": 12530
+  }
+]

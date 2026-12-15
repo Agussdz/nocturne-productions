@@ -1,0 +1,129 @@
+{
+  "fps": 30,
+  "worlds": {
+    "telaga": {
+      "seed": 11,
+      "length": 68,
+      "width": 5,
+      "curve": 1,
+      "pond": true,
+      "clearings": [{"x":-9,"z":8,"radius":7.2},{"x":-5,"z":5,"radius":3.4}],
+      "climb": 0,
+      "trees": 0.7,
+      "props": [
+        {
+          "type": "sign",
+          "x": -4.4,
+          "z": 3,
+          "text": "TELAGA  SUNYI"
+        },
+        {
+          "type": "bench",
+          "x": -6.2,
+          "z": 3.4,
+          "yaw": 0.2
+        }
+      ],
+      "items": [
+        {
+          "id": "MOT-011",
+          "x": -4.7,
+          "z": 4.4,
+          "yaw": 1.35,
+          "roll": 0.14
+        },
+        {
+          "id": "PER-004",
+          "x": -6.1,
+          "z": 4.4,
+          "yaw": 0.25
+        }
+      ],
+      "settings": {
+        "hour": 17.2,
+        "mist": 30,
+        "fog": 58,
+        "birds": true,
+        "wind": 90,
+        "water": "Giok"
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "dermaga",
+      "label": "Telaga",
+      "world": "telaga",
+      "seconds": 3,
+      "samples": [
+        0,
+        1
+      ],
+      "from": [
+        -12,
+        1.6,
+        0,
+        0.21,
+        0.27,
+        15
+      ],
+      "to": [
+        -13,
+        1,
+        0,
+        0.45,
+        0.16,
+        10
+      ]
+    },
+    {
+      "id": "sepeda",
+      "label": "Sepeda dan koper",
+      "world": "telaga",
+      "seconds": 3,
+      "samples": [
+        0,
+        1
+      ],
+      "from": [
+        -5,
+        0.92,
+        4,
+        0.74,
+        0.08,
+        6
+      ],
+      "to": [
+        -5,
+        0.92,
+        4,
+        0.45,
+        0.04,
+        4.8
+      ]
+    },
+    {
+      "id": "kabut",
+      "label": "Kabut malam",
+      "world": "telaga",
+      "seconds": 3,
+      "samples": [
+        0,
+        1
+      ],
+      "settings": {
+        "weather": "Kabut",
+        "hour": 18.6,
+        "mist": 74
+      },
+      "from": [
+        -12,
+        1.8,
+        1,
+        1.23,
+        0.36,
+        18
+      ]
+    }
+  ]
+}

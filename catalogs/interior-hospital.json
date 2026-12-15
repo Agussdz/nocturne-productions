@@ -1,0 +1,127 @@
+[
+  {
+    "id": 0,
+    "name": "Lobi Utama RS Cendana",
+    "seed": 18013
+  },
+  {
+    "id": 1,
+    "name": "Loket Pendaftaran BPJS",
+    "seed": 18252
+  },
+  {
+    "id": 2,
+    "name": "Ruang Tunggu Poli Anak",
+    "seed": 18491
+  },
+  {
+    "id": 3,
+    "name": "Apotek Rawat Jalan",
+    "seed": 18730
+  },
+  {
+    "id": 4,
+    "name": "Ruang Konsultasi Dokter",
+    "seed": 18969
+  },
+  {
+    "id": 5,
+    "name": "Triase IGD Malam",
+    "seed": 19208
+  },
+  {
+    "id": 6,
+    "name": "Ruang Tindakan Darurat",
+    "seed": 19447
+  },
+  {
+    "id": 7,
+    "name": "Bangsal Perawatan Intensif",
+    "seed": 19686
+  },
+  {
+    "id": 8,
+    "name": "Kamar Operasi Utama",
+    "seed": 19925
+  },
+  {
+    "id": 9,
+    "name": "Ruang Pemulihan Pascaoperasi",
+    "seed": 20164
+  },
+  {
+    "id": 10,
+    "name": "Bangsal Kelas Tiga",
+    "seed": 20403
+  },
+  {
+    "id": 11,
+    "name": "Kamar VIP Senja",
+    "seed": 20642
+  },
+  {
+    "id": 12,
+    "name": "Ruang Rawat Anak",
+    "seed": 20881
+  },
+  {
+    "id": 13,
+    "name": "Ruang Bersalin",
+    "seed": 21120
+  },
+  {
+    "id": 14,
+    "name": "Bangsal Lama Tak Terpakai",
+    "seed": 21359
+  },
+  {
+    "id": 15,
+    "name": "Ruang CT Scan",
+    "seed": 21598
+  },
+  {
+    "id": 16,
+    "name": "Ruang Baca Radiologi",
+    "seed": 21837
+  },
+  {
+    "id": 17,
+    "name": "Unit Hemodialisis",
+    "seed": 22076
+  },
+  {
+    "id": 18,
+    "name": "Fisioterapi dan Rehabilitasi",
+    "seed": 22315
+  },
+  {
+    "id": 19,
+    "name": "Poliklinik Gigi",
+    "seed": 22554
+  },
+  {
+    "id": 20,
+    "name": "Koridor Lift Pukul Dua",
+    "seed": 22793
+  },
+  {
+    "id": 21,
+    "name": "Pos Perawat Jaga Malam",
+    "seed": 23032
+  },
+  {
+    "id": 22,
+    "name": "Kamar Jenazah Gedung Belakang",
+    "seed": 23271
+  },
+  {
+    "id": 23,
+    "name": "Kanopi Ambulans IGD",
+    "seed": 23510
+  },
+  {
+    "id": 24,
+    "name": "Taman Pemulihan Antarbangsal",
+    "seed": 23749
+  }
+]

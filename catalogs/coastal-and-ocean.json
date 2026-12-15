@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "name": "Pantai Kelapa Gading",
+    "seed": 50517
+  },
+  {
+    "id": 1,
+    "name": "Teluk Pasir Merah",
+    "seed": 51094
+  },
+  {
+    "id": 2,
+    "name": "Tanjung Batu Hitam",
+    "seed": 51671
+  },
+  {
+    "id": 3,
+    "name": "Laguna Karang Biru",
+    "seed": 52248
+  },
+  {
+    "id": 4,
+    "name": "Gerbang Batu Laut",
+    "seed": 52825
+  },
+  {
+    "id": 5,
+    "name": "Bukit Mercusuar",
+    "seed": 53402
+  },
+  {
+    "id": 6,
+    "name": "Kampung Nelayan",
+    "seed": 53979
+  },
+  {
+    "id": 7,
+    "name": "Dermaga Sengon",
+    "seed": 54556
+  },
+  {
+    "id": 8,
+    "name": "Muara Bakau",
+    "seed": 55133
+  },
+  {
+    "id": 9,
+    "name": "Pantai Garam",
+    "seed": 55710
+  },
+  {
+    "id": 10,
+    "name": "Pesisir Pura Senja",
+    "seed": 56287
+  },
+  {
+    "id": 11,
+    "name": "Pulau Nyamplung",
+    "seed": 56864
+  },
+  {
+    "id": 12,
+    "name": "Gosong Pasir Putih",
+    "seed": 57441
+  },
+  {
+    "id": 13,
+    "name": "Gugus Karst Zamrud",
+    "seed": 58018
+  },
+  {
+    "id": 14,
+    "name": "Layar di Laut Banda",
+    "seed": 58595
+  },
+  {
+    "id": 15,
+    "name": "Bagan Tengah Laut",
+    "seed": 59172
+  },
+  {
+    "id": 16,
+    "name": "Badai Selat Selatan",
+    "seed": 59749
+  },
+  {
+    "id": 17,
+    "name": "Pantai Kapal Karam",
+    "seed": 60326
+  },
+  {
+    "id": 18,
+    "name": "Pelabuhan Terlarang",
+    "seed": 60903
+  },
+  {
+    "id": 19,
+    "name": "Teluk Cahaya Laut",
+    "seed": 61480
+  }
+]

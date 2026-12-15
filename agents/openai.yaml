@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nocturne Production"
+  short_description: "Sutradarai animasi horor Nocturne dari narasi dan VO"
+  default_prompt: "Gunakan $nocturne-production untuk membedah narasi dan voice-over saya dalam tahap 1."

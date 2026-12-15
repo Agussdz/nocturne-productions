@@ -1,0 +1,202 @@
+[
+  {
+    "id": 0,
+    "name": "Ruang Tamu Limasan",
+    "seed": 16013
+  },
+  {
+    "id": 1,
+    "name": "Salon Rumah Indis",
+    "seed": 16150
+  },
+  {
+    "id": 2,
+    "name": "Ruang Keluarga 1996",
+    "seed": 16287
+  },
+  {
+    "id": 3,
+    "name": "Balai Rumah Panggung",
+    "seed": 16424
+  },
+  {
+    "id": 4,
+    "name": "Ruang Tamu Peranakan",
+    "seed": 16561
+  },
+  {
+    "id": 5,
+    "name": "Beranda Dalam Kebun Teh",
+    "seed": 16698
+  },
+  {
+    "id": 6,
+    "name": "Ruang Musik Remaja",
+    "seed": 16835
+  },
+  {
+    "id": 7,
+    "name": "Sudut Baca Apartemen",
+    "seed": 16972
+  },
+  {
+    "id": 8,
+    "name": "Pawon Kayu Bakar",
+    "seed": 17109
+  },
+  {
+    "id": 9,
+    "name": "Dapur Rumah Nelayan",
+    "seed": 17246
+  },
+  {
+    "id": 10,
+    "name": "Dapur Enamel 1978",
+    "seed": 17383
+  },
+  {
+    "id": 11,
+    "name": "Dapur Pulau Marmer",
+    "seed": 17520
+  },
+  {
+    "id": 12,
+    "name": "Ruang Makan Keluarga Besar",
+    "seed": 17657
+  },
+  {
+    "id": 13,
+    "name": "Lesehan Saung Bambu",
+    "seed": 17794
+  },
+  {
+    "id": 14,
+    "name": "Ruang Racik Jamu",
+    "seed": 17931
+  },
+  {
+    "id": 15,
+    "name": "Gudang Beras dan Rempah",
+    "seed": 18068
+  },
+  {
+    "id": 16,
+    "name": "Kamar Pengantin Jawa",
+    "seed": 18205
+  },
+  {
+    "id": 17,
+    "name": "Kamar Nenek",
+    "seed": 18342
+  },
+  {
+    "id": 18,
+    "name": "Kamar Anak Layang-Layang",
+    "seed": 18479
+  },
+  {
+    "id": 19,
+    "name": "Kamar Bayi Tengah Malam",
+    "seed": 18616
+  },
+  {
+    "id": 20,
+    "name": "Kamar Loteng Penulis",
+    "seed": 18753
+  },
+  {
+    "id": 21,
+    "name": "Kamar Tidur Minimalis",
+    "seed": 18890
+  },
+  {
+    "id": 22,
+    "name": "Bilik Tidur Peladang",
+    "seed": 19027
+  },
+  {
+    "id": 23,
+    "name": "Kamar Rias Penari",
+    "seed": 19164
+  },
+  {
+    "id": 24,
+    "name": "Ruang Jahit Ibu",
+    "seed": 19301
+  },
+  {
+    "id": 25,
+    "name": "Ruang Tenun Ikat",
+    "seed": 19438
+  },
+  {
+    "id": 26,
+    "name": "Sanggar Lukis Rumah",
+    "seed": 19575
+  },
+  {
+    "id": 27,
+    "name": "Meja Kerja Kartografer",
+    "seed": 19712
+  },
+  {
+    "id": 28,
+    "name": "Ruang Koleksi Wayang",
+    "seed": 19849
+  },
+  {
+    "id": 29,
+    "name": "Kamar Gelap Fotografer",
+    "seed": 19986
+  },
+  {
+    "id": 30,
+    "name": "Studio Siaran Rumahan",
+    "seed": 20123
+  },
+  {
+    "id": 31,
+    "name": "Ruang Belajar Kakak Adik",
+    "seed": 20260
+  },
+  {
+    "id": 32,
+    "name": "Lorong Tangga Rumah Tua",
+    "seed": 20397
+  },
+  {
+    "id": 33,
+    "name": "Serambi Pintu Hujan",
+    "seed": 20534
+  },
+  {
+    "id": 34,
+    "name": "Kamar Mandi Bak Teraso",
+    "seed": 20671
+  },
+  {
+    "id": 35,
+    "name": "Ruang Cuci Belakang",
+    "seed": 20808
+  },
+  {
+    "id": 36,
+    "name": "Musala Keluarga",
+    "seed": 20945
+  },
+  {
+    "id": 37,
+    "name": "Gudang Mainan Lama",
+    "seed": 21082
+  },
+  {
+    "id": 38,
+    "name": "Bilik Peninggalan Kakek",
+    "seed": 21219
+  },
+  {
+    "id": 39,
+    "name": "Ruang Tengah Seusai Banjir",
+    "seed": 21356
+  }
+]

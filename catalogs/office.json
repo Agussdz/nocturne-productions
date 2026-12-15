@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "name": "Menara • Nusa Kaca",
+    "seed": 20217
+  },
+  {
+    "id": 1,
+    "name": "Kantor Rintisan • Karsa",
+    "seed": 20530
+  },
+  {
+    "id": 2,
+    "name": "Bank • Cakrawala",
+    "seed": 20843
+  },
+  {
+    "id": 3,
+    "name": "Studio Arsitek • Ruang Sela",
+    "seed": 21156
+  },
+  {
+    "id": 4,
+    "name": "Kantor Tropis • Daun Kota",
+    "seed": 21469
+  },
+  {
+    "id": 5,
+    "name": "Wisma Direksi • Nyonya Laras",
+    "seed": 21782
+  },
+  {
+    "id": 6,
+    "name": "Kantor Notaris • Van Loon",
+    "seed": 22095
+  },
+  {
+    "id": 7,
+    "name": "Kantor Kebun • Tjisaroea",
+    "seed": 22408
+  },
+  {
+    "id": 8,
+    "name": "Kantor Pos • Kota Lama",
+    "seed": 22721
+  },
+  {
+    "id": 9,
+    "name": "Kantor Dagang • Merdeka",
+    "seed": 23034
+  },
+  {
+    "id": 10,
+    "name": "Balai Desa • Wringin",
+    "seed": 23347
+  },
+  {
+    "id": 11,
+    "name": "Koperasi • Lumbung Sari",
+    "seed": 23660
+  },
+  {
+    "id": 12,
+    "name": "Kantor Camat • Sumberjati",
+    "seed": 23973
+  },
+  {
+    "id": 13,
+    "name": "Rumah Saudagar • Pintu Giok",
+    "seed": 24286
+  },
+  {
+    "id": 14,
+    "name": "Vila Pemilik • Bukit Sunyi",
+    "seed": 24599
+  },
+  {
+    "id": 15,
+    "name": "Pabrik Tekstil • Benang Mas",
+    "seed": 24912
+  },
+  {
+    "id": 16,
+    "name": "Gudang Logistik • Tanjung",
+    "seed": 25225
+  },
+  {
+    "id": 17,
+    "name": "Pabrik Gula • Sumber Arum",
+    "seed": 25538
+  },
+  {
+    "id": 18,
+    "name": "Bengkel Kereta • Jalur Enam",
+    "seed": 25851
+  },
+  {
+    "id": 19,
+    "name": "Percetakan • Lembar Terakhir",
+    "seed": 26164
+  }
+]

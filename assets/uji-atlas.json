@@ -1,0 +1,53 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "atlas-0",
+      "studio": "nocturne-317",
+      "preset": 0,
+      "label": "0   Pos Kamling RT 04",
+      "seconds": 2,
+      "cam": 0
+    },
+    {
+      "id": "atlas-75",
+      "studio": "nocturne-317",
+      "preset": 75,
+      "label": "75   Ruang Tamu Kursi Rotan",
+      "seconds": 2,
+      "cam": 0
+    },
+    {
+      "id": "atlas-167",
+      "studio": "nocturne-317",
+      "preset": 167,
+      "label": "167   Lobi Lift",
+      "seconds": 2,
+      "cam": 0
+    },
+    {
+      "id": "atlas-259",
+      "studio": "nocturne-317",
+      "preset": 259,
+      "label": "259   Penginapan 1974",
+      "seconds": 2,
+      "cam": 0
+    },
+    {
+      "id": "atlas-270",
+      "studio": "nocturne-317",
+      "preset": 270,
+      "label": "270   Hotel Terakhir",
+      "seconds": 2,
+      "cam": 0
+    },
+    {
+      "id": "atlas-287",
+      "studio": "nocturne-317",
+      "preset": 287,
+      "label": "287   Lorong yang Terus Memanjang",
+      "seconds": 2,
+      "cam": 0
+    }
+  ]
+}

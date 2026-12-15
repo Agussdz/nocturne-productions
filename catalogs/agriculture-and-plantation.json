@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "name": "Sawah Hijau Kaki Gunung",
+    "seed": 70711
+  },
+  {
+    "id": 1,
+    "name": "Sawah Emas Siap Panen",
+    "seed": 71640
+  },
+  {
+    "id": 2,
+    "name": "Terasering Bukit Sari",
+    "seed": 72569
+  },
+  {
+    "id": 3,
+    "name": "Persemaian di Sawah Air",
+    "seed": 73498
+  },
+  {
+    "id": 4,
+    "name": "Pematang Seusai Panen",
+    "seed": 74427
+  },
+  {
+    "id": 5,
+    "name": "Ladang Jagung Lereng Desa",
+    "seed": 75356
+  },
+  {
+    "id": 6,
+    "name": "Lorong Tebu",
+    "seed": 76285
+  },
+  {
+    "id": 7,
+    "name": "Kebun Cabai Merah",
+    "seed": 77214
+  },
+  {
+    "id": 8,
+    "name": "Kebun Kol Dataran Tinggi",
+    "seed": 78143
+  },
+  {
+    "id": 9,
+    "name": "Bedeng Bawang Merah",
+    "seed": 79072
+  },
+  {
+    "id": 10,
+    "name": "Ladang Singkong Tanah Merah",
+    "seed": 80001
+  },
+  {
+    "id": 11,
+    "name": "Kebun Teh Berundak",
+    "seed": 80930
+  },
+  {
+    "id": 12,
+    "name": "Kebun Kopi Berbuah",
+    "seed": 81859
+  },
+  {
+    "id": 13,
+    "name": "Kebun Kakao Teduh",
+    "seed": 82788
+  },
+  {
+    "id": 14,
+    "name": "Jalur Sadap Karet",
+    "seed": 83717
+  },
+  {
+    "id": 15,
+    "name": "Perkebunan Kelapa Sawit",
+    "seed": 84646
+  },
+  {
+    "id": 16,
+    "name": "Kebun Kelapa Tepi Irigasi",
+    "seed": 85575
+  },
+  {
+    "id": 17,
+    "name": "Kebun Pisang Belakang Rumah",
+    "seed": 86504
+  },
+  {
+    "id": 18,
+    "name": "Kebun Jeruk Perbukitan",
+    "seed": 87433
+  },
+  {
+    "id": 19,
+    "name": "Sawah Angker Pohon Beringin",
+    "seed": 88362
+  }
+]
